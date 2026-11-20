@@ -1,302 +1,260 @@
 {
-  "editionDate": "2026-11-13",
-  "title": "Friday Truth Brief — Week of November 13, 2026",
+  "editionDate": "2026-11-20",
+  "title": "Friday Truth Brief — Week of November 20, 2026",
   "isDemo": false,
-  "methodology": "Coverage window Mon Nov 9–Sun Nov 15, 2026 (research through Fri Nov 13). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
+  "methodology": "Coverage window Mon Nov 16–Sun Nov 22, 2026 (research through Fri Nov 20; includes late Nov 13–15 developments after last edition). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
   "stories": [
     {
       "rank": 1,
-      "id": "colom-wins-mississippi-senate",
-      "title": "Scott Colom unseats Cindy Hyde-Smith in Mississippi; Democrats reach at least 55 Senate seats with only Alaska left",
-      "summary": "AP called Mississippi’s Senate race for Democrat Scott Colom on Wednesday, Nov. 11, eight days after the election, after counties finished absentee and affidavit (provisional) ballots. Hyde-Smith conceded the same evening. Colom becomes Mississippi’s first Black U.S. senator since Reconstruction and the first Democrat the state has elected to the Senate since 1982. NBC says the win gives Democrats at least 55 seats next year; Alaska is the last uncalled race.",
+      "id": "peltola-wins-alaska-senate",
+      "title": "Mary Peltola unseats Dan Sullivan in Alaska, the last Senate race called; Democrats will hold 56 seats",
+      "summary": "AP called Alaska’s Senate race for Democrat Mary Peltola at about 10:19 p.m. ET on Tuesday, Nov. 17, two weeks after Election Day, when an update pushed her above 50% of first-choice votes, so no ranked-choice tabulation was needed. It was the final Senate race of the midterms. Democrats flipped nine seats and will hold 56 in the next Senate. Peltola will be the first Alaska Native senator.",
       "tags": [
         "Midterms",
         "Senate",
-        "Mississippi",
-        "Elections"
+        "Alaska",
+        "Ranked-choice voting"
       ],
-      "overview": "Colom, a north Mississippi district attorney, trailed early and led by just 43 votes after the final election-night update, according to AP; his lead grew as counties finished processing provisional ballots. Mississippi Today reports AP’s call came with 99% of precincts reporting, Colom ahead 49.2% to 48.7% and leading by 4,645 votes Wednesday night, based on uncertified results. Hyde-Smith said in a video, “I respect the decision of Mississippi voters.” The result also fed an intra-Democratic argument over credit: Jon Stewart said Senate leader Chuck Schumer fought ‘half’ of the winners, which PolitiFact rated Mostly False because Schumer recruited the Mississippi and Alaska candidates, among others.",
+      "overview": "AP said Tuesday’s update put Peltola ahead by 12,458 votes out of 287,896 counted. Alaska Public Media reported she had 50.1% of first-place votes. The race was shadowed by a New York Times report that operatives aligned with Peltola’s campaign helped recruit a second candidate named Dan J. Sullivan. Peltola has said she had no connection to that effort, and state and federal investigations continue. A day before the call, President Trump said that if the “fake” candidates’ votes were added up, “Dan Sullivan wins.” The published counts already showed otherwise. Alaska Public Media says state certification is set for Nov. 25.",
       "knownFacts": [
         {
-          "claim": "AP called the Mississippi Senate race for Scott Colom on Nov. 11 after counties reported updated results including provisional ballots.",
-          "evidence": "AP explained its call; NBC projected the same result Nov. 11 at 5:59 p.m. ET.",
+          "claim": "AP called the race for Peltola on Nov. 17 after her share of first-choice votes passed 50%.",
+          "evidence": "AP explained the call; Roll Call puts it at about 10:19 p.m. ET.",
           "sources": [
             {
-              "name": "AP News — Why AP called the Mississippi Senate race for Scott Colom",
-              "url": "https://apnews.com/article/mississippi-senate-colom-hydesmith-midterm-7f098b8834f598c923ba73572ea2223f",
-              "date": "2026-11-11"
+              "name": "AP News — Why AP called the Alaska Senate race for Democrat Mary Peltola",
+              "url": "https://apnews.com/article/alaska-senate-peltola-sullivan-a2aa5e50cd22783b6f539a576c75aeb3",
+              "date": "2026-11-17"
             },
             {
-              "name": "NBC News — Democrat Scott Colom wins Mississippi Senate race, breaking state’s GOP grip",
-              "url": "https://www.nbcnews.com/politics/2026-election/scott-colom-mississippi-senate-election-win-democrat-hyde-smith-rcna605729",
-              "date": "2026-11-11"
+              "name": "Roll Call — Mary Peltola unseats Republican Sen. Dan Sullivan in Alaska",
+              "url": "https://www.rollcall.com/2026/11/17/mary-peltola-dan-sullivan-alaska-senate",
+              "date": "2026-11-17"
             }
           ]
         },
         {
-          "claim": "Hyde-Smith called Colom to concede and released a concession video.",
-          "evidence": "Mississippi Today and NBC both report the call and quote her: “While this is not the outcome we worked for or hoped for, I respect the decision of Mississippi voters.”",
+          "claim": "Alaska was the last Senate race to be called. Democrats flipped nine seats and will hold 56.",
+          "evidence": "Roll Call lists the Democratic flips as Alaska, North Carolina, Maine, Ohio, Texas, Iowa, Kansas, South Carolina and Mississippi. BBC reports a 56–44 Senate.",
           "sources": [
             {
-              "name": "Mississippi Today — Colom wins Mississippi Senate race",
-              "url": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/",
-              "date": "2026-11-11"
+              "name": "Roll Call — Mary Peltola unseats Republican Sen. Dan Sullivan in Alaska",
+              "url": "https://www.rollcall.com/2026/11/17/mary-peltola-dan-sullivan-alaska-senate",
+              "date": "2026-11-17"
             },
             {
-              "name": "NBC News — Democrat Scott Colom wins Mississippi Senate race, breaking state’s GOP grip",
-              "url": "https://www.nbcnews.com/politics/2026-election/scott-colom-mississippi-senate-election-win-democrat-hyde-smith-rcna605729",
-              "date": "2026-11-11"
+              "name": "BBC News — Democrats win Alaska Senate race two weeks after midterms counting began",
+              "url": "https://www.bbc.com/news/articles/cqev3v2ygzlvo",
+              "date": "2026-11-18"
             }
           ]
         },
         {
-          "claim": "Colom is Mississippi’s first Black U.S. senator since Reconstruction and the first Democrat the state has elected to the Senate since 1982.",
-          "evidence": "Reported by Mississippi Today and NBC News.",
+          "claim": "Peltola will be the first Alaska Native senator and the first Democrat to win a Senate race in Alaska since 2008.",
+          "evidence": "Reported by Alaska Public Media and BBC News.",
           "sources": [
             {
-              "name": "Mississippi Today — Colom wins Mississippi Senate race",
-              "url": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/",
-              "date": "2026-11-11"
+              "name": "Alaska Public Media — Mary Peltola wins U.S. Senate seat in Alaska",
+              "url": "https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska",
+              "date": "2026-11-17"
             },
             {
-              "name": "NBC News — Democrat Scott Colom wins Mississippi Senate race, breaking state’s GOP grip",
-              "url": "https://www.nbcnews.com/politics/2026-election/scott-colom-mississippi-senate-election-win-democrat-hyde-smith-rcna605729",
-              "date": "2026-11-11"
+              "name": "BBC News — Democrats win Alaska Senate race two weeks after midterms counting began",
+              "url": "https://www.bbc.com/news/articles/cqev3v2ygzlvo",
+              "date": "2026-11-18"
             }
           ]
         },
         {
-          "claim": "Democrats will hold at least 55 Senate seats next year, with Alaska the only race left to call.",
-          "evidence": "NBC News, Nov. 11.",
+          "claim": "A Justice Department lawsuit seeking to block certification was dismissed, and DOJ is appealing. A criminal investigation into the recruitment of the second Sullivan is ongoing.",
+          "evidence": "Alaska Public Media reports the appeal is not expedited and certification is set for Nov. 25.",
           "sources": [
             {
-              "name": "NBC News — Democrat Scott Colom wins Mississippi Senate race, breaking state’s GOP grip",
-              "url": "https://www.nbcnews.com/politics/2026-election/scott-colom-mississippi-senate-election-win-democrat-hyde-smith-rcna605729",
-              "date": "2026-11-11"
+              "name": "Alaska Public Media — Mary Peltola wins U.S. Senate seat in Alaska",
+              "url": "https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska",
+              "date": "2026-11-17"
+            },
+            {
+              "name": "BBC News — Democrats win Alaska Senate race two weeks after midterms counting began",
+              "url": "https://www.bbc.com/news/articles/cqev3v2ygzlvo",
+              "date": "2026-11-18"
             }
           ]
         }
       ],
       "misrepresentations": [
         {
-          "outlet": "Jon Stewart (The Daily Show)",
-          "pieceTitle": "PolitiFact — Jon Stewart wrong that Chuck Schumer fought half the Democratic Senate winners",
-          "pieceUrl": "https://politifact.com/factchecks/2026/nov/09/jon-stewart/chuck-schumer-senate-candidate-recruitment/",
-          "claimMade": "Schumer “fought tooth and nail against half of these” Democrats who won Senate races.",
-          "whyInaccurate": "PolitiFact found Schumer spearheaded recruitment in North Carolina, Ohio and Iowa plus the Alaska and Mississippi candidates; he initially backed others in Michigan and Maine, and declined to back Flanagan in Minnesota—about three of 12–13 competitive races, not half. Rated Mostly False.",
-          "severity": "misleading"
-        }
-      ],
-      "narratives": [
-        {
-          "type": "selective_emphasis",
-          "description": "Post-election credit fights inside the winning party.",
-          "example": "Claims that party leadership opposed most of the winners.",
-          "howItMisleads": "Citing the few primaries leaders lost while ignoring the races they recruited for paints a distorted picture of who built the majority."
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "trump-questions-honest-election",
-      "title": "Trump asks whether the midterms were ‘honest’ days after saying he would accept the results; officials and data push back",
-      "summary": "On Monday, Nov. 9, Trump wrote on Truth Social, “Does anybody really believe that this ‘Election’ was honest. How could the Polls be so wrong???” and added, “It’s all about the machines.” He offered no evidence. Election-night week he had told The New York Times he was “absolutely willing to accept those results.” In Texas, a viral claim about 2.9 million registrations is being used to question Democratic wins, but the cited federal report doesn’t show fraud.",
-      "tags": [
-        "Elections",
-        "Trump",
-        "Election integrity",
-        "Texas"
-      ],
-      "overview": "NBC reports the shift began Saturday, Nov. 7, when Trump reposted an X user questioning uniform vote swings, the same day he replaced chief of staff Susie Wiles with Stephen Miller. A White House official noted Trump had said he would respect results “if they’re honest elections.” Nevada Secretary of State Cisco Aguilar called the claims “completely false.” Pew’s preliminary analysis, cited by NBC, says polls underestimated Democrats’ margin but captured the direction. University of Washington researcher Kate Starbird called the post a “trial balloon.” In Texas, KERA explains the 2.9 million figure is ‘new valid registrations’ from 2022–2024, which includes movers, and was recorded before Trump won Texas in 2024.",
-      "knownFacts": [
-        {
-          "claim": "Trump questioned the honesty of the midterms on Truth Social on Nov. 9 without offering evidence.",
-          "evidence": "NBC quotes the post in full and notes election officials nationwide reported largely routine voting.",
-          "sources": [
-            {
-              "name": "NBC News — Trump casts doubt on election results after saying he was ‘absolutely willing’ to accept them",
-              "url": "https://www.nbcnews.com/politics/donald-trump/trump-midterm-elections-voting-machines-doubt-rcna607893",
-              "date": "2026-11-09"
-            }
-          ]
-        },
-        {
-          "claim": "Trump earlier told The New York Times he was “absolutely willing to accept those results.”",
-          "evidence": "Quoted by NBC News.",
-          "sources": [
-            {
-              "name": "NBC News — Trump casts doubt on election results after saying he was ‘absolutely willing’ to accept them",
-              "url": "https://www.nbcnews.com/politics/donald-trump/trump-midterm-elections-voting-machines-doubt-rcna607893",
-              "date": "2026-11-09"
-            }
-          ]
-        },
-        {
-          "claim": "The 2.9 million Texas figure counts ‘new valid registrations’ from 2022 to 2024, not ineligible voters.",
-          "evidence": "KERA: Texas removed nearly 1.8 million records in the same period; net registration rose about 952,000; an October 2025 SAVE check of 18 million voters led to 117 referrals.",
-          "sources": [
-            {
-              "name": "KERA / The Texas Newsroom — Why a viral Texas voter registration claim doesn’t prove fraud in the 2026 midterm elections",
-              "url": "https://www.kera.org/2026/11/09/texas-voter-registration-election-fraud-claims-2026/",
-              "date": "2026-11-09"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [
-        {
-          "outlet": "Conservative social media accounts (widely shared posts)",
-          "pieceTitle": "KERA / The Texas Newsroom fact check",
-          "pieceUrl": "https://www.kera.org/2026/11/09/texas-voter-registration-election-fraud-claims-2026/",
-          "claimMade": "Texas processed nearly 2.9 million new registrations without proof of citizenship, casting doubt on Democrats’ 2026 wins.",
-          "whyInaccurate": "The number is real but comes from 2022–2024 federal survey data that includes people moving into or within Texas. It does not say those registrations were fraudulent and doesn’t examine the 2026 election at all.",
-          "severity": "misleading"
+          "outlet": "President Donald Trump (remarks to reporters, Nov. 16)",
+          "pieceTitle": "Alaska Public Media — Mary Peltola wins U.S. Senate seat in Alaska",
+          "pieceUrl": "https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska",
+          "claimMade": "“They put in a fake candidate. They put in two fake candidates, not one. And if you add them up, Dan Sullivan wins.”",
+          "whyInaccurate": "Alaska Public Media reported that as of Saturday’s count update, two days before Trump spoke, Peltola’s total already exceeded the combined votes of Sen. Sullivan, Dan J. Sullivan and Republican Gerald Heikes, and she later led all three combined by nearly 1,600 votes. Roll Call likewise reported that when the race was called, Peltola had more votes than both Sullivans combined.",
+          "severity": "false"
         }
       ],
       "narratives": [
         {
           "type": "framing",
-          "description": "Polling misses recast as evidence of rigging.",
-          "example": "“How could the Polls be so wrong???”",
-          "howItMisleads": "Polls underestimating a winner’s margin is a known polling error, not proof of manipulated ballots. Pew says the polls got the direction right."
+          "description": "“Decoy candidate” explanation for the loss.",
+          "example": "Claims that a spoiler candidate, not voters, decided the race.",
+          "howItMisleads": "The recruitment allegation is real and under investigation. But the counts show Peltola won a majority outright, more than the incumbent, Dan J. Sullivan and Gerald Heikes combined, so the second Sullivan’s votes could not have changed the result."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "trump-xi-putin-summit",
+      "title": "First-ever Trump–Xi–Putin summit yields a broad ‘Declaration toward Peace’ but no breakthrough on Ukraine or Iran",
+      "summary": "On Nov. 19 in Shenzhen, on the sidelines of APEC, the leaders of the U.S., China and Russia held their first three-way meeting. Their four-point declaration commits to U.N. reform, more refined-petroleum supply, limits on what they call ICC “abuse” of jurisdiction, and a dialogue on nuclear risk. AP said the readouts reflected more symbolism than substance. Hours later, Trump reportedly questioned European allies’ spending on Ukraine.",
+      "tags": [
+        "Foreign policy",
+        "China",
+        "Russia",
+        "Ukraine"
+      ],
+      "overview": "The White House and Kremlin published matching texts of the declaration. It says the three powers will cooperate to make the U.N. more effective, increase refined-fuel output, respect immunity of state officials, and reaffirm that “a nuclear war cannot be won and must never be fought.” AFP noted that Putin is subject to an ICC arrest warrant. AP said the meeting produced no major breakthroughs. According to Politico’s account of four European officials, cited by Euronews, Trump then phoned into a Berlin meeting of Ukraine’s allies from Air Force One, asked why they keep spending billions on Kyiv’s military, and said Putin was serious about peace talks. U.S. envoy Jared Kushner said he believes Russia is “comfortable” with NATO-like security guarantees for Ukraine.",
+      "knownFacts": [
+        {
+          "claim": "The three leaders met in Shenzhen on Nov. 19 and issued a four-point ‘Declaration toward Peace.’",
+          "evidence": "Full text published by the White House; matching Kremlin text.",
+          "sources": [
+            {
+              "name": "The White House — U.S.-Russia-China Heads of State Declaration toward Peace",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+              "date": "2026-11-19"
+            },
+            {
+              "name": "AFP — China, US, Russia issue 'Declaration toward Peace' after first summit",
+              "url": "https://www.afp.com/en/china-us-russia-issue-declaration-toward-peace-after-first-summit",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "The declaration says the ICC and similar bodies “must not abuse their jurisdiction” and stresses immunity of state officials.",
+          "evidence": "Point 3 of the text. AFP notes Putin faces an ICC arrest warrant.",
+          "sources": [
+            {
+              "name": "The White House — U.S.-Russia-China Heads of State Declaration toward Peace",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+              "date": "2026-11-19"
+            },
+            {
+              "name": "AFP — China, US, Russia issue 'Declaration toward Peace' after first summit",
+              "url": "https://www.afp.com/en/china-us-russia-issue-declaration-toward-peace-after-first-summit",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "AP described the outcome as having no major breakthroughs.",
+          "evidence": "AP takeaways, Nov. 19.",
+          "sources": [
+            {
+              "name": "AP News — Takeaways from the historic summit among Trump, Xi and Putin",
+              "url": "https://apnews.com/article/trump-xi-putin-china-apec-25e17ec8d9c55fbff960d5631eaba71d",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Trump called into a meeting of Ukraine’s European allies and questioned their continued military aid.",
+          "evidence": "Euronews, citing Politico and four European officials.",
+          "sources": [
+            {
+              "name": "Euronews — Trump questions Europe's billions in Ukraine aid during surprise call",
+              "url": "https://www.euronews.com/2026/11/19/trump-questions-europes-billions-in-ukraine-aid-during-surprise-call",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Kushner said Russia is “comfortable” with NATO-like security guarantees for Ukraine.",
+          "evidence": "AP live coverage, Nov. 19.",
+          "sources": [
+            {
+              "name": "AP News (live) — Kushner says he believes Russia is ‘comfortable’ with NATO-like security guarantees for Ukraine",
+              "url": "https://apnews.com/live/trump-xi-putin-china-politics-news-updates-11-19-2026",
+              "date": "2026-11-19"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "headline",
+          "description": "“Historic” framing versus thin substance.",
+          "example": "Coverage and official statements stressing the first-ever three-way meeting.",
+          "howItMisleads": "The meeting was a first, but the declaration contains no commitments on Ukraine or the Iran war. Its concrete items are mostly pledges of future dialogue."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Peace-deal optimism resting on unnamed accounts.",
+          "example": "Claims that Moscow is ready to negotiate, based on Trump’s call and Kushner’s remarks.",
+          "howItMisleads": "Russia’s position is reported secondhand. No terms have been published, and European leaders said support for Ukraine would continue."
         }
       ]
     },
     {
       "rank": 3,
-      "id": "iran-strikes-unlikely-blockade",
-      "title": "Trump calls new Iran strikes ‘quite unlikely’ and touts ‘positive momentum’; Tehran denies talks and keeps Hormuz shut",
-      "summary": "After hosting Qatar’s prime minister Monday, Trump said further strikes on Iran were “quite unlikely” and that the U.S. remains “locked and loaded.” Rubio told G7 ministers the economic campaign is so effective there is “no need for major combat operations.” Iran’s Mohsen Rezaei called reports of ongoing negotiations “a pure lie” and said Hormuz stays closed until the U.S. meets Tehran’s seven conditions.",
+      "id": "iran-war-flare-up",
+      "title": "U.S.–Iran clashes intensify: tanker strikes in Hormuz, U.S. hits Qeshm Island, and Trump raises chemical and bio weapons claims",
+      "summary": "A week after Trump called new Iran strikes “quite unlikely,” the U.S. hit an IRGC missile site on Iran’s Qeshm Island in what an official called self-defense, after Iranian launches at U.S. sites in Bahrain. Bahrain and Kuwait reported intercepting Iranian attacks. Tankers keep getting hit in the Strait of Hormuz; ADNOC said 11 crew were injured and one is missing. Trump told Fox News there are “indications” Iran is looking at chemical or biological weapons. Iran rejects the claim.",
       "tags": [
         "Iran",
         "Foreign policy",
         "Strait of Hormuz",
         "Energy"
       ],
-      "overview": "Al Jazeera reports Trump wrote on Truth Social that Gulf allies prefer the “status quo” of the U.S. blockade of Iranian ports. Rubio called Iran’s demands “totally unrealistic” but said the U.S. is open to diplomacy. NPR says Trump declared the U.S. won the war while keeping the blockade; Iranian officials at COP31 said Iran won. The Guardian reports an adviser to Iran’s chief negotiator claimed the U.S. set a roughly two-week window before a decision on military action—an Iranian claim, not confirmed by Washington. Ship attacks continued; maritime firms counted at least 37 in October. On the U.S. side, Rep. Byron Donalds claimed more oil is moving through Hormuz than before the war; PolitiFact rated that Mostly False.",
+      "overview": "CBS reports the nearly nine-month war has heated up after weeks of fruitless indirect talks. A U.S. official said the Qeshm strike answered “IRGC aggression targeting U.S. personnel and assets.” U.S. officials said all recent Iranian launches at U.S. installations were intercepted. The U.S. Embassy in Bahrain issued a heightened-vigilance alert. Bloomberg and The New York Times, both citing unnamed officials, reported new U.S. strikes are increasingly likely and that Israel is pushing for them. The Times also reported that officials disagree about how strong the intelligence is. Iran’s foreign ministry compared Trump’s weapons claim to Colin Powell’s Iraq WMD case. Iran’s daily claims that ships hit mines have not been independently confirmed, CBS notes.",
       "knownFacts": [
         {
-          "claim": "Trump said further strikes on Iran were “quite unlikely” and cited “positive momentum.”",
-          "evidence": "Al Jazeera, citing Trump’s Truth Social post and remarks after meeting Qatar’s prime minister.",
+          "claim": "The U.S. struck an IRGC missile site on Qeshm Island, which an official described as self-defense.",
+          "evidence": "CBS News, citing a U.S. military official. The strike came hours after Iran targeted a U.S. radar site in Bahrain.",
           "sources": [
             {
-              "name": "Al Jazeera — Rubio backs blockade, Vance wants deal: Is Trump’s team split on Iran war?",
-              "url": "https://www.aljazeera.com/news/2026/11/11/is-trump-team-split-on-iran",
-              "date": "2026-11-11"
+              "name": "CBS News (live updates) — Iran war: Trump says Tehran may be working on chemical or biological weapons as tension mounts",
+              "url": "https://www.cbsnews.com/texas/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/",
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "claim": "An ADNOC-operated tanker was struck. 11 crew were injured and one is missing.",
+          "evidence": "ADNOC L&S statement; gCaptain reporting on the Tara Gas and other attacks.",
+          "sources": [
+            {
+              "name": "ADNOC Logistics & Services — Statement (Nov. 17)",
+              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/november-17-statement",
+              "date": "2026-11-17"
             },
             {
-              "name": "Al Jazeera — Iran denies talks with US, says Hormuz will stay shut until demands are met",
-              "url": "https://www.aljazeera.com/news/2026/11/11/iran-denies-talks-with-us-says-hormuz-will-stay-shut-until-demands-are-met",
-              "date": "2026-11-11"
+              "name": "gCaptain — Tara Gas burning off Oman as another tanker attack leaves 11 injured",
+              "url": "https://gcaptain.com/tara-gas-burning-off-oman-as-another-tanker-attack-leaves-11-injured/",
+              "date": "2026-11-18"
             }
           ]
         },
         {
-          "claim": "Rubio told G7 allies there is “no need for major combat operations” and that economic pressure “is going to get even worse.”",
-          "evidence": "Reported by Al Jazeera from Rubio’s Paris remarks.",
+          "claim": "Trump told Fox News there is “indication” Iran is “looking at” biological or chemical weapons.",
+          "evidence": "Quoted by CBS. Iran’s foreign ministry spokesperson rejected it as a “fraudulent script.”",
           "sources": [
             {
-              "name": "Al Jazeera — Rubio backs blockade, Vance wants deal: Is Trump’s team split on Iran war?",
-              "url": "https://www.aljazeera.com/news/2026/11/11/is-trump-team-split-on-iran",
-              "date": "2026-11-11"
+              "name": "CBS News (live updates) — Iran war: Trump says Tehran may be working on chemical or biological weapons as tension mounts",
+              "url": "https://www.cbsnews.com/texas/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/",
+              "date": "2026-11-20"
             }
           ]
         },
         {
-          "claim": "Iran denied that talks are underway and said Hormuz will stay closed until its conditions are met.",
-          "evidence": "Rezaei to Al Mayadeen, reported by Al Jazeera; NPR reports Iranian officials at COP31 insisting on the same conditions.",
+          "claim": "Reports say renewed U.S. strikes are increasingly likely, but no decision has been announced.",
+          "evidence": "CBS summarizing Bloomberg and New York Times reporting from unnamed officials.",
           "sources": [
             {
-              "name": "Al Jazeera — Iran denies talks with US, says Hormuz will stay shut until demands are met",
-              "url": "https://www.aljazeera.com/news/2026/11/11/iran-denies-talks-with-us-says-hormuz-will-stay-shut-until-demands-are-met",
-              "date": "2026-11-11"
-            },
-            {
-              "name": "NPR — Trump says US won Iran war, Iran responds",
-              "url": "https://www.npr.org/2026/11/11/nx-s1-6035875/trump-says-us-won-iran-war-iran-responds",
-              "date": "2026-11-11"
-            }
-          ]
-        },
-        {
-          "claim": "An Iranian adviser claims the U.S. proposed about a two-week timeframe before a decision on military action.",
-          "evidence": "The Guardian reports this as an Iranian assessment; it has not been confirmed by U.S. officials.",
-          "sources": [
-            {
-              "name": "The Guardian — Trump planning new military assault or tighter sanctions, say Iranian officials",
-              "url": "https://www.theguardian.com/world/2026/nov/11/trump-planning-military-assault-or-tighter-sanctions-iranian-officials",
-              "date": "2026-11-11"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [
-        {
-          "outlet": "Rep. Byron Donalds (R-Fla.)",
-          "pieceTitle": "PolitiFact — Is more oil going through Hormuz than before the Iran war? No.",
-          "pieceUrl": "https://politifact.com/factchecks/2026/nov/11/byron-donalds/florida-byron-donalds-iran-war-strait-hormuz-oil/",
-          "claimMade": "“There’s more oil going through the Strait (of Hormuz) today than there was pre-war.”",
-          "whyInaccurate": "Regional Gulf flows have occasionally matched prewar levels, but average flows through the strait itself remain lower—around 82% of prewar in mid-October per the Wall Street Journal. Rated Mostly False.",
-          "severity": "misleading"
-        }
-      ],
-      "narratives": [
-        {
-          "type": "headline",
-          "description": "‘We won’ vs. ‘no deal yet.’",
-          "example": "Trump says the U.S. won the war; Iran says it won and denies talks.",
-          "howItMisleads": "Both sides’ victory claims coexist with a closed strait, an active blockade and continuing ship attacks. The record shows a stalemate, not a settled outcome."
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "hegseth-impeachment-referred",
-      "title": "House votes 211–204 to send Hegseth impeachment articles to committee, effectively ending Massie’s push this Congress",
-      "summary": "On Tuesday, Nov. 10, the House referred Rep. Thomas Massie’s articles of impeachment against Defense Secretary Pete Hegseth to committee, short-circuiting a floor vote. The articles cited the Iran war, strikes on alleged drug boats, the capture of Venezuela’s Nicolás Maduro without congressional authorization, and the effort to punish Sen. Mark Kelly. Democrats promise investigations when they take the majority in January.",
-      "tags": [
-        "Congress",
-        "Pentagon",
-        "Impeachment",
-        "Hegseth"
-      ],
-      "overview": "NPR reports the vote spared Hegseth an up-or-down floor vote that could have come as early as Wednesday. It was Massie’s second try; the first expired when Speaker Mike Johnson called an early recess before the midterms. Hegseth called Massie a “disgruntled and defeated congressman” and said he would execute the operations “again tomorrow.” Trump said, “I’ll stand by him.” ABC reports several Democrats missed the vote, many blaming traffic—relevant because the margin was seven votes. Hakeem Jeffries, expected to be the next speaker, told NPR of Hegseth, “He’s got to go.”",
-      "knownFacts": [
-        {
-          "claim": "The House voted 211–204 to refer the Hegseth impeachment articles to committee.",
-          "evidence": "NPR and the House Clerk’s roll call record.",
-          "sources": [
-            {
-              "name": "NPR — House votes to effectively end the impeachment effort against Pete Hegseth",
-              "url": "https://www.npr.org/2026/11/10/nx-s1-6036813/house-votes-to-effectively-end-the-impeachment-effort-against-pete-hegseth",
-              "date": "2026-11-10"
-            },
-            {
-              "name": "Office of the Clerk, U.S. House — Roll call vote 317",
-              "url": "https://clerk.house.gov/votes/2026317",
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "claim": "Massie’s articles cited the Iran war, boat strikes, the Maduro capture without authorization, and the effort to punish Sen. Mark Kelly.",
-          "evidence": "Summarized by NPR.",
-          "sources": [
-            {
-              "name": "NPR — House votes to effectively end the impeachment effort against Pete Hegseth",
-              "url": "https://www.npr.org/2026/11/10/nx-s1-6036813/house-votes-to-effectively-end-the-impeachment-effort-against-pete-hegseth",
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "claim": "Several Democrats missed the vote.",
-          "evidence": "ABC News reports many cited traffic.",
-          "sources": [
-            {
-              "name": "ABC News — Several Democrats missed the crucial Hegseth impeachment vote. Many blamed traffic",
-              "url": "https://abcnews.com/Politics/democrats-missed-crucial-hegseth-impeachment-vote-blamed-traffic/story?id=138053963",
-              "date": "2026-11-11"
+              "name": "CBS News (live updates) — Iran war: Trump says Tehran may be working on chemical or biological weapons as tension mounts",
+              "url": "https://www.cbsnews.com/texas/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/",
+              "date": "2026-11-20"
             }
           ]
         }
@@ -305,60 +263,422 @@
       "narratives": [
         {
           "type": "framing",
-          "description": "‘Exoneration’ vs. procedural dodge.",
-          "example": "Supporters cast the referral as Hegseth surviving impeachment.",
-          "howItMisleads": "A referral is a procedural move that avoided a vote on the merits; it neither clears nor convicts him, and new House majorities can revisit oversight in January."
+          "description": "Unverified weapons claims as a pretext debate.",
+          "example": "Trump’s chemical/bio comment versus Iran’s “Iraq WMD” comparison.",
+          "howItMisleads": "Neither side has published evidence. The Times reports internal disagreement about the intelligence. Readers should treat both the claim and the denial as unproven."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "“Self-defense” versus “escalation.”",
+          "example": "Each side describes its own strikes as retaliation.",
+          "howItMisleads": "The record shows a tit-for-tat sequence (launches at Bahrain, then the Qeshm strike, then attacks on Kuwait and Bahrain). Picking one starting point tells only part of the story."
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "faa-ground-stop-blame",
+      "title": "After the nationwide FAA ground stop, Trump blames Biden and Democrats point to unspent money; fact-checkers say the problem spans decades",
+      "summary": "The FAA said the Nov. 13 nationwide ground stop came from a new router installed during a copper-to-fiber upgrade. Trump said the Biden administration made “an old and broken system worse.” Democrats asked why the Transportation Department has obligated only part of the $12.5 billion Congress gave it in 2025. Transportation Secretary Duffy now seeks $50.1 billion more. PolitiFact and FactCheck.org found modernization problems going back through administrations of both parties.",
+      "tags": [
+        "Aviation",
+        "FAA",
+        "Infrastructure",
+        "Congress"
+      ],
+      "overview": "FactCheck.org reports DOT says more than $4 billion of the $12.5 billion has been obligated. The money is available through Sept. 30, 2029. NextGen, the modernization program begun in 2003, had delivered about 16% of its expected benefits by the end of 2024, according to DOT’s inspector general. PolitiFact found that public records, audits and FAA investigations do not back Trump’s claims that Biden made the system worse or wired copper into fiber improperly. Biden-era Transportation Secretary Pete Buttigieg pushed back. On Nov. 18, DHS Secretary Markwayne Mullin and DNI Jay Clayton told House Homeland Security the week’s outages were unrelated maintenance and technical failures, not a coordinated or state-sponsored attack.",
+      "knownFacts": [
+        {
+          "claim": "DOT attributed the ground stop to a new router installed by a contractor as part of replacing copper wiring with fiber.",
+          "evidence": "FactCheck.org and PolitiFact, citing DOT and FAA.",
+          "sources": [
+            {
+              "name": "FactCheck.org — Unpacking the Partisan Finger-Pointing Over FAA Funding",
+              "url": "https://www.factcheck.org/2026/11/unpacking-the-partisan-finger-pointing-over-faa-funding/",
+              "date": "2026-11-17"
+            },
+            {
+              "name": "PolitiFact — Biden’s fault? Trump’s fault? Fact-checking the partisan blame game about the FAA ground stop",
+              "url": "https://politifact.com/article/2026/nov/17/faa-ground-stop-funding-biden-trump-fiber-router/",
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "claim": "DOT has obligated more than $4 billion of the $12.5 billion provided in 2025. The funds are available through FY2029.",
+          "evidence": "DOT spokesperson to FactCheck.org.",
+          "sources": [
+            {
+              "name": "FactCheck.org — Unpacking the Partisan Finger-Pointing Over FAA Funding",
+              "url": "https://www.factcheck.org/2026/11/unpacking-the-partisan-finger-pointing-over-faa-funding/",
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "claim": "Duffy raised his funding request to $50.1 billion after the ground stop.",
+          "evidence": "Nov. 17 letter to appropriations leaders, summarized by FactCheck.org.",
+          "sources": [
+            {
+              "name": "FactCheck.org — Unpacking the Partisan Finger-Pointing Over FAA Funding",
+              "url": "https://www.factcheck.org/2026/11/unpacking-the-partisan-finger-pointing-over-faa-funding/",
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "claim": "Officials told Congress the outages were not a coordinated or state-sponsored attack.",
+          "evidence": "Clayton testimony, Nov. 18, reported by PolitiFact.",
+          "sources": [
+            {
+              "name": "PolitiFact — Fact-checking DHS Secretary Mullin’s hearing on FAA ground stop, outages, dirty bombs",
+              "url": "https://politifact.com/article/2026/nov/18/mullin-hearing-threats-outages-faa-delays/",
+              "date": "2026-11-18"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "President Donald Trump (Truth Social, Nov. 15)",
+          "pieceTitle": "PolitiFact — Biden’s fault? Trump’s fault? Fact-checking the partisan blame game about the FAA ground stop",
+          "pieceUrl": "https://politifact.com/article/2026/nov/17/faa-ground-stop-funding-biden-trump-fiber-router/",
+          "claimMade": "The Biden administration’s FAA spent “big money … unwisely, making an old and broken system worse than when they began.”",
+          "whyInaccurate": "PolitiFact found that available audits and FAA investigations do not substantiate claims that the Biden administration made the system worse or improperly wired copper into fiber. FactCheck.org documents modernization delays and cost overruns spanning the Bush, Obama, Trump and Biden administrations.",
+          "severity": "misleading"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "selective_emphasis",
+          "description": "Single-administration blame for a decades-old problem.",
+          "example": "Both parties’ messaging after the ground stop.",
+          "howItMisleads": "Pinning the failure on one president, or on unspent money alone, ignores a 20-plus-year record of delays that experts say had no single cause."
         }
       ]
     },
     {
       "rank": 5,
-      "id": "jensen-huang-resigns-nvidia",
-      "title": "Jensen Huang resigns as Nvidia CEO after affair reports; DOJ says it hasn’t determined whether Alice Huang was a Chinese spy",
-      "summary": "Nvidia announced Nov. 12 that co-founder Jensen Huang resigned as CEO, president and board member, effective immediately; CFO Colette Kress is interim CEO. The exit followed reports of an affair with Alice Huang, a Megaspeed executive U.S. officials reportedly suspect of working for Chinese intelligence, and a second reported affair with an Nvidia executive. Attorney General Todd Blanche said the FBI is investigating but no conclusion has been reached.",
+      "id": "tech-outages-conspiracy",
+      "title": "A week of tech outages fuels ‘coordinated attack’ theories; officials and experts find no link",
+      "summary": "Microsoft, the FAA, JPMorgan Chase, United Airlines, Apple and an NSA network all had outages within days, and posts across the spectrum called it a coordinated or AI cyberattack. Companies blamed internal software, hardware or updates. Secretary of State Rubio said there was “zero evidence” of a link. One real attack did happen: a Nov. 16 supply-chain compromise of Optimizely scripts that hit 178 organizations’ websites. It was a separate incident.",
+      "tags": [
+        "Misinformation",
+        "Cybersecurity",
+        "Tech",
+        "Culture"
+      ],
+      "overview": "NBC counted at least five major U.S. systems failing within a week. BBC reports every affected company or agency said its problem was not cyber-related. Conservative influencer Nalin Haley posted that “This is an AI cyberattack,” while a Democratic strategist on Bluesky asked whether it was a “coincidence.” PolitiFact says the evidence points to mundane causes and explains why people see patterns. It cites Axios’ estimate that about 30% of the most alarming posts were pushed by suspected bots. The Optimizely incident was confirmed by the company: attackers exploited a vulnerability to inject malicious JavaScript that skimmed cards and swapped crypto wallets for about 17 hours.",
+      "knownFacts": [
+        {
+          "claim": "Officials said the outages were unrelated and not hostile attacks.",
+          "evidence": "Rubio: “We are not under systemic attack.” DNI Clayton said the same to Congress.",
+          "sources": [
+            {
+              "name": "BBC News — Rubio says US not 'under systemic attack' after series of tech outages",
+              "url": "https://www.bbc.com/news/articles/crkgvxxwpwz2o",
+              "date": "2026-11-18"
+            },
+            {
+              "name": "PolitiFact — Fact-checking DHS Secretary Mullin’s hearing on FAA ground stop, outages, dirty bombs",
+              "url": "https://politifact.com/article/2026/nov/18/mullin-hearing-threats-outages-faa-delays/",
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "claim": "Affected companies cited software issues, hardware or internal updates.",
+          "evidence": "BBC and NBC reporting on Chase, United and Apple statements.",
+          "sources": [
+            {
+              "name": "BBC News — Rubio says US not 'under systemic attack' after series of tech outages",
+              "url": "https://www.bbc.com/news/articles/crkgvxxwpwz2o",
+              "date": "2026-11-18"
+            },
+            {
+              "name": "NBC News — A wave of tech outages raised fears of sabotage. The explanation may be much simpler.",
+              "url": "https://www.nbcnews.com/tech/security/microsoft-faa-chase-nsa-week-major-outages-tech-plan-conspiracy-down-rcna609876",
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "claim": "A Nov. 16 Optimizely supply-chain attack injected malware into 188 script snippets belonging to 178 organizations.",
+          "evidence": "TechTarget, citing Report URI and Optimizely.",
+          "sources": [
+            {
+              "name": "TechTarget — Optimizely supply chain attack turns trusted scripts against 178 orgs",
+              "url": "https://www.techtarget.com/news/optimizely-supply-chain-attack-turns-trusted-scripts-against-178-orgs/874997/",
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "claim": "Suspected bots pushed an estimated 30% of the most alarming posts.",
+          "evidence": "PolitiFact, citing Axios.",
+          "sources": [
+            {
+              "name": "PolitiFact — Two reasons people think recent tech failures must be connected: our brains and online platforms",
+              "url": "https://politifact.com/article/2026/nov/20/technology-outages-travel-disruptions-cyberattack/",
+              "date": "2026-11-20"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "Nalin Haley (X post, Nov. 17)",
+          "pieceTitle": "PolitiFact — Two reasons people think recent tech failures must be connected",
+          "pieceUrl": "https://politifact.com/article/2026/nov/20/technology-outages-travel-disruptions-cyberattack/",
+          "claimMade": "“We’re under attack in a way we’ve never seen before … This is an AI cyberattack.”",
+          "whyInaccurate": "PolitiFact found no evidence the outages were coordinated or connected. The best available information points to maintenance, one-off failures or isolated incidents. Affected companies and U.S. intelligence officials said the outages were not caused by hostile actors.",
+          "severity": "misleading"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Pattern-seeking amplified by algorithms.",
+          "example": "“Coincidence???” posts listing outages side by side.",
+          "howItMisleads": "Listing unrelated failures together suggests a shared cause the record does not show. The one confirmed attack (Optimizely) was a different kind of incident."
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "jeffries-speaker-nominee",
+      "title": "House Democrats nominate Hakeem Jeffries for speaker, 251–11; Katherine Clark will be the first woman majority leader",
+      "summary": "In a recorded caucus vote on Nov. 18, House Democrats picked Hakeem Jeffries to be speaker in the next Congress, putting him on track to be the first Black speaker when the full House votes in January. Katherine Clark was chosen as majority leader, the first woman in that job, and Pete Aguilar as majority whip, the first Latino whip. Eleven members opposed Jeffries.",
+      "tags": [
+        "Congress",
+        "House",
+        "Democrats",
+        "Leadership"
+      ],
+      "overview": "Jeffries asked for a recorded vote although he had no announced opponent. Roll Call says the margin suggests he will clear 218 easily on the floor. Seven of the 11 dissenters, all incoming progressives, said talks with leadership were “ongoing” and cited Medicare for All, ICE, money in politics and Gaza. Ted Lieu was elected caucus chair. Jeffries has outlined a health care agenda, immigration legislation and investigations of the Trump administration, and said Democrats would hold “the crooks accountable, not for partisan reasons, but for patriotic ones.”",
+      "knownFacts": [
+        {
+          "claim": "Jeffries won the caucus nomination 251–11.",
+          "evidence": "Roll Call and CBS News, Nov. 18.",
+          "sources": [
+            {
+              "name": "Roll Call — Democrats nominate Jeffries to be House speaker, a historic first",
+              "url": "https://www.rollcall.com/2026/11/18/democrats-nominate-jeffries-to-be-house-speaker-a-historic-first",
+              "date": "2026-11-18"
+            },
+            {
+              "name": "CBS News — Jeffries wins Democratic nomination for House speaker, paving way for historic election",
+              "url": "https://www.cbsnews.com/news/house-democrats-hakeem-jeffries-speaker-nomination-progressives/",
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "claim": "Clark will be the first woman majority leader, and Aguilar the first Latino majority whip.",
+          "evidence": "Roll Call, Nov. 18.",
+          "sources": [
+            {
+              "name": "Roll Call — Democrats nominate Jeffries to be House speaker, a historic first",
+              "url": "https://www.rollcall.com/2026/11/18/democrats-nominate-jeffries-to-be-house-speaker-a-historic-first",
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "claim": "Seven of the dissenters said talks with leadership were ongoing.",
+          "evidence": "Statement quoted by Roll Call.",
+          "sources": [
+            {
+              "name": "Roll Call — Democrats nominate Jeffries to be House speaker, a historic first",
+              "url": "https://www.rollcall.com/2026/11/18/democrats-nominate-jeffries-to-be-house-speaker-a-historic-first",
+              "date": "2026-11-18"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "selective_emphasis",
+          "description": "“Divided majority” versus “unified majority.”",
+          "example": "Coverage focused on the 11 defections, or on the lopsided margin.",
+          "howItMisleads": "Both are true. The vote shows overwhelming support plus a small organized bloc still bargaining. Neither alone predicts how the caucus will vote on legislation."
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "anthropic-ipo-ai-backlash",
+      "title": "Anthropic’s record IPO meets AI-bubble and anti-AI protests",
+      "summary": "Anthropic, the maker of Claude, raised $81.3 billion in the largest IPO on record and began trading on Nasdaq on Nov. 19. It opened at $111.50 against an $83 offer price and closed at $97.17, worth about $1.8 trillion fully diluted, CNBC reported. Anti-AI protesters rallied outside Nasdaq in Times Square and at Anthropic’s San Francisco headquarters. Several were arrested in New York.",
+      "tags": [
+        "AI",
+        "Business",
+        "Tech",
+        "Culture"
+      ],
+      "overview": "CNBC reports revenue of $33.24 billion for the nine months through Sept. 30, up about 1,200%, along with a $104 billion net loss. Most of that loss, about $94.3 billion, came from fair-value changes on convertible notes and similar instruments. The seven co-founders keep majority voting control. CNBC notes the company has been criticized by Trump and other officials over its positions on safety, regulation and national security. The Guardian reports protesters raised concerns about the environment, jobs, ICE and surveillance, and recursive self-improvement, under slogans such as “STOP TECH OLIGARCHS.”",
+      "knownFacts": [
+        {
+          "claim": "Anthropic raised $81.3 billion at $83 a share, the largest IPO on record, and closed its first day at $97.17.",
+          "evidence": "CNBC live coverage; AP.",
+          "sources": [
+            {
+              "name": "CNBC — Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI",
+              "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+              "date": "2026-11-19"
+            },
+            {
+              "name": "AP News — Anthropic surges in market debut after biggest IPO on record",
+              "url": "https://apnews.com/article/anthropic-ipo-nasdaq-ai-b6a74b8949021207dc162fcc876c4649",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Revenue for the nine months to Sept. 30 was $33.24 billion, with a $104 billion net loss mostly from non-cash fair-value changes.",
+          "evidence": "Prospectus figures reported by CNBC.",
+          "sources": [
+            {
+              "name": "CNBC — Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI",
+              "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Protesters rallied in New York and San Francisco, and several were arrested in New York.",
+          "evidence": "The Guardian, Nov. 19.",
+          "sources": [
+            {
+              "name": "The Guardian — Protesters rally against Anthropic in New York and San Francisco after $2tn stock market debut",
+              "url": "https://www.theguardian.com/technology/2026/nov/19/anthropic-ipo-protests",
+              "date": "2026-11-19"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "headline",
+          "description": "“$2 trillion” versus closing value.",
+          "example": "Headlines citing a $2 trillion valuation.",
+          "howItMisleads": "The stock briefly passed $2 trillion intraday but closed at about $1.8 trillion fully diluted, per CNBC."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Loss headlines without context.",
+          "example": "Citing the $104 billion loss as proof of a bubble.",
+          "howItMisleads": "Most of the loss was an accounting fair-value charge, not cash spent. That doesn’t settle the valuation debate, but it changes what the number means."
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "us-venezuela-military-deal",
+      "title": "Hegseth signs a deal in Caracas restoring U.S.–Venezuela military ties, less than a year after Maduro’s capture",
+      "summary": "On Nov. 18, Defense Secretary Pete Hegseth signed a military cooperation agreement with Venezuela’s interim government, led by Delcy Rodríguez, Maduro’s former vice president. It restores ties Hugo Chávez cut in 2005. Few details were released. Rodríguez mentioned training, equipment and technology. Hegseth said Venezuela had gone from a regional threat to “a compliant security partner.”",
+      "tags": [
+        "Foreign policy",
+        "Venezuela",
+        "Pentagon",
+        "Drug war"
+      ],
+      "overview": "The deal comes less than a year after U.S. forces seized Nicolás Maduro in a Jan. 3 raid. Maduro and his wife are in custody in New York on drug-trafficking and other charges, which they deny. Speaking at the U.S. Embassy, Hegseth warned “narco-terrorists” that “we will hunt you down … and we will kill you,” and tied the deal to the U.S.-led Americas Counter Cartel Coalition. He then traveled to Colombia. BBC reports no published details on bases or troop deployments.",
+      "knownFacts": [
+        {
+          "claim": "The U.S. and Venezuela signed a military cooperation agreement in Caracas on Nov. 18.",
+          "evidence": "AP; BBC.",
+          "sources": [
+            {
+              "name": "AP News — US and Venezuela sign a deal to reestablish military ties, Hegseth says in visit to Caracas",
+              "url": "https://apnews.com/article/hegseth-venezuela-maduro-trump-e02dd6173e575c644a37dd417d84296d",
+              "date": "2026-11-18"
+            },
+            {
+              "name": "BBC News — Venezuela signs military deal with US less than a year after Maduro's removal",
+              "url": "https://www.bbc.com/news/articles/cmwy8pyqlq5vo",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Military cooperation had been ended by Chávez in 2005.",
+          "evidence": "BBC.",
+          "sources": [
+            {
+              "name": "BBC News — Venezuela signs military deal with US less than a year after Maduro's removal",
+              "url": "https://www.bbc.com/news/articles/cmwy8pyqlq5vo",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Few details of the agreement have been released.",
+          "evidence": "BBC; Rodríguez cited training, equipment and technology.",
+          "sources": [
+            {
+              "name": "BBC News — Venezuela signs military deal with US less than a year after Maduro's removal",
+              "url": "https://www.bbc.com/news/articles/cmwy8pyqlq5vo",
+              "date": "2026-11-19"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Compliant partner” framing.",
+          "example": "Hegseth’s description of Venezuela’s interim government.",
+          "howItMisleads": "The term reflects U.S. leverage after Maduro’s removal. The deal’s actual terms haven’t been published, so claims about its scope, either way, can’t yet be checked."
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "jensen-huang-misled-lawyer",
+      "title": "Reuters: Jensen Huang told Nvidia’s top lawyer his Alice Huang ties were routine business; spy question still unresolved",
+      "summary": "Reuters reported that Jensen Huang, who resigned as Nvidia CEO on Nov. 12, told general counsel Tim Teter and other leaders in October that his dealings with Megaspeed executive Alice Huang were standard customer business, before he admitted being unfaithful to his wife. Megaspeed said Alice Huang left in August 2025 and has opened an internal probe. Reuters has not verified whether she worked for Beijing, and China denies she is a spy.",
       "tags": [
         "Business",
         "AI",
         "China",
         "National security"
       ],
-      "overview": "The Verge reports the board accepted Huang’s resignation after a late Wednesday meeting and named former Synopsys CEO Harvey C. Jones Nvidia’s first board chair. Huang admitted Nov. 8 that he had been “unfaithful.” The story turned political fast because of Huang’s close relationship with Trump and questions about chip exports to China. On the record: Blanche said the DOJ has not determined whether Alice Huang was a spy; Trump said “I don’t know if that’s been determined yet”; Beijing denies it; and Singapore said its separate investigation of her did not concern espionage (Reuters). Much online commentary is treating the spy allegation as proven.",
+      "overview": "Reuters reviewed October messages on condition of not quoting them verbatim. It also reported Huang discussed legal action against The New York Times over 2025 reporting, though no suit was filed. Nvidia’s independent directors hired Wachtell, Lipton, Rosen & Katz on Nov. 10 to investigate. The Times has reported that U.S. intelligence officials believe Alice Huang is a Chinese intelligence asset. Megaspeed, a Singapore-based Nvidia cloud partner, says reports about its business and supply chain are “not supported by verifiable evidence.” Nvidia shares were down more than 30% from their Oct. 6 high, per Reuters.",
       "knownFacts": [
         {
-          "claim": "Huang resigned as CEO, president and director; Colette Kress is interim CEO and the board is searching for a permanent chief.",
-          "evidence": "Nvidia’s announcement and The Verge.",
+          "claim": "Huang described his Alice Huang interactions to Nvidia leaders as routine customer dealings.",
+          "evidence": "Reuters, citing two sources and internal messages it reviewed.",
           "sources": [
             {
-              "name": "NVIDIA Investor Relations — NVIDIA Announces CEO Transition",
-              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx",
-              "date": "2026-11-12"
-            },
-            {
-              "name": "The Verge — Nvidia CEO Jensen Huang resigns amid spy, affair scandals",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1031689/jensen-huang-fired-nvidia",
-              "date": "2026-11-12"
+              "name": "Reuters — Ex-Nvidia CEO misled top lawyer on affair with Chinese businesswoman, sources say",
+              "url": "https://www.reuters.com/5f374b32b07b/world/china/ex-nvidia-ceo-misled-top-lawyer-affair-with-chinese-businesswoman-sources-say-2026-11-14/",
+              "date": "2026-11-14"
             }
           ]
         },
         {
-          "claim": "The Justice Department has not determined whether Alice Huang was a Chinese spy; the FBI is investigating.",
-          "evidence": "Blanche at a Nov. 12 press conference and Trump in an interview, per Reuters.",
+          "claim": "Megaspeed says Alice Huang left the company in August 2025 and it has hired outside counsel for an internal probe.",
+          "evidence": "Megaspeed statement to CNBC, Nov. 15.",
           "sources": [
             {
-              "name": "Reuters via The Economic Times — US yet to determine if Alice Huang was Chinese spy, Trump, Blanche say",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-yet-to-determine-if-alice-huang-was-chinese-spy-trump-blanche-say-fbi-investigation-underway/articleshow/135785790.cms",
-              "date": "2026-11-12"
+              "name": "CNBC — Megaspeed says Alice Huang left in 2025 as it launches internal probe",
+              "url": "https://www.cnbc.com/2026/11/15/megaspeed-alice-huang-probe-nvidia-scandal.html",
+              "date": "2026-11-15"
             }
           ]
         },
         {
-          "claim": "Singapore said its investigation of Alice Huang did not concern espionage; Beijing denies she is a spy.",
-          "evidence": "Reuters.",
+          "claim": "Whether Alice Huang worked for Chinese intelligence has not been established publicly.",
+          "evidence": "Reuters says it has not verified it; Beijing denies it.",
           "sources": [
             {
-              "name": "Reuters via The Economic Times — US yet to determine if Alice Huang was Chinese spy, Trump, Blanche say",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-yet-to-determine-if-alice-huang-was-chinese-spy-trump-blanche-say-fbi-investigation-underway/articleshow/135785790.cms",
-              "date": "2026-11-12"
+              "name": "Reuters — Ex-Nvidia CEO misled top lawyer on affair with Chinese businesswoman, sources say",
+              "url": "https://www.reuters.com/5f374b32b07b/world/china/ex-nvidia-ceo-misled-top-lawyer-affair-with-chinese-businesswoman-sources-say-2026-11-14/",
+              "date": "2026-11-14"
             }
           ]
         }
@@ -367,306 +687,65 @@
       "narratives": [
         {
           "type": "guilt_by_association",
-          "description": "An unproven spy allegation treated as settled.",
-          "example": "Posts calling Alice Huang a confirmed Chinese agent and using that to argue chip-export policy was compromised.",
-          "howItMisleads": "The allegation rests on reporting citing U.S. intelligence officials. The attorney general says it hasn’t been determined. Treat it as an open investigation until officials say otherwise."
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "alaska-senate-peltola-lead",
-      "title": "Alaska, the last uncalled Senate race: Peltola’s lead grows to about 5,800 votes ahead of Nov. 18 final count",
-      "summary": "Democrat Mary Peltola led Republican Sen. Dan Sullivan 49.1% to 46.8% in first-choice votes after a Nov. 12 count, a margin of about 5,800 with more than 256,000 ballots counted. Final counting and any ranked-choice tabulation are set for Nov. 18; certification is due Nov. 25. Preliminary ballot-level data suggest Peltola stays ahead even after ranked-choice transfers.",
-      "tags": [
-        "Midterms",
-        "Senate",
-        "Alaska",
-        "Ranked-choice voting"
-      ],
-      "overview": "The Anchorage Daily News reports Peltola’s lead grew by about 1,825 votes from Wednesday to Thursday. If no one tops 50%, the lowest finishers are eliminated: Republican Gerald Heikes (about 2.1%) and Dan J. Sullivan (about 1.6%), the similarly named candidate at the center of the ‘decoy’ controversy. Courts are busy too. A federal judge dismissed the Justice Department’s pre-election suit to delay certification, and DOJ appealed to the Ninth Circuit. On Nov. 11 a state judge denied Peltola’s campaign’s request for names of voters whose absentee ballots were rejected, saying the records are preliminary and not public during counting.",
-      "knownFacts": [
-        {
-          "claim": "Peltola led Sullivan by about 5,800 first-choice votes, 49.1% to 46.8%, after the Nov. 12 count.",
-          "evidence": "Anchorage Daily News.",
-          "sources": [
-            {
-              "name": "Anchorage Daily News — Peltola, Kreiss-Tomkins grow leads after latest ballot counts in Alaska",
-              "url": "https://www.adn.com/politics/2026/11/12/peltola-kreiss-tomkins-grow-leads-after-latest-ballot-counts-in-alaska/",
-              "date": "2026-11-12"
-            }
-          ]
-        },
-        {
-          "claim": "Final ballot counting is set for Nov. 18 and certification for Nov. 25.",
-          "evidence": "ADN and Alaska Beacon.",
-          "sources": [
-            {
-              "name": "Anchorage Daily News — Peltola, Kreiss-Tomkins grow leads after latest ballot counts in Alaska",
-              "url": "https://www.adn.com/politics/2026/11/12/peltola-kreiss-tomkins-grow-leads-after-latest-ballot-counts-in-alaska/",
-              "date": "2026-11-12"
-            },
-            {
-              "name": "Alaska Beacon — Judge dismisses petition by Peltola campaign seeking names of rejected absentee voters",
-              "url": "https://alaskabeacon.com/2026/11/11/judge-dismisses-petition-by-peltola-campaign-seeking-names-of-rejected-absentee-voters/",
-              "date": "2026-11-11"
-            }
-          ]
-        },
-        {
-          "claim": "A state judge denied the Peltola campaign’s request for names of rejected absentee voters.",
-          "evidence": "Anchorage Superior Court Judge Thomas Matthews ruled Nov. 11, per Alaska Beacon.",
-          "sources": [
-            {
-              "name": "Alaska Beacon — Judge dismisses petition by Peltola campaign seeking names of rejected absentee voters",
-              "url": "https://alaskabeacon.com/2026/11/11/judge-dismisses-petition-by-peltola-campaign-seeking-names-of-rejected-absentee-voters/",
-              "date": "2026-11-11"
-            }
-          ]
-        },
-        {
-          "claim": "A federal judge dismissed DOJ’s suit to delay certification; DOJ appealed to the Ninth Circuit.",
-          "evidence": "Fox News reported the dismissal and planned appeal; the 9th Circuit docket is No. 26-7304.",
-          "sources": [
-            {
-              "name": "Fox News — DOJ set to appeal ruling in Alaska Senate race dispute over ‘Decoy Dan’",
-              "url": "https://www.foxnews.com/politics/doj-set-appeal-ruling-alaska-senate-race-dispute-over-decoy-dan",
-              "date": "2026-11-01"
-            },
-            {
-              "name": "CourtListener — United States of America v. State of Alaska, et al., No. 26-7304 (9th Cir.)",
-              "url": "https://www.courtlistener.com/docket/75055469/united-states-of-america-v-state-of-alaska-et-al/",
-              "date": "2026-11"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "‘Decoy’ claims as grounds to halt certification.",
-          "example": "DOJ’s case sought to delay certification over alleged voter confusion between two Dan Sullivans.",
-          "howItMisleads": "Judge Gleason found the government hadn’t shown how it could determine voter intent while protecting ballot secrecy. Claims about the candidate’s recruitment are separate from whether ballots were counted correctly."
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "trump-mexico-tariffs-caravan",
-      "title": "Trump threatens to double tariffs on Mexico unless it stops a migrant caravan of about 1,500 people",
-      "summary": "On Nov. 12, Trump posted that Mexico must stop migrants walking north “NOW” or tariffs would be “IMMEDIATELY DOUBLED,” naming Texas’ incoming Democratic governor, Gina Hinojosa. Reuters says about 1,500 people, mostly Central Americans, left Tapachula on Tuesday, hoping the Democratic Congress opens new paths. Mexico’s President Claudia Sheinbaum says no caravans have reached the U.S. border since Trump returned and Mexico is working to return the migrants home.",
-      "tags": [
-        "Immigration",
-        "Tariffs",
-        "Mexico",
-        "Border"
-      ],
-      "overview": "Homeland Security Secretary Markwayne Mullin said the caravan “will NOT be allowed to enter.” Sheinbaum promised “no acts of repression.” Reuters notes the administration’s policies have mostly stopped the flow of migrants to the southern border, and that Trump told 60 Minutes that the deportation force had been “too tough” and he was open to an immigration deal with Democrats. The U.S. and Mexico are negotiating a trade deal after Trump declined in July to extend USMCA.",
-      "knownFacts": [
-        {
-          "claim": "Trump threatened to double tariffs on Mexico if it does not stop the caravan.",
-          "evidence": "Reuters quotes the post.",
-          "sources": [
-            {
-              "name": "Reuters via Investing.com — Trump threatens to double tariffs on Mexico if it does not halt migrants",
-              "url": "https://www.investing.com/news/general-news/trump-threatens-to-double-tariffs-on-mexico-if-it-does-not-halt-migrants-5021419",
-              "date": "2026-11-12"
-            }
-          ]
-        },
-        {
-          "claim": "An estimated 1,500 people left Tapachula on Nov. 10.",
-          "evidence": "Reuters.",
-          "sources": [
-            {
-              "name": "Reuters via Investing.com — Trump threatens to double tariffs on Mexico if it does not halt migrants",
-              "url": "https://www.investing.com/news/general-news/trump-threatens-to-double-tariffs-on-mexico-if-it-does-not-halt-migrants-5021419",
-              "date": "2026-11-12"
-            }
-          ]
-        },
-        {
-          "claim": "Sheinbaum said no migrant caravans have reached the U.S. border since Trump returned to office.",
-          "evidence": "Reuters.",
-          "sources": [
-            {
-              "name": "Reuters via Investing.com — Trump threatens to double tariffs on Mexico if it does not halt migrants",
-              "url": "https://www.investing.com/news/general-news/trump-threatens-to-double-tariffs-on-mexico-if-it-does-not-halt-migrants-5021419",
-              "date": "2026-11-12"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "A walking group that just left southern Mexico framed as an imminent invasion tied to Democrats’ win.",
-          "example": "“Here we go again!” and naming Texas’ “VERY LIBERAL NEW GOVERNOR.”",
-          "howItMisleads": "The incoming governor doesn’t take office until January, and Mexico says caravans haven’t reached the border in this term. The real policy fight is over tariffs and a pending trade deal."
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "chappelle-kirk-jokes-backlash",
-      "title": "Dave Chappelle and a liberal podcast face backlash over Charlie Kirk assassination jokes; Erika Kirk calls it ‘moral decay’",
-      "summary": "At a Nov. 7 Madison Square Garden show, Dave Chappelle said that since Charlie Kirk was murdered, “I feel better,” according to leaked fan videos. Days earlier, “I’ve Had It” hosts Jennifer Welch and Angie Sullivan laughed at a joke about Kirk, then apologized after sponsors including Cash App left. Erika Kirk condemned “leftist podcasters, comedians, and commentators” laughing about political assassination.",
-      "tags": [
-        "Culture",
-        "Political violence",
-        "Comedy",
-        "Media"
-      ],
-      "overview": "The LA Times notes the show was supposed to be phone-free. Piers Morgan called the remark “disgusting,” and Elon Musk wrote “Dave Chappelle is cruel.” NBC notes some conservatives had embraced Chappelle for his jokes about transgender people. Michael Che also joked about Kirk’s murder in his October Netflix special. Charlie Kirk was shot and killed in September 2025 at Utah Valley University; Tyler Robinson has been charged. Chappelle’s representatives didn’t respond to requests for comment.",
-      "knownFacts": [
-        {
-          "claim": "Chappelle said “I feel better” since Kirk’s murder at a Nov. 7 Madison Square Garden show.",
-          "evidence": "Fan videos quoted by the LA Times and NBC News.",
-          "sources": [
-            {
-              "name": "Los Angeles Times — Dave Chappelle’s comment about Charlie Kirk’s death during tour stop sparks backlash",
-              "url": "https://www.latimes.com/california/story/2026-11-08/dave-chappelle-comment-about-charlie-kirks-death-sparks-backlash",
-              "date": "2026-11-08"
-            },
-            {
-              "name": "NBC News — Erika Kirk blasts ‘beyond disgusting’ jokes after Dave Chappelle mocks Charlie Kirk’s assassination",
-              "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/erika-kirk-blasts-disgusting-jokes-dave-chappelle-mocks-charlie-kirk-a-rcna608371",
-              "date": "2026-11-09"
-            }
-          ]
-        },
-        {
-          "claim": "The “I’ve Had It” hosts apologized and lost sponsors, including Cash App.",
-          "evidence": "LA Times and NBC News.",
-          "sources": [
-            {
-              "name": "Los Angeles Times — Dave Chappelle’s comment about Charlie Kirk’s death during tour stop sparks backlash",
-              "url": "https://www.latimes.com/california/story/2026-11-08/dave-chappelle-comment-about-charlie-kirks-death-sparks-backlash",
-              "date": "2026-11-08"
-            },
-            {
-              "name": "NBC News — Erika Kirk blasts ‘beyond disgusting’ jokes after Dave Chappelle mocks Charlie Kirk’s assassination",
-              "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/erika-kirk-blasts-disgusting-jokes-dave-chappelle-mocks-charlie-kirk-a-rcna608371",
-              "date": "2026-11-09"
-            }
-          ]
-        },
-        {
-          "claim": "Erika Kirk said a culture that laughs at assassination shows “profound moral decay.”",
-          "evidence": "Her X post, quoted by NBC News.",
-          "sources": [
-            {
-              "name": "NBC News — Erika Kirk blasts ‘beyond disgusting’ jokes after Dave Chappelle mocks Charlie Kirk’s assassination",
-              "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/erika-kirk-blasts-disgusting-jokes-dave-chappelle-mocks-charlie-kirk-a-rcna608371",
-              "date": "2026-11-09"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "culture_war",
-          "description": "A few performers’ jokes scaled up to “the left.”",
-          "example": "“Leftist podcasters, comedians, and commentators laugh about political assassination.”",
-          "howItMisleads": "The documented cases are specific people, and some drew criticism and sponsor exits from across the spectrum. Chappelle was recently praised by conservatives. Judge the speakers, not a whole political camp."
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "gas-prices-conspiracy",
-      "title": "Viral claim says gas companies inflated prices to make voters blame Trump; prices have been falling since September",
-      "summary": "Posts circulating after the election said falling gas prices prove “the gas companies purposely increased the prices so you would blame Trump and vote blue.” PolitiFact rated it False. The U.S. average peaked at $4.48 on Sept. 21 and fell every week before the Nov. 3 election, dropping below $4 the week of Nov. 9.",
-      "tags": [
-        "Economy",
-        "Gas prices",
-        "Misinformation",
-        "Iran war"
-      ],
-      "overview": "PolitiFact says the posts came from accounts including one named “Republican Party” that isn’t official, and conservative influencer David J. Harris Jr., who said the prices “had nothing to do with the Iran war.” Analysts including GasBuddy’s Patrick De Haan point to normal fall declines (less driving, cheaper winter blend) and higher Middle East oil exports. The national average was about $3.94 on Nov. 11.",
-      "knownFacts": [
-        {
-          "claim": "U.S. gas prices peaked Sept. 21 at $4.48 and fell weekly before the election.",
-          "evidence": "PolitiFact, citing price data.",
-          "sources": [
-            {
-              "name": "PolitiFact — Falling gas prices aren’t proof gas companies inflated prices to hurt Trump",
-              "url": "https://politifact.com/factchecks/2026/nov/11/social-media/gas-prices-election-trump-iran-war/",
-              "date": "2026-11-11"
-            }
-          ]
-        },
-        {
-          "claim": "The national average fell below $4 the week of Nov. 9, about $3.94 on Nov. 11.",
-          "evidence": "PolitiFact.",
-          "sources": [
-            {
-              "name": "PolitiFact — Falling gas prices aren’t proof gas companies inflated prices to hurt Trump",
-              "url": "https://politifact.com/factchecks/2026/nov/11/social-media/gas-prices-election-trump-iran-war/",
-              "date": "2026-11-11"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [
-        {
-          "outlet": "Social media posts (incl. an unofficial “Republican Party” Instagram account and David J. Harris Jr.)",
-          "pieceTitle": "PolitiFact — Falling gas prices aren’t proof gas companies inflated prices to hurt Trump",
-          "pieceUrl": "https://politifact.com/factchecks/2026/nov/11/social-media/gas-prices-election-trump-iran-war/",
-          "claimMade": "Gas companies purposely raised prices so voters would blame Trump and vote Democratic.",
-          "whyInaccurate": "Prices began falling in late September, well before the election, following seasonal patterns and Gulf export increases. U.S. gas companies have little power over globally set oil prices. Rated False.",
-          "severity": "false"
-        }
-      ],
-      "narratives": [
-        {
-          "type": "selective_emphasis",
-          "description": "Timing treated as motive.",
-          "example": "Prices dropped after the election, so they must have been rigged before it.",
-          "howItMisleads": "The decline started six weeks earlier. Picking a post-election starting point hides the trend."
+          "description": "Affair coverage merged with espionage conclusions.",
+          "example": "Posts treating the spy allegation as proven.",
+          "howItMisleads": "U.S. suspicions are reported, but no charge or public finding exists. The documented misconduct so far concerns disclosure to the company, not proven espionage."
         }
       ]
     },
     {
       "rank": 10,
-      "id": "clancy-retrial-cleared",
-      "title": "Judge rules Lindsay Clancy can be retried for murder, rejecting her double-jeopardy bid",
-      "summary": "On Nov. 9, Massachusetts Superior Court Judge William F. Sullivan denied Lindsay Clancy’s motion to dismiss, ruling that the September jury deadlock created a “manifest need” for a mistrial, so a retrial does not violate double jeopardy. No retrial date has been set.",
+      "id": "clancy-retrial-sjc",
+      "title": "Lindsay Clancy retrial set for March 29; Massachusetts’ highest court agrees to hear her double-jeopardy appeal first",
+      "summary": "On Nov. 16, Judge William Sullivan scheduled Lindsay Clancy’s retrial for March 29, 2027, after rejecting her double-jeopardy bid the week before. On Nov. 19, Justice Elizabeth Dewar sent the issue to the full Supreme Judicial Court, which will hear arguments in January. The defense says it will not seek a stay, so the trial date stands for now.",
       "tags": [
         "Courts",
         "Postpartum psychosis",
         "Massachusetts",
         "Culture"
       ],
-      "overview": "Clancy’s defense never disputed that she killed her three children in January 2023; it argued she was not criminally responsible because of postpartum psychosis. The first trial ended with one holdout juror, whom other jurors accused of ignoring evidence; he later said through his attorney he “didn’t have any doubts” about her guilt. The judge said removing a juror “for their thought process” would have been beyond his authority. The case remains a flashpoint in online fights over maternal mental health and women’s accountability.",
+      "overview": "Clancy’s first trial ended in a mistrial after jurors deadlocked over whether she was criminally responsible for killing her three children in 2023. Her defense argues postpartum psychosis. Jurors said a lone holdout refused to apply the reasonable-doubt standard, and that juror later said he “didn’t have any doubts.” ABC reports prosecutors have suggested they will pursue the same first-degree murder charges. The defense says retrial would violate double jeopardy. More hearings are set for Dec. 30 and Feb. 18, per Boston 25 News.",
       "knownFacts": [
         {
-          "claim": "Judge Sullivan ruled Nov. 9 that a retrial does not violate double jeopardy.",
-          "evidence": "16-page ruling quoted by USA TODAY; also reported by AP.",
+          "claim": "The retrial is scheduled for March 29, 2027.",
+          "evidence": "NBC News and AP, Nov. 16.",
           "sources": [
             {
-              "name": "USA TODAY — Lindsay Clancy can be retried for murder, judge rules",
-              "url": "https://www.usatoday.com/story/news/nation/2026/11/09/lindsay-clancy-retried-murder-judge-ruling/92696226007/",
-              "date": "2026-11-09"
+              "name": "NBC News — Lindsay Clancy retrial scheduled for March over the strangulation deaths of her three children",
+              "url": "https://www.nbcnews.com/news/us-news/lindsay-clancy-will-face-retrial-march-deaths-three-children-rcna609608",
+              "date": "2026-11-16"
             },
             {
-              "name": "AP News — Judge’s ruling could clear the way for Lindsay Clancy to be tried again in the deaths of her 3 kids",
-              "url": "https://apnews.com/article/lindsay-clancy-murder-retrial-0be410ebca11e11c005ef16014353682",
-              "date": "2026-11-09"
+              "name": "AP News — Lindsay Clancy to face March retrial in deaths of her 3 children",
+              "url": "https://apnews.com/article/lindsay-clancy-postpartum-murder-retrial-e6e05bfda5a375eec0bb17dcaf7c4dee",
+              "date": "2026-11-16"
             }
           ]
         },
         {
-          "claim": "The defense argued Clancy wasn’t criminally responsible because of postpartum psychosis, and didn’t dispute the killings.",
-          "evidence": "USA TODAY.",
+          "claim": "The full Supreme Judicial Court will hear Clancy’s petition, with arguments expected in January.",
+          "evidence": "Single-justice order Nov. 19, reported by ABC and Reuters via NBC.",
           "sources": [
             {
-              "name": "USA TODAY — Lindsay Clancy can be retried for murder, judge rules",
-              "url": "https://www.usatoday.com/story/news/nation/2026/11/09/lindsay-clancy-retried-murder-judge-ruling/92696226007/",
-              "date": "2026-11-09"
+              "name": "ABC News — Lindsay Clancy's petition to be heard by Massachusetts Supreme Judicial Court",
+              "url": "https://abcnews.com/US/lindsay-clancy-files-appeal-ahead-march-2027-retrial/story?id=138277240",
+              "date": "2026-11-19"
+            },
+            {
+              "name": "NBC News (Reuters) — Massachusetts’ top court to hear Lindsay Clancy’s bid to toss murder charges",
+              "url": "https://www.nbcnews.com/news/us-news/massachusetts-top-court-hear-lindsay-clancys-bid-toss-murder-charges-rcna610366",
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "claim": "The defense said it will not seek a stay.",
+          "evidence": "ABC News.",
+          "sources": [
+            {
+              "name": "ABC News — Lindsay Clancy's petition to be heard by Massachusetts Supreme Judicial Court",
+              "url": "https://abcnews.com/US/lindsay-clancy-files-appeal-ahead-march-2027-retrial/story?id=138277240",
+              "date": "2026-11-19"
             }
           ]
         }
@@ -675,9 +754,9 @@
       "narratives": [
         {
           "type": "culture_war",
-          "description": "A legal question pulled into the gender and mental-health war.",
-          "example": "Online camps calling the ruling either justice for the children or punishment of postpartum illness.",
-          "howItMisleads": "The ruling decided only whether a hung jury allows a new trial. It said nothing about whether Clancy was legally insane. That question goes back to a jury."
+          "description": "Procedure read as a verdict on postpartum illness.",
+          "example": "Online camps treating each ruling as vindication or persecution.",
+          "howItMisleads": "These rulings concern only scheduling and double jeopardy. Whether Clancy was criminally responsible is still for a jury."
         }
       ]
     }
