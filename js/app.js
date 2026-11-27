@@ -8,6 +8,13 @@ const THEME_KEY = "ftb-theme";
 /** Current homepage edition. Archive entries may point at other JSON files via ?edition= path. */
 const ARCHIVE = [
   {
+    date: "2026-11-27",
+    title: "Week of November 27, 2026",
+    path: "data/edition-2026-11-27.json",
+    note: "Researched brief (Nov 23–29, 2026). Editorial prototype — verify sources.",
+    isDemo: false,
+  },
+  {
     date: "2026-11-20",
     title: "Week of November 20, 2026",
     path: "data/edition-2026-11-20.json",

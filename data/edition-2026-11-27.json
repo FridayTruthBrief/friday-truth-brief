@@ -1,0 +1,759 @@
+{
+  "editionDate": "2026-11-27",
+  "title": "Friday Truth Brief — Week of November 27, 2026",
+  "isDemo": false,
+  "methodology": "Coverage window Mon Nov 23–Sun Nov 29, 2026 (research through Fri Nov 27, Thanksgiving week). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "huang-reinstated-nvidia",
+      "title": "Nvidia reinstates Jensen Huang as CEO after Trump presses the board; Republicans join Democrats in pushing back",
+      "summary": "On Monday, Nov. 23, Nvidia’s board unanimously reinstated Jensen Huang as CEO, 11 days after he resigned over affairs that included one with a woman described as an alleged Chinese intelligence asset. The board said it relied on input from “senior levels” of the U.S. government. Trump took credit, saying “the board decided to do what we wanted them to do.” Lawmakers in both parties objected, and Huang is set to testify at a public Senate Banking hearing on Dec. 3.",
+      "tags": [
+        "Nvidia",
+        "National security",
+        "China",
+        "Congress"
+      ],
+      "overview": "Less than a week earlier, board chair Harvey Jones had said Nvidia would not rehire Huang, Reuters reported. The reversal sent Nvidia shares up 31.5% on Monday. Trump told CNBC his intervention was “very important” and later told the New York Post a pardon for Huang is “always an option” but probably not “necessary.” Reuters found Trump owns $11 million to $55 million in Nvidia stock; the White House says his portfolio is managed independently. Sen. Kevin Cramer (R-N.D.) said Huang might need “a babysitter” and urged passage of chip export-control legislation. Attorney General Todd Blanche declined to discuss his talks with Trump about Huang. Nvidia says its independent investigation into whether Huang was targeted by a foreign intelligence effort will continue.",
+      "knownFacts": [
+        {
+          "claim": "The board voted unanimously to reinstate Huang on Nov. 23, citing input from senior U.S. government officials that his return poses no national security risk.",
+          "evidence": "Nvidia’s press release; the Washington Post reports Trump spoke directly to the board and gave “assurances.”",
+          "sources": [
+            {
+              "name": "NVIDIA — NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+              "date": "2026-11-23"
+            },
+            {
+              "name": "The Washington Post — Nvidia reinstates Jensen Huang after Trump speaks ‘directly’ to board",
+              "url": "https://www.washingtonpost.com/technology/2026/11/23/nvidia-board-reinstates-jensen-huang-after-us-government-input/",
+              "date": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "claim": "The reversal came days after the board chair said Nvidia would not rehire Huang. Shares closed up 31.5%.",
+          "evidence": "Reuters, Nov. 23 (updated Nov. 25).",
+          "sources": [
+            {
+              "name": "Reuters — Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
+              "url": "https://www.reuters.com/3fec1b0a85a0/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/",
+              "date": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "claim": "Trump took credit and said a pardon is “always an option” but likely not needed.",
+          "evidence": "AP quotes Trump on CNBC; NBC quotes his New York Post interview.",
+          "sources": [
+            {
+              "name": "AP News — Nvidia CEO Jensen Huang pulls off an unlikely comeback in just 11 days",
+              "url": "https://apnews.com/article/nvidia-jensen-huang-chips-china-ai-fce355eac6dd81677f3005578c5c8ca4",
+              "date": "2026-11-23"
+            },
+            {
+              "name": "NBC News — Nvidia scandal sparks bipartisan concerns in Congress (live updates)",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-white-house-congress-2026-live-updates-rcna611009",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Republican senators, including Kevin Cramer and Pete Ricketts, criticized the move. Huang will testify before Senate Banking on Dec. 3.",
+          "evidence": "NBC live updates; Reuters; CNBC.",
+          "sources": [
+            {
+              "name": "NBC News — Nvidia scandal sparks bipartisan concerns in Congress (live updates)",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-white-house-congress-2026-live-updates-rcna611009",
+              "date": "2026-11-24"
+            },
+            {
+              "name": "Reuters — Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
+              "url": "https://www.reuters.com/3fec1b0a85a0/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/",
+              "date": "2026-11-23"
+            },
+            {
+              "name": "CNBC — Trump wanted Jensen Huang back. Now, the president is alone in Washington",
+              "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Nvidia’s board committee investigating possible foreign intelligence targeting of Huang has not finished its work.",
+          "evidence": "Nvidia says the investigation “will proceed to conclusion.”",
+          "sources": [
+            {
+              "name": "NVIDIA — NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+              "date": "2026-11-23"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Cleared” framing for an unfinished investigation.",
+          "example": "Coverage and posts treating the board’s statement or Trump’s comments as exoneration.",
+          "howItMisleads": "The board’s own release says its independent investigation is still underway, and Huang is due to testify Dec. 3. No public finding has resolved the espionage question either way."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Market rally as proof the decision was right.",
+          "example": "Highlighting the 31.5% one-day gain.",
+          "howItMisleads": "The stock move reflects investor views of Huang’s value to the company. It says nothing about the national-security questions lawmakers in both parties are raising."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "trump-gdp-fake-claim",
+      "title": "Trump calls pre-election GDP numbers “fake” and demands a probe after a routine revision raised Q3 growth to 4.3%",
+      "summary": "On Wednesday, Nov. 25, the Commerce Department’s Bureau of Economic Analysis revised third-quarter growth up to a 4.3% annual rate from its 3.4% advance estimate. On Thanksgiving, Trump called the earlier number “fake,” a “RECORD SETTING ERROR” issued “three weeks late,” and demanded an investigation. He offered no evidence. The revision came out on BEA’s previously announced schedule and is not a record.",
+      "tags": [
+        "Economy",
+        "GDP",
+        "Statistics",
+        "Truth Social"
+      ],
+      "overview": "BEA publishes three estimates of each quarter’s GDP as fuller data arrive. Axios reports the bureau attributed this larger-than-usual 0.9-point revision to updated software-price and retail-sales data showing stronger investment and consumer spending. CNBC found it was tied for 16th-largest among advance-to-second revisions since 1990 and smaller than the 1.2-point revision for Q2 2020, during Trump’s first term. The advance figure released five days before the election was already stronger than economists expected. BEA sits inside the Commerce Department, which is led by Trump ally Howard Lutnick. The White House also told CNBC the upward revision shows Trump’s policies are “delivering results.”",
+      "knownFacts": [
+        {
+          "claim": "BEA revised Q3 real GDP growth to 4.3% from 3.4% on Nov. 25, on its previously announced schedule.",
+          "evidence": "CNBC and Axios; AP notes BEA routinely updates its data.",
+          "sources": [
+            {
+              "name": "CNBC — Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+              "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "Axios — Trump demands investigation into GDP data revisions",
+              "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "AP News — Trump calls the pre-election GDP figures ‘fake’ and demands an investigation of Commerce Department",
+              "url": "https://apnews.com/article/trump-gdp-economy-midterms-4fd800b44005ae11f950f96ff62f876e",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "The revision was tied for 16th-largest since 1990 and smaller than the 1.2-point revision for Q2 2020.",
+          "evidence": "CNBC analysis of advance-to-second revisions; Axios notes the 2020 precedent.",
+          "sources": [
+            {
+              "name": "CNBC — Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+              "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "Axios — Trump demands investigation into GDP data revisions",
+              "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "BEA attributed the revision to updated software-price and retail-sales data.",
+          "evidence": "Reported by Axios.",
+          "sources": [
+            {
+              "name": "Axios — Trump demands investigation into GDP data revisions",
+              "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "Trump demanded an investigation in a Thanksgiving Truth Social post without presenting evidence.",
+          "evidence": "CBS News; AP.",
+          "sources": [
+            {
+              "name": "CBS News — Trump spends Thanksgiving at golf club, accuses Commerce Department of releasing “fake economic numbers”",
+              "url": "https://www.cbsnews.com/news/trump-thanksgiving-commerce-department-gdp-investigation/",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "AP News — Trump calls the pre-election GDP figures ‘fake’ and demands an investigation of Commerce Department",
+              "url": "https://apnews.com/article/trump-gdp-economy-midterms-4fd800b44005ae11f950f96ff62f876e",
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "President Donald Trump (Truth Social, Nov. 26)",
+          "pieceTitle": "CNBC — Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+          "pieceUrl": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+          "claimMade": "Officials “issued fake Economic Numbers, just prior to the Election, and corrected them yesterday, three weeks late, showing that the GDP was actually 4.3%, versus 3.4%, A RECORD SETTING ERROR.”",
+          "whyInaccurate": "CNBC reports the revision was tied for 16th-largest since 1990 and was smaller than a 1.2-point revision in 2020. CNBC and Axios report it was released on BEA’s previously announced schedule, not late. Advance GDP estimates are routinely revised as more complete data arrive.",
+          "severity": "false"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Routine revision recast as election tampering.",
+          "example": "“Massive, and purposeful, error” timed to hurt Republicans.",
+          "howItMisleads": "The pre-election estimate already showed strong growth, and both release dates were set in advance. No evidence of deliberate manipulation has been presented."
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "iran-war-thanksgiving",
+      "title": "Iran war grinds on: drone strike in Kuwait kills two Italians as U.S. officials debate targeting Iran’s leaders",
+      "summary": "A drone attack on an air-defense site in Kuwait on Thursday, Nov. 26, killed two Italian technicians working for Rheinmetall Italia. Kuwait and Italy blamed Iran; Tehran denied involvement. NBC reported on Nov. 24 that Trump administration officials are debating whether to target top Iranian leaders. On Thanksgiving, Trump told troops “we have victory at hand” and said the U.S. would “definitely hit Pickaxe Mountain” if strikes resume.",
+      "tags": [
+        "Iran",
+        "Middle East",
+        "Military",
+        "Kuwait"
+      ],
+      "overview": "Italian Foreign Minister Antonio Tajani said the two technicians died after Iranian drones targeted an air-defense surveillance station; a Pakistani national and a Kuwaiti army captain were injured. Iran’s foreign minister offered a joint investigation. According to NBC’s sources, officials who favor targeting Iran’s leaders argue it could end the war, while opponents warn it could make the remaining leadership dig in. Speaking to reporters at Mar-a-Lago, Trump downplayed reports that Russia and China shared intelligence with Iran, saying China is “very little involved,” and said he still wants a deal. The war began Feb. 28 with U.S. and Israeli strikes on Iran.",
+      "knownFacts": [
+        {
+          "claim": "Two Italian Rheinmetall Italia technicians were killed in a Nov. 26 drone attack on a Kuwaiti air-defense site; Iran denied responsibility.",
+          "evidence": "Reuters via NBC News; Al Jazeera.",
+          "sources": [
+            {
+              "name": "NBC News (Reuters) — Two Italians killed in attack on Kuwait site, Iran denies involvement",
+              "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "Al Jazeera — Trump downplays Russia, China support for Iran during talks with US troops",
+              "url": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops",
+              "date": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "claim": "Administration officials are internally debating targeting top Iranian leaders; no decision has been reported.",
+          "evidence": "NBC News, citing a U.S. official and a person familiar with the discussions.",
+          "sources": [
+            {
+              "name": "NBC News — Trump administration officials debating targeting Iran’s leaders, sources say",
+              "url": "https://www.nbcnews.com/politics/national-security/trump-administration-officials-debating-targeting-irans-leaders-source-rcna610889",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Trump told deployed troops victory is “at hand” and that a renewed strike would hit Pickaxe Mountain.",
+          "evidence": "Al Jazeera/AFP; CBS News.",
+          "sources": [
+            {
+              "name": "Al Jazeera — Trump downplays Russia, China support for Iran during talks with US troops",
+              "url": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops",
+              "date": "2026-11-27"
+            },
+            {
+              "name": "CBS News — Trump spends Thanksgiving at golf club, accuses Commerce Department of releasing “fake economic numbers”",
+              "url": "https://www.cbsnews.com/news/trump-thanksgiving-commerce-department-gdp-investigation/",
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Victory at hand” amid an expanding conflict.",
+          "example": "Trump: victory is “going to be whenever I want it to be.”",
+          "howItMisleads": "The same week brought new attacks on Gulf states and internal debate over escalation, per Reuters and NBC. Declaring imminent victory does not reflect a documented end point."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Attribution of the Kuwait strike.",
+          "example": "Posts asserting or denying Iranian responsibility as settled.",
+          "howItMisleads": "Kuwait and Italy say Iranian drones were responsible; Iran denies it and has proposed a joint investigation. No independent finding has been published."
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "section-301-tariffs-14-economies",
+      "title": "Trump administration proposes new tariffs on 14 economies, including China, the EU and Japan, over “excess capacity”",
+      "summary": "On Wednesday, Nov. 25, U.S. Trade Representative Jamieson Greer found that 14 economies’ industrial policies are “unreasonable” under Section 301 and proposed tariffs ranging up to 35% for Vietnam. Most rates fall between 15% and 20% and are capped by existing trade deals. Greer says they would not take effect for at least a couple of months. China, the EU, Japan and others objected.",
+      "tags": [
+        "Trade",
+        "Tariffs",
+        "China",
+        "EU"
+      ],
+      "overview": "The probes began in March, weeks after the Supreme Court struck down Trump’s emergency-powers tariffs. Greer told CNBC the new rates are mostly “a top up” of a few points, except for China, where a 20% rate on top of first-term duties would bring tariffs on Chinese goods to roughly 45%, according to a senior official. China’s commerce ministry said it reserves the right to take “necessary measures,” and the EU said it rejects the premise. Public comments are due Jan. 5, 2027, with hearings Jan. 25. Incoming Senate Finance chair Ron Wyden called it an attempt “to reconstruct his illegal global tariffs”; an AEI analyst said the China measures are too weak to change Beijing’s behavior.",
+      "knownFacts": [
+        {
+          "claim": "USTR made determinations against 14 economies and proposed tariffs, with hearings scheduled for Jan. 25, 2027.",
+          "evidence": "USTR press release, Nov. 25.",
+          "sources": [
+            {
+              "name": "USTR — USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity",
+              "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "Most proposed rates run 15%–20%; China’s 20% would push its total to about 45%. Greer said they won’t take effect for months.",
+          "evidence": "CNBC interview with Greer and senior official briefing.",
+          "sources": [
+            {
+              "name": "CNBC — U.S. proposes new tariffs on 14 trading partners, including China and the EU",
+              "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "China, the EU, Japan, Singapore and India pushed back.",
+          "evidence": "The Guardian, with AP and Reuters.",
+          "sources": [
+            {
+              "name": "The Guardian — China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
+              "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "headline",
+          "description": "“New tariffs” headlines vs. the details.",
+          "example": "Headlines implying immediate across-the-board hikes.",
+          "howItMisleads": "These are proposals subject to comment and hearings. USTR says many rates are capped at levels in existing deals, and Greer says the net change for most partners is a few percentage points."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Defiance after the midterms vs. continuity.",
+          "example": "Framing the move as a response to the election loss.",
+          "howItMisleads": "The investigations were opened in March under a process with set deadlines, though critics say they are a way to rebuild tariffs the Supreme Court struck down."
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "iowa-lead-azide-detonation",
+      "title": "Army detonates five tons of unstable explosives in Iowa; White House blames Obama, and data-center rumors spread",
+      "summary": "On Wednesday, Nov. 25, the Army detonated about five tons of degraded lead azide at the Iowa Army Ammunition Plant in Middletown, after lawsuits and a Trump-ordered pause delayed the blast. The EPA says real-time monitors have detected no airborne lead so far, and lab results on more than 1,000 samples are expected starting this week. The White House called it an “Obama-era” threat. Online, posts claimed the blast was a ploy to clear land for data centers.",
+      "tags": [
+        "Iowa",
+        "Military",
+        "Environment",
+        "Misinformation"
+      ],
+      "overview": "The New York Times reports that the stockpile dates to the Vietnam War and was moved to Iowa in 2009 after a 2005 base-closure order shut its Texas storage site. The Pentagon was concerned about aging stockpiles by 2004. The Times also found that in September 2025 the plant’s contractor sought bids to chemically neutralize the material, but the work wasn’t awarded. Crystallization was confirmed on March 11, 2026. Iowa Gov. Kim Reynolds said she learned of the plan only last week. Sen.-elect Josh Turek (D-Iowa) promised hearings. PolitiFact found no evidence linking the detonation to data-center plans.",
+      "knownFacts": [
+        {
+          "claim": "The Army detonated roughly five tons of lead azide on Nov. 25; officials reported no secondary explosions.",
+          "evidence": "NPR; Army statements.",
+          "sources": [
+            {
+              "name": "NPR — Army detonates nearly five tons of lead-based explosives in Iowa",
+              "url": "https://www.npr.org/2026/11/25/nx-s1-6052338/army-detonation-lead-explosives-iowa",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "EPA real-time monitors have detected no airborne lead so far; more than 1,000 post-detonation samples were collected and lab results are expected starting Nov. 27.",
+          "evidence": "EPA update, Nov. 26.",
+          "sources": [
+            {
+              "name": "U.S. EPA — EPA Provides Update on Sampling Following Yesterday’s Controlled Detonation at Iowa Army Ammunition Plant",
+              "url": "https://www.epa.gov/newsreleases/epa-provides-update-sampling-following-yesterdays-controlled-detonation-iowa-army",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "The stockpile was moved to Iowa in 2009 under a 2005 base-realignment order; the contractor sought neutralization bids in 2025 that were not awarded.",
+          "evidence": "New York Times reporting, citing Army filings and documents.",
+          "sources": [
+            {
+              "name": "The New York Times via The Philadelphia Inquirer — The Army knew much earlier of the explosive risk in Iowa, evidence suggests",
+              "url": "https://www.inquirer.com/news/nation-world/iowa-explosion-toxic-material-timeline-20261126.html",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "No evidence links the detonation to data-center development.",
+          "evidence": "PolitiFact, Nov. 24.",
+          "sources": [
+            {
+              "name": "PolitiFact — Iowa lead azide blasts a ploy to build data centers? Fact-checking claims about the Army’s plan",
+              "url": "https://politifact.com/article/2026/nov/24/iowa-lead-azide-detonation-data-centers-middletown/",
+              "date": "2026-11-24"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "The White House (press release, Nov. 25)",
+          "pieceTitle": "Trump Administration Leads Whole-of-Government Effort to Safely Neutralize Obama-Era Explosives Threat in Iowa",
+          "pieceUrl": "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa/",
+          "claimMade": "Describes the stockpile as an “Obama-Era Explosives Threat.”",
+          "whyInaccurate": "The Times reports the material dates to the Vietnam War, its transfer to Iowa in 2009 followed a 2005 base-realignment order, and DoD concerns date to 2004. The same reporting documents later steps too: a neutralization bid sought in 2025 was not awarded, and crystallization was confirmed in March 2026. The 2009 move did happen, but pinning the threat on one administration leaves out decades of history.",
+          "severity": "misleading"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Data-center land-grab theory.",
+          "example": "A Nov. 22 X post claiming the land is being cleared for data centers.",
+          "howItMisleads": "PolitiFact found the nearby proposed data center would sit on land its owner already bought, and the company says it has no relationship with the Army."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "“Total success” vs. pending tests.",
+          "example": "Early statements that the operation was a complete success.",
+          "howItMisleads": "Air monitors show no airborne lead so far, but the EPA’s soil, water and dust results were still pending at publication."
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "trump-thanksgiving-somali-post",
+      "title": "Trump’s Thanksgiving post says only “2%” of Somalis work without aid and calls for the rest to be “thrown out”",
+      "summary": "In a roughly 450-word Truth Social post on Thanksgiving, Trump thanked “the 2% of our Somalian population that have a job, and are actually willing to work, without receiving Government Assistance” and said “the others should be thrown out, immediately.” He cited no source. Census and state data show most Somali Minnesotans work, and about 95% are U.S. citizens.",
+      "tags": [
+        "Immigration",
+        "Minnesota",
+        "Culture war",
+        "Truth Social"
+      ],
+      "overview": "The New York Post reports that about 72% of Somali Minnesotans 16 and older were in the labor force in 2024, compared with 68% statewide, and that roughly 95% of Somalis in Minnesota are U.S. citizens, most born in the U.S. The state demographer reported that 84% received cash assistance, food stamps or Medicaid at some point from 2019 to 2023. Bring Me The News, citing Minnesota Compass, puts the employment rate among working-age adults around 70%, and notes that receiving benefits does not mean someone is not working. The post follows the Feeding Our Future fraud prosecutions and a federal investigation of Rep. Ilhan Omar. DNC chair Ken Martin, a Minnesotan, said Trump spent the holiday “spewing hatred.”",
+      "knownFacts": [
+        {
+          "claim": "Trump’s post praised “the 2%” and said the rest of the Somali population should be “thrown out, immediately.”",
+          "evidence": "Quoted by Fox News and the New York Post.",
+          "sources": [
+            {
+              "name": "Fox News — Trump takes on Somali welfare dependency in Thanksgiving message, lays out who should stay in US",
+              "url": "https://www.foxnews.com/politics/trump-takes-somali-welfare-dependency-thanksgiving-message-lays-who-should-stay-us",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "New York Post — Trump sends biting Thanksgiving message to Somali community after Minnesota fraud and Ilhan Omar scandals",
+              "url": "https://nypost.com/2026/11/26/us-news/trump-sends-biting-thanksgiving-message-to-somali-community-after-minnesota-fraud-and-ilhan-omar-scandals/",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "About 72% of Somali Minnesotans 16+ were in the labor force in 2024; about 95% are U.S. citizens.",
+          "evidence": "New York Post, citing Census estimates and the state demographer.",
+          "sources": [
+            {
+              "name": "New York Post — Trump sends biting Thanksgiving message to Somali community after Minnesota fraud and Ilhan Omar scandals",
+              "url": "https://nypost.com/2026/11/26/us-news/trump-sends-biting-thanksgiving-message-to-somali-community-after-minnesota-fraud-and-ilhan-omar-scandals/",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "Employment among working-age Somali Minnesotans is around 70%; benefit receipt does not equal unemployment.",
+          "evidence": "Bring Me The News, citing Minnesota Compass and USDA.",
+          "sources": [
+            {
+              "name": "Bring Me The News (via AOL) — In meandering Thanksgiving post, President Trump again takes aim at Minnesota's Somali-Americans",
+              "url": "https://www.aol.com/articles/meandering-thanksgiving-post-president-trump-045736000.html",
+              "date": "2026-11-27"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "President Donald Trump (Truth Social, Nov. 26)",
+          "pieceTitle": "New York Post — Trump sends biting Thanksgiving message to Somali community",
+          "pieceUrl": "https://nypost.com/2026/11/26/us-news/trump-sends-biting-thanksgiving-message-to-somali-community-after-minnesota-fraud-and-ilhan-omar-scandals/",
+          "claimMade": "“I want to thank the 2% of our Somalian population that have a job, and are actually willing to work, without receiving Government Assistance.”",
+          "whyInaccurate": "Trump cited no source. Census and Minnesota Compass data show about 70% of working-age Somali Minnesotans are employed, and the labor-force rate is higher than the state average. Receiving benefits such as Medicaid or food stamps is not the same as not working. The Post also notes his Nov. 22 claim that “almost 95%” are on welfare is higher than any published estimate.",
+          "severity": "misleading"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "guilt_by_association",
+          "description": "Fraud cases applied to an entire community.",
+          "example": "Linking the Feeding Our Future convictions to all Somali Minnesotans.",
+          "howItMisleads": "The prosecutions involve specific defendants. Most Somali Minnesotans are U.S. citizens and work, according to Census and state data."
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "fcc-abc-injunction",
+      "title": "Judge blocks FCC’s early license review of ABC stations, finding likely retaliation for protected speech",
+      "summary": "On Wednesday, Nov. 25, U.S. District Judge Loren AliKhan issued a preliminary injunction that stops the FCC, led by Brendan Carr, from continuing early license-renewal proceedings for eight ABC-owned stations. She wrote that ABC is likely to win its First Amendment retaliation claim and that “this is not a close case.” The FCC called the ruling “wrong on the facts and wrong on the law.”",
+      "tags": [
+        "Media",
+        "First Amendment",
+        "FCC",
+        "Courts"
+      ],
+      "overview": "The FCC said it needed the early renewals to gather documents for a diversity, equity and inclusion investigation. AliKhan found a “significant mismatch” between that rationale and the timing, which she said had “an air of pretext.” She noted the proceedings began the day after Trump criticized a Jimmy Kimmel skit, and that ABC had changed how it handled political guests on “The View” and “Jimmy Kimmel Live!” She denied ABC’s broader request to bar any future informal pressure. Democratic FCC commissioner Anna Gomez praised the ruling; the FCC says it expects to prevail.",
+      "knownFacts": [
+        {
+          "claim": "The court granted ABC’s preliminary injunction and denied the FCC’s motion to dismiss, but rejected a broader request to bar future informal pressure.",
+          "evidence": "The Guardian; CNBC.",
+          "sources": [
+            {
+              "name": "The Guardian — Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
+              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+              "date": "2026-11-25"
+            },
+            {
+              "name": "CNBC — Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now",
+              "url": "https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "The judge found the early-renewal order likely retaliatory, citing its timing after Trump’s criticism of Kimmel.",
+          "evidence": "Quoted in The Guardian.",
+          "sources": [
+            {
+              "name": "The Guardian — Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
+              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "The FCC said the ruling is “wrong on the facts and wrong on the law.”",
+          "evidence": "FCC statement, reported by The Guardian and CNBC.",
+          "sources": [
+            {
+              "name": "The Guardian — Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
+              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+              "date": "2026-11-25"
+            },
+            {
+              "name": "CNBC — Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now",
+              "url": "https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html",
+              "date": "2026-11-25"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "DEI enforcement vs. press retaliation.",
+          "example": "Supporters describe the review as routine civil-rights enforcement; critics call it censorship.",
+          "howItMisleads": "This is a preliminary ruling. The court found ABC likely to succeed and called the stated rationale pretextual, but the case is not finally decided."
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "newsom-death-row-trump-doj",
+      "title": "Trump uses a DOJ speech to attack Newsom’s plan to commute 548 death sentences, which isn’t final yet",
+      "summary": "On Monday, Nov. 23, Trump spoke at Justice Department headquarters with victims’ relatives and said California Gov. Gavin Newsom “stood with the murderers and the child slayers.” He announced a directive for federal prosecutors to seek the death penalty in more cases. Newsom says everyone covered by his plan “will die in prison,” but most of the commutations require state Supreme Court approval and have not been issued.",
+      "tags": [
+        "Death penalty",
+        "California",
+        "Justice Department",
+        "Culture war"
+      ],
+      "overview": "All of the sentences at issue come from state cases, and Trump did not say how his administration could intervene, NBC reports. The California Courts Newsroom reports that Newsom has not formally commuted the sentences because most need approval from four of the seven state Supreme Court justices; he has asked the court to act before he leaves office. District attorneys from 30 counties sued on Nov. 16, saying victims were denied an “opportunity to be heard.” Newsom said every person on the former death row “will die in prison” and accused Trump of selling pardons. A Gallup poll this month found 49% of adults favor the death penalty for murder and 45% oppose it.",
+      "knownFacts": [
+        {
+          "claim": "Trump attacked the plan at DOJ headquarters on Nov. 23 and announced a directive on federal death-penalty cases.",
+          "evidence": "NBC News.",
+          "sources": [
+            {
+              "name": "NBC News — Trump uses backdrop of DOJ to bash Gavin Newsom on death row commutations",
+              "url": "https://www.nbcnews.com/politics/donald-trump/president-doj-bashes-gavin-newsom-death-row-commutations-rcna610999",
+              "date": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "claim": "The commutations are not final; most need approval from four state Supreme Court justices.",
+          "evidence": "California Courts Newsroom, Nov. 25.",
+          "sources": [
+            {
+              "name": "California Courts Newsroom — A legal and public relations war erupts over Newsom’s California death row commutations",
+              "url": "https://newsroom.courts.ca.gov/news/legal-and-public-relations-war-erupts-over-newsoms-california-death-row-commutations-0",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "Prosecutors from 30 counties sued to halt the commutations of 548 prisoners. Newsom says everyone affected “will die in prison.”",
+          "evidence": "California Courts Newsroom, Nov. 16; Newsom’s video response quoted by NBC News.",
+          "sources": [
+            {
+              "name": "California Courts Newsroom — Prosecutors ask California Supreme Court to halt Newsom’s death penalty commutations",
+              "url": "https://newsroom.courts.ca.gov/news/prosecutors-ask-california-supreme-court-halt-newsoms-death-penalty-commutations-0",
+              "date": "2026-11-16"
+            },
+            {
+              "name": "NBC News — Trump uses backdrop of DOJ to bash Gavin Newsom on death row commutations",
+              "url": "https://www.nbcnews.com/politics/donald-trump/president-doj-bashes-gavin-newsom-death-row-commutations-rcna610999",
+              "date": "2026-11-23"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "“Standing with child slayers.”",
+          "example": "Trump’s DOJ remarks and allied coverage.",
+          "howItMisleads": "Newsom says no one covered by the plan would walk out of prison. The commutations are not final, and the federal government has no clear role in state sentences."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Grief as policy argument on both sides.",
+          "example": "Victims’ families onstage at DOJ; Newsom’s “no one walks out” video.",
+          "howItMisleads": "The legal questions, including victim-notice rules and court approval, are being decided in the California Supreme Court, not at either event."
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "giuliani-medal-of-freedom",
+      "title": "Trump awards Rudy Giuliani the Presidential Medal of Freedom despite disbarment over his 2020 election claims",
+      "summary": "On Tuesday, Nov. 24, in a ceremony closed to the press, Trump gave his former personal lawyer Rudy Giuliani, 82, the Presidential Medal of Freedom. The White House highlighted Giuliani’s leadership of New York after 9/11. Giuliani lost his law license for promoting false claims of 2020 election fraud and settled a $148 million defamation judgment won by two Georgia election workers.",
+      "tags": [
+        "White House",
+        "Giuliani",
+        "2020 election",
+        "Honors"
+      ],
+      "overview": "The Guardian reports that Giuliani was disbarred over his efforts to help overturn the 2020 results. He settled the Freeman–Moss defamation case and a Dominion lawsuit, and state charges against him in Georgia and Arizona were eventually dismissed. A White House video said he left an “undeniable mark on American history.” His son Andrew called his post-2020 legal work “one of the most important legal jobs” ever done. Democrats and watchdog groups condemned the award. Trump had announced it more than a year earlier.",
+      "knownFacts": [
+        {
+          "claim": "Trump presented the medal on Nov. 24 in a closed-press ceremony.",
+          "evidence": "The Guardian; AP.",
+          "sources": [
+            {
+              "name": "The Guardian — Trump honors Rudy Giuliani with Presidential Medal of Freedom",
+              "url": "https://www.theguardian.com/us-news/2026/nov/24/trump-giuliani-presidential-medal-of-freedom",
+              "date": "2026-11-24"
+            },
+            {
+              "name": "AP News — Trump gives the Medal of Freedom to Giuliani, a fierce political ally who led New York through 9/11",
+              "url": "https://apnews.com/article/trump-medal-freedom-giuliani-976fc5b276e6e590c2d28e82a81a6e63",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Giuliani was disbarred for promoting false election-fraud claims and settled the $148 million Freeman–Moss defamation judgment.",
+          "evidence": "The Guardian; AP.",
+          "sources": [
+            {
+              "name": "The Guardian — Trump honors Rudy Giuliani with Presidential Medal of Freedom",
+              "url": "https://www.theguardian.com/us-news/2026/nov/24/trump-giuliani-presidential-medal-of-freedom",
+              "date": "2026-11-24"
+            },
+            {
+              "name": "AP News — Trump gives the Medal of Freedom to Giuliani, a fierce political ally who led New York through 9/11",
+              "url": "https://apnews.com/article/trump-medal-freedom-giuliani-976fc5b276e6e590c2d28e82a81a6e63",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Georgia and Arizona charges against Giuliani were dismissed.",
+          "evidence": "The Guardian.",
+          "sources": [
+            {
+              "name": "The Guardian — Trump honors Rudy Giuliani with Presidential Medal of Freedom",
+              "url": "https://www.theguardian.com/us-news/2026/nov/24/trump-giuliani-presidential-medal-of-freedom",
+              "date": "2026-11-24"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "selective_emphasis",
+          "description": "“America’s Mayor” vs. the post-2020 record.",
+          "example": "White House tribute video focused on 9/11.",
+          "howItMisleads": "The 9/11 record is real, but the tribute omits court findings that his 2020 election claims were false, findings that led to his disbarment and the defamation judgment."
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "clancy-stay-denied",
+      "title": "Massachusetts’ top court denies prosecutors’ request to pause Lindsay Clancy’s retrial; debate over retrying her grows",
+      "summary": "On Monday, Nov. 23, the Supreme Judicial Court denied the Plymouth DA’s request to stay Clancy’s retrial while the court considers her double-jeopardy appeal. The retrial remains set for March 29, with a final pretrial conference on Feb. 18. Briefs are due starting Dec. 3, and oral arguments are expected in January. Legal experts quoted by the Globe disagree on whether a second trial should go forward on first-degree charges.",
+      "tags": [
+        "Courts",
+        "Postpartum psychosis",
+        "Massachusetts",
+        "Culture"
+      ],
+      "overview": "The first trial ended in a mistrial in September with jurors deadlocked 11–1; the majority favored a verdict of not guilty by lack of criminal responsibility, based on postpartum psychosis. The defense argues the judge should have questioned the lone holdout before declaring a mistrial. The Boston Globe reports that DA Timothy Cruz hasn’t publicly announced charges for the retrial, though a prosecutor indicated they were ready for a jury trial. Former Suffolk DA Dan Conley called a retrial “principled and defensible.” Defense lawyer Keith Halpern predicted another mistrial or an acquittal.",
+      "knownFacts": [
+        {
+          "claim": "The SJC denied the prosecution’s stay request the same day it was filed, Nov. 23; the retrial remains set for March 29.",
+          "evidence": "The Boston Globe, Nov. 25.",
+          "sources": [
+            {
+              "name": "The Boston Globe — SJC denies prosecution request for stay in Lindsay Clancy retrial",
+              "url": "https://www.bostonglobe.com/2026/11/25/metro/lindsay-clancy-retrial-sjc-pause/",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "Clancy’s SJC brief is due Dec. 3, the Commonwealth’s Dec. 17; arguments are expected in January 2027.",
+          "evidence": "WCVB, Nov. 19.",
+          "sources": [
+            {
+              "name": "WCVB — Massachusetts' highest court to hear Lindsay Clancy's appeal to throw out murder case",
+              "url": "https://www.wcvb.com/article/massachusetts-highest-court-to-hear-lindsay-clancys-appeal-to-throw-out-murder-case/74477560",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Cruz has not publicly announced retrial charges; experts are divided on retrying her for first-degree murder.",
+          "evidence": "The Boston Globe, Nov. 21.",
+          "sources": [
+            {
+              "name": "The Boston Globe — Plymouth DA’s decision to retry Lindsay Clancy raises a big question: Will a second trial go any differently?",
+              "url": "https://www.bostonglobe.com/2026/11/21/metro/lindsay-clancy-retrial-decision-criticized/",
+              "date": "2026-11-21"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "Each ruling treated as a verdict on postpartum illness.",
+          "example": "Online camps reading the stay denial as vindication or a setback.",
+          "howItMisleads": "The stay denial only keeps the trial calendar in place. Whether Clancy was criminally responsible is still for a jury, and the double-jeopardy question is still pending before the SJC."
+        }
+      ]
+    }
+  ]
+}

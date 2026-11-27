@@ -1,260 +1,264 @@
 {
-  "editionDate": "2026-11-20",
-  "title": "Friday Truth Brief — Week of November 20, 2026",
+  "editionDate": "2026-11-27",
+  "title": "Friday Truth Brief — Week of November 27, 2026",
   "isDemo": false,
-  "methodology": "Coverage window Mon Nov 16–Sun Nov 22, 2026 (research through Fri Nov 20; includes late Nov 13–15 developments after last edition). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
+  "methodology": "Coverage window Mon Nov 23–Sun Nov 29, 2026 (research through Fri Nov 27, Thanksgiving week). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
   "stories": [
     {
       "rank": 1,
-      "id": "peltola-wins-alaska-senate",
-      "title": "Mary Peltola unseats Dan Sullivan in Alaska, the last Senate race called; Democrats will hold 56 seats",
-      "summary": "AP called Alaska’s Senate race for Democrat Mary Peltola at about 10:19 p.m. ET on Tuesday, Nov. 17, two weeks after Election Day, when an update pushed her above 50% of first-choice votes, so no ranked-choice tabulation was needed. It was the final Senate race of the midterms. Democrats flipped nine seats and will hold 56 in the next Senate. Peltola will be the first Alaska Native senator.",
+      "id": "huang-reinstated-nvidia",
+      "title": "Nvidia reinstates Jensen Huang as CEO after Trump presses the board; Republicans join Democrats in pushing back",
+      "summary": "On Monday, Nov. 23, Nvidia’s board unanimously reinstated Jensen Huang as CEO, 11 days after he resigned over affairs that included one with a woman described as an alleged Chinese intelligence asset. The board said it relied on input from “senior levels” of the U.S. government. Trump took credit, saying “the board decided to do what we wanted them to do.” Lawmakers in both parties objected, and Huang is set to testify at a public Senate Banking hearing on Dec. 3.",
       "tags": [
-        "Midterms",
-        "Senate",
-        "Alaska",
-        "Ranked-choice voting"
+        "Nvidia",
+        "National security",
+        "China",
+        "Congress"
       ],
-      "overview": "AP said Tuesday’s update put Peltola ahead by 12,458 votes out of 287,896 counted. Alaska Public Media reported she had 50.1% of first-place votes. The race was shadowed by a New York Times report that operatives aligned with Peltola’s campaign helped recruit a second candidate named Dan J. Sullivan. Peltola has said she had no connection to that effort, and state and federal investigations continue. A day before the call, President Trump said that if the “fake” candidates’ votes were added up, “Dan Sullivan wins.” The published counts already showed otherwise. Alaska Public Media says state certification is set for Nov. 25.",
+      "overview": "Less than a week earlier, board chair Harvey Jones had said Nvidia would not rehire Huang, Reuters reported. The reversal sent Nvidia shares up 31.5% on Monday. Trump told CNBC his intervention was “very important” and later told the New York Post a pardon for Huang is “always an option” but probably not “necessary.” Reuters found Trump owns $11 million to $55 million in Nvidia stock; the White House says his portfolio is managed independently. Sen. Kevin Cramer (R-N.D.) said Huang might need “a babysitter” and urged passage of chip export-control legislation. Attorney General Todd Blanche declined to discuss his talks with Trump about Huang. Nvidia says its independent investigation into whether Huang was targeted by a foreign intelligence effort will continue.",
       "knownFacts": [
         {
-          "claim": "AP called the race for Peltola on Nov. 17 after her share of first-choice votes passed 50%.",
-          "evidence": "AP explained the call; Roll Call puts it at about 10:19 p.m. ET.",
+          "claim": "The board voted unanimously to reinstate Huang on Nov. 23, citing input from senior U.S. government officials that his return poses no national security risk.",
+          "evidence": "Nvidia’s press release; the Washington Post reports Trump spoke directly to the board and gave “assurances.”",
           "sources": [
             {
-              "name": "AP News — Why AP called the Alaska Senate race for Democrat Mary Peltola",
-              "url": "https://apnews.com/article/alaska-senate-peltola-sullivan-a2aa5e50cd22783b6f539a576c75aeb3",
-              "date": "2026-11-17"
+              "name": "NVIDIA — NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+              "date": "2026-11-23"
             },
             {
-              "name": "Roll Call — Mary Peltola unseats Republican Sen. Dan Sullivan in Alaska",
-              "url": "https://www.rollcall.com/2026/11/17/mary-peltola-dan-sullivan-alaska-senate",
-              "date": "2026-11-17"
+              "name": "The Washington Post — Nvidia reinstates Jensen Huang after Trump speaks ‘directly’ to board",
+              "url": "https://www.washingtonpost.com/technology/2026/11/23/nvidia-board-reinstates-jensen-huang-after-us-government-input/",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "claim": "Alaska was the last Senate race to be called. Democrats flipped nine seats and will hold 56.",
-          "evidence": "Roll Call lists the Democratic flips as Alaska, North Carolina, Maine, Ohio, Texas, Iowa, Kansas, South Carolina and Mississippi. BBC reports a 56–44 Senate.",
+          "claim": "The reversal came days after the board chair said Nvidia would not rehire Huang. Shares closed up 31.5%.",
+          "evidence": "Reuters, Nov. 23 (updated Nov. 25).",
           "sources": [
             {
-              "name": "Roll Call — Mary Peltola unseats Republican Sen. Dan Sullivan in Alaska",
-              "url": "https://www.rollcall.com/2026/11/17/mary-peltola-dan-sullivan-alaska-senate",
-              "date": "2026-11-17"
-            },
-            {
-              "name": "BBC News — Democrats win Alaska Senate race two weeks after midterms counting began",
-              "url": "https://www.bbc.com/news/articles/cqev3v2ygzlvo",
-              "date": "2026-11-18"
+              "name": "Reuters — Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
+              "url": "https://www.reuters.com/3fec1b0a85a0/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "claim": "Peltola will be the first Alaska Native senator and the first Democrat to win a Senate race in Alaska since 2008.",
-          "evidence": "Reported by Alaska Public Media and BBC News.",
+          "claim": "Trump took credit and said a pardon is “always an option” but likely not needed.",
+          "evidence": "AP quotes Trump on CNBC; NBC quotes his New York Post interview.",
           "sources": [
             {
-              "name": "Alaska Public Media — Mary Peltola wins U.S. Senate seat in Alaska",
-              "url": "https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska",
-              "date": "2026-11-17"
+              "name": "AP News — Nvidia CEO Jensen Huang pulls off an unlikely comeback in just 11 days",
+              "url": "https://apnews.com/article/nvidia-jensen-huang-chips-china-ai-fce355eac6dd81677f3005578c5c8ca4",
+              "date": "2026-11-23"
             },
             {
-              "name": "BBC News — Democrats win Alaska Senate race two weeks after midterms counting began",
-              "url": "https://www.bbc.com/news/articles/cqev3v2ygzlvo",
-              "date": "2026-11-18"
+              "name": "NBC News — Nvidia scandal sparks bipartisan concerns in Congress (live updates)",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-white-house-congress-2026-live-updates-rcna611009",
+              "date": "2026-11-24"
             }
           ]
         },
         {
-          "claim": "A Justice Department lawsuit seeking to block certification was dismissed, and DOJ is appealing. A criminal investigation into the recruitment of the second Sullivan is ongoing.",
-          "evidence": "Alaska Public Media reports the appeal is not expedited and certification is set for Nov. 25.",
+          "claim": "Republican senators, including Kevin Cramer and Pete Ricketts, criticized the move. Huang will testify before Senate Banking on Dec. 3.",
+          "evidence": "NBC live updates; Reuters; CNBC.",
           "sources": [
             {
-              "name": "Alaska Public Media — Mary Peltola wins U.S. Senate seat in Alaska",
-              "url": "https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska",
-              "date": "2026-11-17"
+              "name": "NBC News — Nvidia scandal sparks bipartisan concerns in Congress (live updates)",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-white-house-congress-2026-live-updates-rcna611009",
+              "date": "2026-11-24"
             },
             {
-              "name": "BBC News — Democrats win Alaska Senate race two weeks after midterms counting began",
-              "url": "https://www.bbc.com/news/articles/cqev3v2ygzlvo",
-              "date": "2026-11-18"
+              "name": "Reuters — Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
+              "url": "https://www.reuters.com/3fec1b0a85a0/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/",
+              "date": "2026-11-23"
+            },
+            {
+              "name": "CNBC — Trump wanted Jensen Huang back. Now, the president is alone in Washington",
+              "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Nvidia’s board committee investigating possible foreign intelligence targeting of Huang has not finished its work.",
+          "evidence": "Nvidia says the investigation “will proceed to conclusion.”",
+          "sources": [
+            {
+              "name": "NVIDIA — NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+              "date": "2026-11-23"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Cleared” framing for an unfinished investigation.",
+          "example": "Coverage and posts treating the board’s statement or Trump’s comments as exoneration.",
+          "howItMisleads": "The board’s own release says its independent investigation is still underway, and Huang is due to testify Dec. 3. No public finding has resolved the espionage question either way."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Market rally as proof the decision was right.",
+          "example": "Highlighting the 31.5% one-day gain.",
+          "howItMisleads": "The stock move reflects investor views of Huang’s value to the company. It says nothing about the national-security questions lawmakers in both parties are raising."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "trump-gdp-fake-claim",
+      "title": "Trump calls pre-election GDP numbers “fake” and demands a probe after a routine revision raised Q3 growth to 4.3%",
+      "summary": "On Wednesday, Nov. 25, the Commerce Department’s Bureau of Economic Analysis revised third-quarter growth up to a 4.3% annual rate from its 3.4% advance estimate. On Thanksgiving, Trump called the earlier number “fake,” a “RECORD SETTING ERROR” issued “three weeks late,” and demanded an investigation. He offered no evidence. The revision came out on BEA’s previously announced schedule and is not a record.",
+      "tags": [
+        "Economy",
+        "GDP",
+        "Statistics",
+        "Truth Social"
+      ],
+      "overview": "BEA publishes three estimates of each quarter’s GDP as fuller data arrive. Axios reports the bureau attributed this larger-than-usual 0.9-point revision to updated software-price and retail-sales data showing stronger investment and consumer spending. CNBC found it was tied for 16th-largest among advance-to-second revisions since 1990 and smaller than the 1.2-point revision for Q2 2020, during Trump’s first term. The advance figure released five days before the election was already stronger than economists expected. BEA sits inside the Commerce Department, which is led by Trump ally Howard Lutnick. The White House also told CNBC the upward revision shows Trump’s policies are “delivering results.”",
+      "knownFacts": [
+        {
+          "claim": "BEA revised Q3 real GDP growth to 4.3% from 3.4% on Nov. 25, on its previously announced schedule.",
+          "evidence": "CNBC and Axios; AP notes BEA routinely updates its data.",
+          "sources": [
+            {
+              "name": "CNBC — Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+              "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "Axios — Trump demands investigation into GDP data revisions",
+              "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "AP News — Trump calls the pre-election GDP figures ‘fake’ and demands an investigation of Commerce Department",
+              "url": "https://apnews.com/article/trump-gdp-economy-midterms-4fd800b44005ae11f950f96ff62f876e",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "The revision was tied for 16th-largest since 1990 and smaller than the 1.2-point revision for Q2 2020.",
+          "evidence": "CNBC analysis of advance-to-second revisions; Axios notes the 2020 precedent.",
+          "sources": [
+            {
+              "name": "CNBC — Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+              "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "Axios — Trump demands investigation into GDP data revisions",
+              "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "BEA attributed the revision to updated software-price and retail-sales data.",
+          "evidence": "Reported by Axios.",
+          "sources": [
+            {
+              "name": "Axios — Trump demands investigation into GDP data revisions",
+              "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "Trump demanded an investigation in a Thanksgiving Truth Social post without presenting evidence.",
+          "evidence": "CBS News; AP.",
+          "sources": [
+            {
+              "name": "CBS News — Trump spends Thanksgiving at golf club, accuses Commerce Department of releasing “fake economic numbers”",
+              "url": "https://www.cbsnews.com/news/trump-thanksgiving-commerce-department-gdp-investigation/",
+              "date": "2026-11-26"
+            },
+            {
+              "name": "AP News — Trump calls the pre-election GDP figures ‘fake’ and demands an investigation of Commerce Department",
+              "url": "https://apnews.com/article/trump-gdp-economy-midterms-4fd800b44005ae11f950f96ff62f876e",
+              "date": "2026-11-26"
             }
           ]
         }
       ],
       "misrepresentations": [
         {
-          "outlet": "President Donald Trump (remarks to reporters, Nov. 16)",
-          "pieceTitle": "Alaska Public Media — Mary Peltola wins U.S. Senate seat in Alaska",
-          "pieceUrl": "https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska",
-          "claimMade": "“They put in a fake candidate. They put in two fake candidates, not one. And if you add them up, Dan Sullivan wins.”",
-          "whyInaccurate": "Alaska Public Media reported that as of Saturday’s count update, two days before Trump spoke, Peltola’s total already exceeded the combined votes of Sen. Sullivan, Dan J. Sullivan and Republican Gerald Heikes, and she later led all three combined by nearly 1,600 votes. Roll Call likewise reported that when the race was called, Peltola had more votes than both Sullivans combined.",
+          "outlet": "President Donald Trump (Truth Social, Nov. 26)",
+          "pieceTitle": "CNBC — Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+          "pieceUrl": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+          "claimMade": "Officials “issued fake Economic Numbers, just prior to the Election, and corrected them yesterday, three weeks late, showing that the GDP was actually 4.3%, versus 3.4%, A RECORD SETTING ERROR.”",
+          "whyInaccurate": "CNBC reports the revision was tied for 16th-largest since 1990 and was smaller than a 1.2-point revision in 2020. CNBC and Axios report it was released on BEA’s previously announced schedule, not late. Advance GDP estimates are routinely revised as more complete data arrive.",
           "severity": "false"
         }
       ],
       "narratives": [
         {
           "type": "framing",
-          "description": "“Decoy candidate” explanation for the loss.",
-          "example": "Claims that a spoiler candidate, not voters, decided the race.",
-          "howItMisleads": "The recruitment allegation is real and under investigation. But the counts show Peltola won a majority outright, more than the incumbent, Dan J. Sullivan and Gerald Heikes combined, so the second Sullivan’s votes could not have changed the result."
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "trump-xi-putin-summit",
-      "title": "First-ever Trump–Xi–Putin summit yields a broad ‘Declaration toward Peace’ but no breakthrough on Ukraine or Iran",
-      "summary": "On Nov. 19 in Shenzhen, on the sidelines of APEC, the leaders of the U.S., China and Russia held their first three-way meeting. Their four-point declaration commits to U.N. reform, more refined-petroleum supply, limits on what they call ICC “abuse” of jurisdiction, and a dialogue on nuclear risk. AP said the readouts reflected more symbolism than substance. Hours later, Trump reportedly questioned European allies’ spending on Ukraine.",
-      "tags": [
-        "Foreign policy",
-        "China",
-        "Russia",
-        "Ukraine"
-      ],
-      "overview": "The White House and Kremlin published matching texts of the declaration. It says the three powers will cooperate to make the U.N. more effective, increase refined-fuel output, respect immunity of state officials, and reaffirm that “a nuclear war cannot be won and must never be fought.” AFP noted that Putin is subject to an ICC arrest warrant. AP said the meeting produced no major breakthroughs. According to Politico’s account of four European officials, cited by Euronews, Trump then phoned into a Berlin meeting of Ukraine’s allies from Air Force One, asked why they keep spending billions on Kyiv’s military, and said Putin was serious about peace talks. U.S. envoy Jared Kushner said he believes Russia is “comfortable” with NATO-like security guarantees for Ukraine.",
-      "knownFacts": [
-        {
-          "claim": "The three leaders met in Shenzhen on Nov. 19 and issued a four-point ‘Declaration toward Peace.’",
-          "evidence": "Full text published by the White House; matching Kremlin text.",
-          "sources": [
-            {
-              "name": "The White House — U.S.-Russia-China Heads of State Declaration toward Peace",
-              "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
-              "date": "2026-11-19"
-            },
-            {
-              "name": "AFP — China, US, Russia issue 'Declaration toward Peace' after first summit",
-              "url": "https://www.afp.com/en/china-us-russia-issue-declaration-toward-peace-after-first-summit",
-              "date": "2026-11-19"
-            }
-          ]
-        },
-        {
-          "claim": "The declaration says the ICC and similar bodies “must not abuse their jurisdiction” and stresses immunity of state officials.",
-          "evidence": "Point 3 of the text. AFP notes Putin faces an ICC arrest warrant.",
-          "sources": [
-            {
-              "name": "The White House — U.S.-Russia-China Heads of State Declaration toward Peace",
-              "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
-              "date": "2026-11-19"
-            },
-            {
-              "name": "AFP — China, US, Russia issue 'Declaration toward Peace' after first summit",
-              "url": "https://www.afp.com/en/china-us-russia-issue-declaration-toward-peace-after-first-summit",
-              "date": "2026-11-19"
-            }
-          ]
-        },
-        {
-          "claim": "AP described the outcome as having no major breakthroughs.",
-          "evidence": "AP takeaways, Nov. 19.",
-          "sources": [
-            {
-              "name": "AP News — Takeaways from the historic summit among Trump, Xi and Putin",
-              "url": "https://apnews.com/article/trump-xi-putin-china-apec-25e17ec8d9c55fbff960d5631eaba71d",
-              "date": "2026-11-19"
-            }
-          ]
-        },
-        {
-          "claim": "Trump called into a meeting of Ukraine’s European allies and questioned their continued military aid.",
-          "evidence": "Euronews, citing Politico and four European officials.",
-          "sources": [
-            {
-              "name": "Euronews — Trump questions Europe's billions in Ukraine aid during surprise call",
-              "url": "https://www.euronews.com/2026/11/19/trump-questions-europes-billions-in-ukraine-aid-during-surprise-call",
-              "date": "2026-11-19"
-            }
-          ]
-        },
-        {
-          "claim": "Kushner said Russia is “comfortable” with NATO-like security guarantees for Ukraine.",
-          "evidence": "AP live coverage, Nov. 19.",
-          "sources": [
-            {
-              "name": "AP News (live) — Kushner says he believes Russia is ‘comfortable’ with NATO-like security guarantees for Ukraine",
-              "url": "https://apnews.com/live/trump-xi-putin-china-politics-news-updates-11-19-2026",
-              "date": "2026-11-19"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "headline",
-          "description": "“Historic” framing versus thin substance.",
-          "example": "Coverage and official statements stressing the first-ever three-way meeting.",
-          "howItMisleads": "The meeting was a first, but the declaration contains no commitments on Ukraine or the Iran war. Its concrete items are mostly pledges of future dialogue."
-        },
-        {
-          "type": "selective_emphasis",
-          "description": "Peace-deal optimism resting on unnamed accounts.",
-          "example": "Claims that Moscow is ready to negotiate, based on Trump’s call and Kushner’s remarks.",
-          "howItMisleads": "Russia’s position is reported secondhand. No terms have been published, and European leaders said support for Ukraine would continue."
+          "description": "Routine revision recast as election tampering.",
+          "example": "“Massive, and purposeful, error” timed to hurt Republicans.",
+          "howItMisleads": "The pre-election estimate already showed strong growth, and both release dates were set in advance. No evidence of deliberate manipulation has been presented."
         }
       ]
     },
     {
       "rank": 3,
-      "id": "iran-war-flare-up",
-      "title": "U.S.–Iran clashes intensify: tanker strikes in Hormuz, U.S. hits Qeshm Island, and Trump raises chemical and bio weapons claims",
-      "summary": "A week after Trump called new Iran strikes “quite unlikely,” the U.S. hit an IRGC missile site on Iran’s Qeshm Island in what an official called self-defense, after Iranian launches at U.S. sites in Bahrain. Bahrain and Kuwait reported intercepting Iranian attacks. Tankers keep getting hit in the Strait of Hormuz; ADNOC said 11 crew were injured and one is missing. Trump told Fox News there are “indications” Iran is looking at chemical or biological weapons. Iran rejects the claim.",
+      "id": "iran-war-thanksgiving",
+      "title": "Iran war grinds on: drone strike in Kuwait kills two Italians as U.S. officials debate targeting Iran’s leaders",
+      "summary": "A drone attack on an air-defense site in Kuwait on Thursday, Nov. 26, killed two Italian technicians working for Rheinmetall Italia. Kuwait and Italy blamed Iran; Tehran denied involvement. NBC reported on Nov. 24 that Trump administration officials are debating whether to target top Iranian leaders. On Thanksgiving, Trump told troops “we have victory at hand” and said the U.S. would “definitely hit Pickaxe Mountain” if strikes resume.",
       "tags": [
         "Iran",
-        "Foreign policy",
-        "Strait of Hormuz",
-        "Energy"
+        "Middle East",
+        "Military",
+        "Kuwait"
       ],
-      "overview": "CBS reports the nearly nine-month war has heated up after weeks of fruitless indirect talks. A U.S. official said the Qeshm strike answered “IRGC aggression targeting U.S. personnel and assets.” U.S. officials said all recent Iranian launches at U.S. installations were intercepted. The U.S. Embassy in Bahrain issued a heightened-vigilance alert. Bloomberg and The New York Times, both citing unnamed officials, reported new U.S. strikes are increasingly likely and that Israel is pushing for them. The Times also reported that officials disagree about how strong the intelligence is. Iran’s foreign ministry compared Trump’s weapons claim to Colin Powell’s Iraq WMD case. Iran’s daily claims that ships hit mines have not been independently confirmed, CBS notes.",
+      "overview": "Italian Foreign Minister Antonio Tajani said the two technicians died after Iranian drones targeted an air-defense surveillance station; a Pakistani national and a Kuwaiti army captain were injured. Iran’s foreign minister offered a joint investigation. According to NBC’s sources, officials who favor targeting Iran’s leaders argue it could end the war, while opponents warn it could make the remaining leadership dig in. Speaking to reporters at Mar-a-Lago, Trump downplayed reports that Russia and China shared intelligence with Iran, saying China is “very little involved,” and said he still wants a deal. The war began Feb. 28 with U.S. and Israeli strikes on Iran.",
       "knownFacts": [
         {
-          "claim": "The U.S. struck an IRGC missile site on Qeshm Island, which an official described as self-defense.",
-          "evidence": "CBS News, citing a U.S. military official. The strike came hours after Iran targeted a U.S. radar site in Bahrain.",
+          "claim": "Two Italian Rheinmetall Italia technicians were killed in a Nov. 26 drone attack on a Kuwaiti air-defense site; Iran denied responsibility.",
+          "evidence": "Reuters via NBC News; Al Jazeera.",
           "sources": [
             {
-              "name": "CBS News (live updates) — Iran war: Trump says Tehran may be working on chemical or biological weapons as tension mounts",
-              "url": "https://www.cbsnews.com/texas/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/",
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "claim": "An ADNOC-operated tanker was struck. 11 crew were injured and one is missing.",
-          "evidence": "ADNOC L&S statement; gCaptain reporting on the Tara Gas and other attacks.",
-          "sources": [
-            {
-              "name": "ADNOC Logistics & Services — Statement (Nov. 17)",
-              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/november-17-statement",
-              "date": "2026-11-17"
+              "name": "NBC News (Reuters) — Two Italians killed in attack on Kuwait site, Iran denies involvement",
+              "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491",
+              "date": "2026-11-26"
             },
             {
-              "name": "gCaptain — Tara Gas burning off Oman as another tanker attack leaves 11 injured",
-              "url": "https://gcaptain.com/tara-gas-burning-off-oman-as-another-tanker-attack-leaves-11-injured/",
-              "date": "2026-11-18"
+              "name": "Al Jazeera — Trump downplays Russia, China support for Iran during talks with US troops",
+              "url": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops",
+              "date": "2026-11-27"
             }
           ]
         },
         {
-          "claim": "Trump told Fox News there is “indication” Iran is “looking at” biological or chemical weapons.",
-          "evidence": "Quoted by CBS. Iran’s foreign ministry spokesperson rejected it as a “fraudulent script.”",
+          "claim": "Administration officials are internally debating targeting top Iranian leaders; no decision has been reported.",
+          "evidence": "NBC News, citing a U.S. official and a person familiar with the discussions.",
           "sources": [
             {
-              "name": "CBS News (live updates) — Iran war: Trump says Tehran may be working on chemical or biological weapons as tension mounts",
-              "url": "https://www.cbsnews.com/texas/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/",
-              "date": "2026-11-20"
+              "name": "NBC News — Trump administration officials debating targeting Iran’s leaders, sources say",
+              "url": "https://www.nbcnews.com/politics/national-security/trump-administration-officials-debating-targeting-irans-leaders-source-rcna610889",
+              "date": "2026-11-24"
             }
           ]
         },
         {
-          "claim": "Reports say renewed U.S. strikes are increasingly likely, but no decision has been announced.",
-          "evidence": "CBS summarizing Bloomberg and New York Times reporting from unnamed officials.",
+          "claim": "Trump told deployed troops victory is “at hand” and that a renewed strike would hit Pickaxe Mountain.",
+          "evidence": "Al Jazeera/AFP; CBS News.",
           "sources": [
             {
-              "name": "CBS News (live updates) — Iran war: Trump says Tehran may be working on chemical or biological weapons as tension mounts",
-              "url": "https://www.cbsnews.com/texas/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/",
-              "date": "2026-11-20"
+              "name": "Al Jazeera — Trump downplays Russia, China support for Iran during talks with US troops",
+              "url": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops",
+              "date": "2026-11-27"
+            },
+            {
+              "name": "CBS News — Trump spends Thanksgiving at golf club, accuses Commerce Department of releasing “fake economic numbers”",
+              "url": "https://www.cbsnews.com/news/trump-thanksgiving-commerce-department-gdp-investigation/",
+              "date": "2026-11-26"
             }
           ]
         }
@@ -263,297 +267,61 @@
       "narratives": [
         {
           "type": "framing",
-          "description": "Unverified weapons claims as a pretext debate.",
-          "example": "Trump’s chemical/bio comment versus Iran’s “Iraq WMD” comparison.",
-          "howItMisleads": "Neither side has published evidence. The Times reports internal disagreement about the intelligence. Readers should treat both the claim and the denial as unproven."
+          "description": "“Victory at hand” amid an expanding conflict.",
+          "example": "Trump: victory is “going to be whenever I want it to be.”",
+          "howItMisleads": "The same week brought new attacks on Gulf states and internal debate over escalation, per Reuters and NBC. Declaring imminent victory does not reflect a documented end point."
         },
         {
           "type": "selective_emphasis",
-          "description": "“Self-defense” versus “escalation.”",
-          "example": "Each side describes its own strikes as retaliation.",
-          "howItMisleads": "The record shows a tit-for-tat sequence (launches at Bahrain, then the Qeshm strike, then attacks on Kuwait and Bahrain). Picking one starting point tells only part of the story."
+          "description": "Attribution of the Kuwait strike.",
+          "example": "Posts asserting or denying Iranian responsibility as settled.",
+          "howItMisleads": "Kuwait and Italy say Iranian drones were responsible; Iran denies it and has proposed a joint investigation. No independent finding has been published."
         }
       ]
     },
     {
       "rank": 4,
-      "id": "faa-ground-stop-blame",
-      "title": "After the nationwide FAA ground stop, Trump blames Biden and Democrats point to unspent money; fact-checkers say the problem spans decades",
-      "summary": "The FAA said the Nov. 13 nationwide ground stop came from a new router installed during a copper-to-fiber upgrade. Trump said the Biden administration made “an old and broken system worse.” Democrats asked why the Transportation Department has obligated only part of the $12.5 billion Congress gave it in 2025. Transportation Secretary Duffy now seeks $50.1 billion more. PolitiFact and FactCheck.org found modernization problems going back through administrations of both parties.",
+      "id": "section-301-tariffs-14-economies",
+      "title": "Trump administration proposes new tariffs on 14 economies, including China, the EU and Japan, over “excess capacity”",
+      "summary": "On Wednesday, Nov. 25, U.S. Trade Representative Jamieson Greer found that 14 economies’ industrial policies are “unreasonable” under Section 301 and proposed tariffs ranging up to 35% for Vietnam. Most rates fall between 15% and 20% and are capped by existing trade deals. Greer says they would not take effect for at least a couple of months. China, the EU, Japan and others objected.",
       "tags": [
-        "Aviation",
-        "FAA",
-        "Infrastructure",
-        "Congress"
+        "Trade",
+        "Tariffs",
+        "China",
+        "EU"
       ],
-      "overview": "FactCheck.org reports DOT says more than $4 billion of the $12.5 billion has been obligated. The money is available through Sept. 30, 2029. NextGen, the modernization program begun in 2003, had delivered about 16% of its expected benefits by the end of 2024, according to DOT’s inspector general. PolitiFact found that public records, audits and FAA investigations do not back Trump’s claims that Biden made the system worse or wired copper into fiber improperly. Biden-era Transportation Secretary Pete Buttigieg pushed back. On Nov. 18, DHS Secretary Markwayne Mullin and DNI Jay Clayton told House Homeland Security the week’s outages were unrelated maintenance and technical failures, not a coordinated or state-sponsored attack.",
+      "overview": "The probes began in March, weeks after the Supreme Court struck down Trump’s emergency-powers tariffs. Greer told CNBC the new rates are mostly “a top up” of a few points, except for China, where a 20% rate on top of first-term duties would bring tariffs on Chinese goods to roughly 45%, according to a senior official. China’s commerce ministry said it reserves the right to take “necessary measures,” and the EU said it rejects the premise. Public comments are due Jan. 5, 2027, with hearings Jan. 25. Incoming Senate Finance chair Ron Wyden called it an attempt “to reconstruct his illegal global tariffs”; an AEI analyst said the China measures are too weak to change Beijing’s behavior.",
       "knownFacts": [
         {
-          "claim": "DOT attributed the ground stop to a new router installed by a contractor as part of replacing copper wiring with fiber.",
-          "evidence": "FactCheck.org and PolitiFact, citing DOT and FAA.",
+          "claim": "USTR made determinations against 14 economies and proposed tariffs, with hearings scheduled for Jan. 25, 2027.",
+          "evidence": "USTR press release, Nov. 25.",
           "sources": [
             {
-              "name": "FactCheck.org — Unpacking the Partisan Finger-Pointing Over FAA Funding",
-              "url": "https://www.factcheck.org/2026/11/unpacking-the-partisan-finger-pointing-over-faa-funding/",
-              "date": "2026-11-17"
-            },
-            {
-              "name": "PolitiFact — Biden’s fault? Trump’s fault? Fact-checking the partisan blame game about the FAA ground stop",
-              "url": "https://politifact.com/article/2026/nov/17/faa-ground-stop-funding-biden-trump-fiber-router/",
-              "date": "2026-11-17"
+              "name": "USTR — USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity",
+              "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+              "date": "2026-11-25"
             }
           ]
         },
         {
-          "claim": "DOT has obligated more than $4 billion of the $12.5 billion provided in 2025. The funds are available through FY2029.",
-          "evidence": "DOT spokesperson to FactCheck.org.",
+          "claim": "Most proposed rates run 15%–20%; China’s 20% would push its total to about 45%. Greer said they won’t take effect for months.",
+          "evidence": "CNBC interview with Greer and senior official briefing.",
           "sources": [
             {
-              "name": "FactCheck.org — Unpacking the Partisan Finger-Pointing Over FAA Funding",
-              "url": "https://www.factcheck.org/2026/11/unpacking-the-partisan-finger-pointing-over-faa-funding/",
-              "date": "2026-11-17"
+              "name": "CNBC — U.S. proposes new tariffs on 14 trading partners, including China and the EU",
+              "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
+              "date": "2026-11-25"
             }
           ]
         },
         {
-          "claim": "Duffy raised his funding request to $50.1 billion after the ground stop.",
-          "evidence": "Nov. 17 letter to appropriations leaders, summarized by FactCheck.org.",
+          "claim": "China, the EU, Japan, Singapore and India pushed back.",
+          "evidence": "The Guardian, with AP and Reuters.",
           "sources": [
             {
-              "name": "FactCheck.org — Unpacking the Partisan Finger-Pointing Over FAA Funding",
-              "url": "https://www.factcheck.org/2026/11/unpacking-the-partisan-finger-pointing-over-faa-funding/",
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "claim": "Officials told Congress the outages were not a coordinated or state-sponsored attack.",
-          "evidence": "Clayton testimony, Nov. 18, reported by PolitiFact.",
-          "sources": [
-            {
-              "name": "PolitiFact — Fact-checking DHS Secretary Mullin’s hearing on FAA ground stop, outages, dirty bombs",
-              "url": "https://politifact.com/article/2026/nov/18/mullin-hearing-threats-outages-faa-delays/",
-              "date": "2026-11-18"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [
-        {
-          "outlet": "President Donald Trump (Truth Social, Nov. 15)",
-          "pieceTitle": "PolitiFact — Biden’s fault? Trump’s fault? Fact-checking the partisan blame game about the FAA ground stop",
-          "pieceUrl": "https://politifact.com/article/2026/nov/17/faa-ground-stop-funding-biden-trump-fiber-router/",
-          "claimMade": "The Biden administration’s FAA spent “big money … unwisely, making an old and broken system worse than when they began.”",
-          "whyInaccurate": "PolitiFact found that available audits and FAA investigations do not substantiate claims that the Biden administration made the system worse or improperly wired copper into fiber. FactCheck.org documents modernization delays and cost overruns spanning the Bush, Obama, Trump and Biden administrations.",
-          "severity": "misleading"
-        }
-      ],
-      "narratives": [
-        {
-          "type": "selective_emphasis",
-          "description": "Single-administration blame for a decades-old problem.",
-          "example": "Both parties’ messaging after the ground stop.",
-          "howItMisleads": "Pinning the failure on one president, or on unspent money alone, ignores a 20-plus-year record of delays that experts say had no single cause."
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "tech-outages-conspiracy",
-      "title": "A week of tech outages fuels ‘coordinated attack’ theories; officials and experts find no link",
-      "summary": "Microsoft, the FAA, JPMorgan Chase, United Airlines, Apple and an NSA network all had outages within days, and posts across the spectrum called it a coordinated or AI cyberattack. Companies blamed internal software, hardware or updates. Secretary of State Rubio said there was “zero evidence” of a link. One real attack did happen: a Nov. 16 supply-chain compromise of Optimizely scripts that hit 178 organizations’ websites. It was a separate incident.",
-      "tags": [
-        "Misinformation",
-        "Cybersecurity",
-        "Tech",
-        "Culture"
-      ],
-      "overview": "NBC counted at least five major U.S. systems failing within a week. BBC reports every affected company or agency said its problem was not cyber-related. Conservative influencer Nalin Haley posted that “This is an AI cyberattack,” while a Democratic strategist on Bluesky asked whether it was a “coincidence.” PolitiFact says the evidence points to mundane causes and explains why people see patterns. It cites Axios’ estimate that about 30% of the most alarming posts were pushed by suspected bots. The Optimizely incident was confirmed by the company: attackers exploited a vulnerability to inject malicious JavaScript that skimmed cards and swapped crypto wallets for about 17 hours.",
-      "knownFacts": [
-        {
-          "claim": "Officials said the outages were unrelated and not hostile attacks.",
-          "evidence": "Rubio: “We are not under systemic attack.” DNI Clayton said the same to Congress.",
-          "sources": [
-            {
-              "name": "BBC News — Rubio says US not 'under systemic attack' after series of tech outages",
-              "url": "https://www.bbc.com/news/articles/crkgvxxwpwz2o",
-              "date": "2026-11-18"
-            },
-            {
-              "name": "PolitiFact — Fact-checking DHS Secretary Mullin’s hearing on FAA ground stop, outages, dirty bombs",
-              "url": "https://politifact.com/article/2026/nov/18/mullin-hearing-threats-outages-faa-delays/",
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "claim": "Affected companies cited software issues, hardware or internal updates.",
-          "evidence": "BBC and NBC reporting on Chase, United and Apple statements.",
-          "sources": [
-            {
-              "name": "BBC News — Rubio says US not 'under systemic attack' after series of tech outages",
-              "url": "https://www.bbc.com/news/articles/crkgvxxwpwz2o",
-              "date": "2026-11-18"
-            },
-            {
-              "name": "NBC News — A wave of tech outages raised fears of sabotage. The explanation may be much simpler.",
-              "url": "https://www.nbcnews.com/tech/security/microsoft-faa-chase-nsa-week-major-outages-tech-plan-conspiracy-down-rcna609876",
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "claim": "A Nov. 16 Optimizely supply-chain attack injected malware into 188 script snippets belonging to 178 organizations.",
-          "evidence": "TechTarget, citing Report URI and Optimizely.",
-          "sources": [
-            {
-              "name": "TechTarget — Optimizely supply chain attack turns trusted scripts against 178 orgs",
-              "url": "https://www.techtarget.com/news/optimizely-supply-chain-attack-turns-trusted-scripts-against-178-orgs/874997/",
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "claim": "Suspected bots pushed an estimated 30% of the most alarming posts.",
-          "evidence": "PolitiFact, citing Axios.",
-          "sources": [
-            {
-              "name": "PolitiFact — Two reasons people think recent tech failures must be connected: our brains and online platforms",
-              "url": "https://politifact.com/article/2026/nov/20/technology-outages-travel-disruptions-cyberattack/",
-              "date": "2026-11-20"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [
-        {
-          "outlet": "Nalin Haley (X post, Nov. 17)",
-          "pieceTitle": "PolitiFact — Two reasons people think recent tech failures must be connected",
-          "pieceUrl": "https://politifact.com/article/2026/nov/20/technology-outages-travel-disruptions-cyberattack/",
-          "claimMade": "“We’re under attack in a way we’ve never seen before … This is an AI cyberattack.”",
-          "whyInaccurate": "PolitiFact found no evidence the outages were coordinated or connected. The best available information points to maintenance, one-off failures or isolated incidents. Affected companies and U.S. intelligence officials said the outages were not caused by hostile actors.",
-          "severity": "misleading"
-        }
-      ],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "Pattern-seeking amplified by algorithms.",
-          "example": "“Coincidence???” posts listing outages side by side.",
-          "howItMisleads": "Listing unrelated failures together suggests a shared cause the record does not show. The one confirmed attack (Optimizely) was a different kind of incident."
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "jeffries-speaker-nominee",
-      "title": "House Democrats nominate Hakeem Jeffries for speaker, 251–11; Katherine Clark will be the first woman majority leader",
-      "summary": "In a recorded caucus vote on Nov. 18, House Democrats picked Hakeem Jeffries to be speaker in the next Congress, putting him on track to be the first Black speaker when the full House votes in January. Katherine Clark was chosen as majority leader, the first woman in that job, and Pete Aguilar as majority whip, the first Latino whip. Eleven members opposed Jeffries.",
-      "tags": [
-        "Congress",
-        "House",
-        "Democrats",
-        "Leadership"
-      ],
-      "overview": "Jeffries asked for a recorded vote although he had no announced opponent. Roll Call says the margin suggests he will clear 218 easily on the floor. Seven of the 11 dissenters, all incoming progressives, said talks with leadership were “ongoing” and cited Medicare for All, ICE, money in politics and Gaza. Ted Lieu was elected caucus chair. Jeffries has outlined a health care agenda, immigration legislation and investigations of the Trump administration, and said Democrats would hold “the crooks accountable, not for partisan reasons, but for patriotic ones.”",
-      "knownFacts": [
-        {
-          "claim": "Jeffries won the caucus nomination 251–11.",
-          "evidence": "Roll Call and CBS News, Nov. 18.",
-          "sources": [
-            {
-              "name": "Roll Call — Democrats nominate Jeffries to be House speaker, a historic first",
-              "url": "https://www.rollcall.com/2026/11/18/democrats-nominate-jeffries-to-be-house-speaker-a-historic-first",
-              "date": "2026-11-18"
-            },
-            {
-              "name": "CBS News — Jeffries wins Democratic nomination for House speaker, paving way for historic election",
-              "url": "https://www.cbsnews.com/news/house-democrats-hakeem-jeffries-speaker-nomination-progressives/",
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "claim": "Clark will be the first woman majority leader, and Aguilar the first Latino majority whip.",
-          "evidence": "Roll Call, Nov. 18.",
-          "sources": [
-            {
-              "name": "Roll Call — Democrats nominate Jeffries to be House speaker, a historic first",
-              "url": "https://www.rollcall.com/2026/11/18/democrats-nominate-jeffries-to-be-house-speaker-a-historic-first",
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "claim": "Seven of the dissenters said talks with leadership were ongoing.",
-          "evidence": "Statement quoted by Roll Call.",
-          "sources": [
-            {
-              "name": "Roll Call — Democrats nominate Jeffries to be House speaker, a historic first",
-              "url": "https://www.rollcall.com/2026/11/18/democrats-nominate-jeffries-to-be-house-speaker-a-historic-first",
-              "date": "2026-11-18"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "selective_emphasis",
-          "description": "“Divided majority” versus “unified majority.”",
-          "example": "Coverage focused on the 11 defections, or on the lopsided margin.",
-          "howItMisleads": "Both are true. The vote shows overwhelming support plus a small organized bloc still bargaining. Neither alone predicts how the caucus will vote on legislation."
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "anthropic-ipo-ai-backlash",
-      "title": "Anthropic’s record IPO meets AI-bubble and anti-AI protests",
-      "summary": "Anthropic, the maker of Claude, raised $81.3 billion in the largest IPO on record and began trading on Nasdaq on Nov. 19. It opened at $111.50 against an $83 offer price and closed at $97.17, worth about $1.8 trillion fully diluted, CNBC reported. Anti-AI protesters rallied outside Nasdaq in Times Square and at Anthropic’s San Francisco headquarters. Several were arrested in New York.",
-      "tags": [
-        "AI",
-        "Business",
-        "Tech",
-        "Culture"
-      ],
-      "overview": "CNBC reports revenue of $33.24 billion for the nine months through Sept. 30, up about 1,200%, along with a $104 billion net loss. Most of that loss, about $94.3 billion, came from fair-value changes on convertible notes and similar instruments. The seven co-founders keep majority voting control. CNBC notes the company has been criticized by Trump and other officials over its positions on safety, regulation and national security. The Guardian reports protesters raised concerns about the environment, jobs, ICE and surveillance, and recursive self-improvement, under slogans such as “STOP TECH OLIGARCHS.”",
-      "knownFacts": [
-        {
-          "claim": "Anthropic raised $81.3 billion at $83 a share, the largest IPO on record, and closed its first day at $97.17.",
-          "evidence": "CNBC live coverage; AP.",
-          "sources": [
-            {
-              "name": "CNBC — Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI",
-              "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
-              "date": "2026-11-19"
-            },
-            {
-              "name": "AP News — Anthropic surges in market debut after biggest IPO on record",
-              "url": "https://apnews.com/article/anthropic-ipo-nasdaq-ai-b6a74b8949021207dc162fcc876c4649",
-              "date": "2026-11-19"
-            }
-          ]
-        },
-        {
-          "claim": "Revenue for the nine months to Sept. 30 was $33.24 billion, with a $104 billion net loss mostly from non-cash fair-value changes.",
-          "evidence": "Prospectus figures reported by CNBC.",
-          "sources": [
-            {
-              "name": "CNBC — Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI",
-              "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
-              "date": "2026-11-19"
-            }
-          ]
-        },
-        {
-          "claim": "Protesters rallied in New York and San Francisco, and several were arrested in New York.",
-          "evidence": "The Guardian, Nov. 19.",
-          "sources": [
-            {
-              "name": "The Guardian — Protesters rally against Anthropic in New York and San Francisco after $2tn stock market debut",
-              "url": "https://www.theguardian.com/technology/2026/nov/19/anthropic-ipo-protests",
-              "date": "2026-11-19"
+              "name": "The Guardian — China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
+              "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+              "date": "2026-11-26"
             }
           ]
         }
@@ -562,66 +330,225 @@
       "narratives": [
         {
           "type": "headline",
-          "description": "“$2 trillion” versus closing value.",
-          "example": "Headlines citing a $2 trillion valuation.",
-          "howItMisleads": "The stock briefly passed $2 trillion intraday but closed at about $1.8 trillion fully diluted, per CNBC."
+          "description": "“New tariffs” headlines vs. the details.",
+          "example": "Headlines implying immediate across-the-board hikes.",
+          "howItMisleads": "These are proposals subject to comment and hearings. USTR says many rates are capped at levels in existing deals, and Greer says the net change for most partners is a few percentage points."
         },
         {
           "type": "selective_emphasis",
-          "description": "Loss headlines without context.",
-          "example": "Citing the $104 billion loss as proof of a bubble.",
-          "howItMisleads": "Most of the loss was an accounting fair-value charge, not cash spent. That doesn’t settle the valuation debate, but it changes what the number means."
+          "description": "Defiance after the midterms vs. continuity.",
+          "example": "Framing the move as a response to the election loss.",
+          "howItMisleads": "The investigations were opened in March under a process with set deadlines, though critics say they are a way to rebuild tariffs the Supreme Court struck down."
         }
       ]
     },
     {
-      "rank": 8,
-      "id": "us-venezuela-military-deal",
-      "title": "Hegseth signs a deal in Caracas restoring U.S.–Venezuela military ties, less than a year after Maduro’s capture",
-      "summary": "On Nov. 18, Defense Secretary Pete Hegseth signed a military cooperation agreement with Venezuela’s interim government, led by Delcy Rodríguez, Maduro’s former vice president. It restores ties Hugo Chávez cut in 2005. Few details were released. Rodríguez mentioned training, equipment and technology. Hegseth said Venezuela had gone from a regional threat to “a compliant security partner.”",
+      "rank": 5,
+      "id": "iowa-lead-azide-detonation",
+      "title": "Army detonates five tons of unstable explosives in Iowa; White House blames Obama, and data-center rumors spread",
+      "summary": "On Wednesday, Nov. 25, the Army detonated about five tons of degraded lead azide at the Iowa Army Ammunition Plant in Middletown, after lawsuits and a Trump-ordered pause delayed the blast. The EPA says real-time monitors have detected no airborne lead so far, and lab results on more than 1,000 samples are expected starting this week. The White House called it an “Obama-era” threat. Online, posts claimed the blast was a ploy to clear land for data centers.",
       "tags": [
-        "Foreign policy",
-        "Venezuela",
-        "Pentagon",
-        "Drug war"
+        "Iowa",
+        "Military",
+        "Environment",
+        "Misinformation"
       ],
-      "overview": "The deal comes less than a year after U.S. forces seized Nicolás Maduro in a Jan. 3 raid. Maduro and his wife are in custody in New York on drug-trafficking and other charges, which they deny. Speaking at the U.S. Embassy, Hegseth warned “narco-terrorists” that “we will hunt you down … and we will kill you,” and tied the deal to the U.S.-led Americas Counter Cartel Coalition. He then traveled to Colombia. BBC reports no published details on bases or troop deployments.",
+      "overview": "The New York Times reports that the stockpile dates to the Vietnam War and was moved to Iowa in 2009 after a 2005 base-closure order shut its Texas storage site. The Pentagon was concerned about aging stockpiles by 2004. The Times also found that in September 2025 the plant’s contractor sought bids to chemically neutralize the material, but the work wasn’t awarded. Crystallization was confirmed on March 11, 2026. Iowa Gov. Kim Reynolds said she learned of the plan only last week. Sen.-elect Josh Turek (D-Iowa) promised hearings. PolitiFact found no evidence linking the detonation to data-center plans.",
       "knownFacts": [
         {
-          "claim": "The U.S. and Venezuela signed a military cooperation agreement in Caracas on Nov. 18.",
-          "evidence": "AP; BBC.",
+          "claim": "The Army detonated roughly five tons of lead azide on Nov. 25; officials reported no secondary explosions.",
+          "evidence": "NPR; Army statements.",
           "sources": [
             {
-              "name": "AP News — US and Venezuela sign a deal to reestablish military ties, Hegseth says in visit to Caracas",
-              "url": "https://apnews.com/article/hegseth-venezuela-maduro-trump-e02dd6173e575c644a37dd417d84296d",
-              "date": "2026-11-18"
+              "name": "NPR — Army detonates nearly five tons of lead-based explosives in Iowa",
+              "url": "https://www.npr.org/2026/11/25/nx-s1-6052338/army-detonation-lead-explosives-iowa",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "EPA real-time monitors have detected no airborne lead so far; more than 1,000 post-detonation samples were collected and lab results are expected starting Nov. 27.",
+          "evidence": "EPA update, Nov. 26.",
+          "sources": [
+            {
+              "name": "U.S. EPA — EPA Provides Update on Sampling Following Yesterday’s Controlled Detonation at Iowa Army Ammunition Plant",
+              "url": "https://www.epa.gov/newsreleases/epa-provides-update-sampling-following-yesterdays-controlled-detonation-iowa-army",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "The stockpile was moved to Iowa in 2009 under a 2005 base-realignment order; the contractor sought neutralization bids in 2025 that were not awarded.",
+          "evidence": "New York Times reporting, citing Army filings and documents.",
+          "sources": [
+            {
+              "name": "The New York Times via The Philadelphia Inquirer — The Army knew much earlier of the explosive risk in Iowa, evidence suggests",
+              "url": "https://www.inquirer.com/news/nation-world/iowa-explosion-toxic-material-timeline-20261126.html",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "claim": "No evidence links the detonation to data-center development.",
+          "evidence": "PolitiFact, Nov. 24.",
+          "sources": [
+            {
+              "name": "PolitiFact — Iowa lead azide blasts a ploy to build data centers? Fact-checking claims about the Army’s plan",
+              "url": "https://politifact.com/article/2026/nov/24/iowa-lead-azide-detonation-data-centers-middletown/",
+              "date": "2026-11-24"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "The White House (press release, Nov. 25)",
+          "pieceTitle": "Trump Administration Leads Whole-of-Government Effort to Safely Neutralize Obama-Era Explosives Threat in Iowa",
+          "pieceUrl": "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa/",
+          "claimMade": "Describes the stockpile as an “Obama-Era Explosives Threat.”",
+          "whyInaccurate": "The Times reports the material dates to the Vietnam War, its transfer to Iowa in 2009 followed a 2005 base-realignment order, and DoD concerns date to 2004. The same reporting documents later steps too: a neutralization bid sought in 2025 was not awarded, and crystallization was confirmed in March 2026. The 2009 move did happen, but pinning the threat on one administration leaves out decades of history.",
+          "severity": "misleading"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Data-center land-grab theory.",
+          "example": "A Nov. 22 X post claiming the land is being cleared for data centers.",
+          "howItMisleads": "PolitiFact found the nearby proposed data center would sit on land its owner already bought, and the company says it has no relationship with the Army."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "“Total success” vs. pending tests.",
+          "example": "Early statements that the operation was a complete success.",
+          "howItMisleads": "Air monitors show no airborne lead so far, but the EPA’s soil, water and dust results were still pending at publication."
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "trump-thanksgiving-somali-post",
+      "title": "Trump’s Thanksgiving post says only “2%” of Somalis work without aid and calls for the rest to be “thrown out”",
+      "summary": "In a roughly 450-word Truth Social post on Thanksgiving, Trump thanked “the 2% of our Somalian population that have a job, and are actually willing to work, without receiving Government Assistance” and said “the others should be thrown out, immediately.” He cited no source. Census and state data show most Somali Minnesotans work, and about 95% are U.S. citizens.",
+      "tags": [
+        "Immigration",
+        "Minnesota",
+        "Culture war",
+        "Truth Social"
+      ],
+      "overview": "The New York Post reports that about 72% of Somali Minnesotans 16 and older were in the labor force in 2024, compared with 68% statewide, and that roughly 95% of Somalis in Minnesota are U.S. citizens, most born in the U.S. The state demographer reported that 84% received cash assistance, food stamps or Medicaid at some point from 2019 to 2023. Bring Me The News, citing Minnesota Compass, puts the employment rate among working-age adults around 70%, and notes that receiving benefits does not mean someone is not working. The post follows the Feeding Our Future fraud prosecutions and a federal investigation of Rep. Ilhan Omar. DNC chair Ken Martin, a Minnesotan, said Trump spent the holiday “spewing hatred.”",
+      "knownFacts": [
+        {
+          "claim": "Trump’s post praised “the 2%” and said the rest of the Somali population should be “thrown out, immediately.”",
+          "evidence": "Quoted by Fox News and the New York Post.",
+          "sources": [
+            {
+              "name": "Fox News — Trump takes on Somali welfare dependency in Thanksgiving message, lays out who should stay in US",
+              "url": "https://www.foxnews.com/politics/trump-takes-somali-welfare-dependency-thanksgiving-message-lays-who-should-stay-us",
+              "date": "2026-11-26"
             },
             {
-              "name": "BBC News — Venezuela signs military deal with US less than a year after Maduro's removal",
-              "url": "https://www.bbc.com/news/articles/cmwy8pyqlq5vo",
-              "date": "2026-11-19"
+              "name": "New York Post — Trump sends biting Thanksgiving message to Somali community after Minnesota fraud and Ilhan Omar scandals",
+              "url": "https://nypost.com/2026/11/26/us-news/trump-sends-biting-thanksgiving-message-to-somali-community-after-minnesota-fraud-and-ilhan-omar-scandals/",
+              "date": "2026-11-26"
             }
           ]
         },
         {
-          "claim": "Military cooperation had been ended by Chávez in 2005.",
-          "evidence": "BBC.",
+          "claim": "About 72% of Somali Minnesotans 16+ were in the labor force in 2024; about 95% are U.S. citizens.",
+          "evidence": "New York Post, citing Census estimates and the state demographer.",
           "sources": [
             {
-              "name": "BBC News — Venezuela signs military deal with US less than a year after Maduro's removal",
-              "url": "https://www.bbc.com/news/articles/cmwy8pyqlq5vo",
-              "date": "2026-11-19"
+              "name": "New York Post — Trump sends biting Thanksgiving message to Somali community after Minnesota fraud and Ilhan Omar scandals",
+              "url": "https://nypost.com/2026/11/26/us-news/trump-sends-biting-thanksgiving-message-to-somali-community-after-minnesota-fraud-and-ilhan-omar-scandals/",
+              "date": "2026-11-26"
             }
           ]
         },
         {
-          "claim": "Few details of the agreement have been released.",
-          "evidence": "BBC; Rodríguez cited training, equipment and technology.",
+          "claim": "Employment among working-age Somali Minnesotans is around 70%; benefit receipt does not equal unemployment.",
+          "evidence": "Bring Me The News, citing Minnesota Compass and USDA.",
           "sources": [
             {
-              "name": "BBC News — Venezuela signs military deal with US less than a year after Maduro's removal",
-              "url": "https://www.bbc.com/news/articles/cmwy8pyqlq5vo",
-              "date": "2026-11-19"
+              "name": "Bring Me The News (via AOL) — In meandering Thanksgiving post, President Trump again takes aim at Minnesota's Somali-Americans",
+              "url": "https://www.aol.com/articles/meandering-thanksgiving-post-president-trump-045736000.html",
+              "date": "2026-11-27"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "President Donald Trump (Truth Social, Nov. 26)",
+          "pieceTitle": "New York Post — Trump sends biting Thanksgiving message to Somali community",
+          "pieceUrl": "https://nypost.com/2026/11/26/us-news/trump-sends-biting-thanksgiving-message-to-somali-community-after-minnesota-fraud-and-ilhan-omar-scandals/",
+          "claimMade": "“I want to thank the 2% of our Somalian population that have a job, and are actually willing to work, without receiving Government Assistance.”",
+          "whyInaccurate": "Trump cited no source. Census and Minnesota Compass data show about 70% of working-age Somali Minnesotans are employed, and the labor-force rate is higher than the state average. Receiving benefits such as Medicaid or food stamps is not the same as not working. The Post also notes his Nov. 22 claim that “almost 95%” are on welfare is higher than any published estimate.",
+          "severity": "misleading"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "guilt_by_association",
+          "description": "Fraud cases applied to an entire community.",
+          "example": "Linking the Feeding Our Future convictions to all Somali Minnesotans.",
+          "howItMisleads": "The prosecutions involve specific defendants. Most Somali Minnesotans are U.S. citizens and work, according to Census and state data."
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "fcc-abc-injunction",
+      "title": "Judge blocks FCC’s early license review of ABC stations, finding likely retaliation for protected speech",
+      "summary": "On Wednesday, Nov. 25, U.S. District Judge Loren AliKhan issued a preliminary injunction that stops the FCC, led by Brendan Carr, from continuing early license-renewal proceedings for eight ABC-owned stations. She wrote that ABC is likely to win its First Amendment retaliation claim and that “this is not a close case.” The FCC called the ruling “wrong on the facts and wrong on the law.”",
+      "tags": [
+        "Media",
+        "First Amendment",
+        "FCC",
+        "Courts"
+      ],
+      "overview": "The FCC said it needed the early renewals to gather documents for a diversity, equity and inclusion investigation. AliKhan found a “significant mismatch” between that rationale and the timing, which she said had “an air of pretext.” She noted the proceedings began the day after Trump criticized a Jimmy Kimmel skit, and that ABC had changed how it handled political guests on “The View” and “Jimmy Kimmel Live!” She denied ABC’s broader request to bar any future informal pressure. Democratic FCC commissioner Anna Gomez praised the ruling; the FCC says it expects to prevail.",
+      "knownFacts": [
+        {
+          "claim": "The court granted ABC’s preliminary injunction and denied the FCC’s motion to dismiss, but rejected a broader request to bar future informal pressure.",
+          "evidence": "The Guardian; CNBC.",
+          "sources": [
+            {
+              "name": "The Guardian — Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
+              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+              "date": "2026-11-25"
+            },
+            {
+              "name": "CNBC — Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now",
+              "url": "https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "The judge found the early-renewal order likely retaliatory, citing its timing after Trump’s criticism of Kimmel.",
+          "evidence": "Quoted in The Guardian.",
+          "sources": [
+            {
+              "name": "The Guardian — Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
+              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "The FCC said the ruling is “wrong on the facts and wrong on the law.”",
+          "evidence": "FCC statement, reported by The Guardian and CNBC.",
+          "sources": [
+            {
+              "name": "The Guardian — Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
+              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+              "date": "2026-11-25"
+            },
+            {
+              "name": "CNBC — Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now",
+              "url": "https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html",
+              "date": "2026-11-25"
             }
           ]
         }
@@ -630,122 +557,60 @@
       "narratives": [
         {
           "type": "framing",
-          "description": "“Compliant partner” framing.",
-          "example": "Hegseth’s description of Venezuela’s interim government.",
-          "howItMisleads": "The term reflects U.S. leverage after Maduro’s removal. The deal’s actual terms haven’t been published, so claims about its scope, either way, can’t yet be checked."
+          "description": "DEI enforcement vs. press retaliation.",
+          "example": "Supporters describe the review as routine civil-rights enforcement; critics call it censorship.",
+          "howItMisleads": "This is a preliminary ruling. The court found ABC likely to succeed and called the stated rationale pretextual, but the case is not finally decided."
         }
       ]
     },
     {
-      "rank": 9,
-      "id": "jensen-huang-misled-lawyer",
-      "title": "Reuters: Jensen Huang told Nvidia’s top lawyer his Alice Huang ties were routine business; spy question still unresolved",
-      "summary": "Reuters reported that Jensen Huang, who resigned as Nvidia CEO on Nov. 12, told general counsel Tim Teter and other leaders in October that his dealings with Megaspeed executive Alice Huang were standard customer business, before he admitted being unfaithful to his wife. Megaspeed said Alice Huang left in August 2025 and has opened an internal probe. Reuters has not verified whether she worked for Beijing, and China denies she is a spy.",
+      "rank": 8,
+      "id": "newsom-death-row-trump-doj",
+      "title": "Trump uses a DOJ speech to attack Newsom’s plan to commute 548 death sentences, which isn’t final yet",
+      "summary": "On Monday, Nov. 23, Trump spoke at Justice Department headquarters with victims’ relatives and said California Gov. Gavin Newsom “stood with the murderers and the child slayers.” He announced a directive for federal prosecutors to seek the death penalty in more cases. Newsom says everyone covered by his plan “will die in prison,” but most of the commutations require state Supreme Court approval and have not been issued.",
       "tags": [
-        "Business",
-        "AI",
-        "China",
-        "National security"
+        "Death penalty",
+        "California",
+        "Justice Department",
+        "Culture war"
       ],
-      "overview": "Reuters reviewed October messages on condition of not quoting them verbatim. It also reported Huang discussed legal action against The New York Times over 2025 reporting, though no suit was filed. Nvidia’s independent directors hired Wachtell, Lipton, Rosen & Katz on Nov. 10 to investigate. The Times has reported that U.S. intelligence officials believe Alice Huang is a Chinese intelligence asset. Megaspeed, a Singapore-based Nvidia cloud partner, says reports about its business and supply chain are “not supported by verifiable evidence.” Nvidia shares were down more than 30% from their Oct. 6 high, per Reuters.",
+      "overview": "All of the sentences at issue come from state cases, and Trump did not say how his administration could intervene, NBC reports. The California Courts Newsroom reports that Newsom has not formally commuted the sentences because most need approval from four of the seven state Supreme Court justices; he has asked the court to act before he leaves office. District attorneys from 30 counties sued on Nov. 16, saying victims were denied an “opportunity to be heard.” Newsom said every person on the former death row “will die in prison” and accused Trump of selling pardons. A Gallup poll this month found 49% of adults favor the death penalty for murder and 45% oppose it.",
       "knownFacts": [
         {
-          "claim": "Huang described his Alice Huang interactions to Nvidia leaders as routine customer dealings.",
-          "evidence": "Reuters, citing two sources and internal messages it reviewed.",
+          "claim": "Trump attacked the plan at DOJ headquarters on Nov. 23 and announced a directive on federal death-penalty cases.",
+          "evidence": "NBC News.",
           "sources": [
             {
-              "name": "Reuters — Ex-Nvidia CEO misled top lawyer on affair with Chinese businesswoman, sources say",
-              "url": "https://www.reuters.com/5f374b32b07b/world/china/ex-nvidia-ceo-misled-top-lawyer-affair-with-chinese-businesswoman-sources-say-2026-11-14/",
-              "date": "2026-11-14"
+              "name": "NBC News — Trump uses backdrop of DOJ to bash Gavin Newsom on death row commutations",
+              "url": "https://www.nbcnews.com/politics/donald-trump/president-doj-bashes-gavin-newsom-death-row-commutations-rcna610999",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "claim": "Megaspeed says Alice Huang left the company in August 2025 and it has hired outside counsel for an internal probe.",
-          "evidence": "Megaspeed statement to CNBC, Nov. 15.",
+          "claim": "The commutations are not final; most need approval from four state Supreme Court justices.",
+          "evidence": "California Courts Newsroom, Nov. 25.",
           "sources": [
             {
-              "name": "CNBC — Megaspeed says Alice Huang left in 2025 as it launches internal probe",
-              "url": "https://www.cnbc.com/2026/11/15/megaspeed-alice-huang-probe-nvidia-scandal.html",
-              "date": "2026-11-15"
+              "name": "California Courts Newsroom — A legal and public relations war erupts over Newsom’s California death row commutations",
+              "url": "https://newsroom.courts.ca.gov/news/legal-and-public-relations-war-erupts-over-newsoms-california-death-row-commutations-0",
+              "date": "2026-11-25"
             }
           ]
         },
         {
-          "claim": "Whether Alice Huang worked for Chinese intelligence has not been established publicly.",
-          "evidence": "Reuters says it has not verified it; Beijing denies it.",
+          "claim": "Prosecutors from 30 counties sued to halt the commutations of 548 prisoners. Newsom says everyone affected “will die in prison.”",
+          "evidence": "California Courts Newsroom, Nov. 16; Newsom’s video response quoted by NBC News.",
           "sources": [
             {
-              "name": "Reuters — Ex-Nvidia CEO misled top lawyer on affair with Chinese businesswoman, sources say",
-              "url": "https://www.reuters.com/5f374b32b07b/world/china/ex-nvidia-ceo-misled-top-lawyer-affair-with-chinese-businesswoman-sources-say-2026-11-14/",
-              "date": "2026-11-14"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "guilt_by_association",
-          "description": "Affair coverage merged with espionage conclusions.",
-          "example": "Posts treating the spy allegation as proven.",
-          "howItMisleads": "U.S. suspicions are reported, but no charge or public finding exists. The documented misconduct so far concerns disclosure to the company, not proven espionage."
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "clancy-retrial-sjc",
-      "title": "Lindsay Clancy retrial set for March 29; Massachusetts’ highest court agrees to hear her double-jeopardy appeal first",
-      "summary": "On Nov. 16, Judge William Sullivan scheduled Lindsay Clancy’s retrial for March 29, 2027, after rejecting her double-jeopardy bid the week before. On Nov. 19, Justice Elizabeth Dewar sent the issue to the full Supreme Judicial Court, which will hear arguments in January. The defense says it will not seek a stay, so the trial date stands for now.",
-      "tags": [
-        "Courts",
-        "Postpartum psychosis",
-        "Massachusetts",
-        "Culture"
-      ],
-      "overview": "Clancy’s first trial ended in a mistrial after jurors deadlocked over whether she was criminally responsible for killing her three children in 2023. Her defense argues postpartum psychosis. Jurors said a lone holdout refused to apply the reasonable-doubt standard, and that juror later said he “didn’t have any doubts.” ABC reports prosecutors have suggested they will pursue the same first-degree murder charges. The defense says retrial would violate double jeopardy. More hearings are set for Dec. 30 and Feb. 18, per Boston 25 News.",
-      "knownFacts": [
-        {
-          "claim": "The retrial is scheduled for March 29, 2027.",
-          "evidence": "NBC News and AP, Nov. 16.",
-          "sources": [
-            {
-              "name": "NBC News — Lindsay Clancy retrial scheduled for March over the strangulation deaths of her three children",
-              "url": "https://www.nbcnews.com/news/us-news/lindsay-clancy-will-face-retrial-march-deaths-three-children-rcna609608",
+              "name": "California Courts Newsroom — Prosecutors ask California Supreme Court to halt Newsom’s death penalty commutations",
+              "url": "https://newsroom.courts.ca.gov/news/prosecutors-ask-california-supreme-court-halt-newsoms-death-penalty-commutations-0",
               "date": "2026-11-16"
             },
             {
-              "name": "AP News — Lindsay Clancy to face March retrial in deaths of her 3 children",
-              "url": "https://apnews.com/article/lindsay-clancy-postpartum-murder-retrial-e6e05bfda5a375eec0bb17dcaf7c4dee",
-              "date": "2026-11-16"
-            }
-          ]
-        },
-        {
-          "claim": "The full Supreme Judicial Court will hear Clancy’s petition, with arguments expected in January.",
-          "evidence": "Single-justice order Nov. 19, reported by ABC and Reuters via NBC.",
-          "sources": [
-            {
-              "name": "ABC News — Lindsay Clancy's petition to be heard by Massachusetts Supreme Judicial Court",
-              "url": "https://abcnews.com/US/lindsay-clancy-files-appeal-ahead-march-2027-retrial/story?id=138277240",
-              "date": "2026-11-19"
-            },
-            {
-              "name": "NBC News (Reuters) — Massachusetts’ top court to hear Lindsay Clancy’s bid to toss murder charges",
-              "url": "https://www.nbcnews.com/news/us-news/massachusetts-top-court-hear-lindsay-clancys-bid-toss-murder-charges-rcna610366",
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "claim": "The defense said it will not seek a stay.",
-          "evidence": "ABC News.",
-          "sources": [
-            {
-              "name": "ABC News — Lindsay Clancy's petition to be heard by Massachusetts Supreme Judicial Court",
-              "url": "https://abcnews.com/US/lindsay-clancy-files-appeal-ahead-march-2027-retrial/story?id=138277240",
-              "date": "2026-11-19"
+              "name": "NBC News — Trump uses backdrop of DOJ to bash Gavin Newsom on death row commutations",
+              "url": "https://www.nbcnews.com/politics/donald-trump/president-doj-bashes-gavin-newsom-death-row-commutations-rcna610999",
+              "date": "2026-11-23"
             }
           ]
         }
@@ -754,9 +619,139 @@
       "narratives": [
         {
           "type": "culture_war",
-          "description": "Procedure read as a verdict on postpartum illness.",
-          "example": "Online camps treating each ruling as vindication or persecution.",
-          "howItMisleads": "These rulings concern only scheduling and double jeopardy. Whether Clancy was criminally responsible is still for a jury."
+          "description": "“Standing with child slayers.”",
+          "example": "Trump’s DOJ remarks and allied coverage.",
+          "howItMisleads": "Newsom says no one covered by the plan would walk out of prison. The commutations are not final, and the federal government has no clear role in state sentences."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Grief as policy argument on both sides.",
+          "example": "Victims’ families onstage at DOJ; Newsom’s “no one walks out” video.",
+          "howItMisleads": "The legal questions, including victim-notice rules and court approval, are being decided in the California Supreme Court, not at either event."
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "giuliani-medal-of-freedom",
+      "title": "Trump awards Rudy Giuliani the Presidential Medal of Freedom despite disbarment over his 2020 election claims",
+      "summary": "On Tuesday, Nov. 24, in a ceremony closed to the press, Trump gave his former personal lawyer Rudy Giuliani, 82, the Presidential Medal of Freedom. The White House highlighted Giuliani’s leadership of New York after 9/11. Giuliani lost his law license for promoting false claims of 2020 election fraud and settled a $148 million defamation judgment won by two Georgia election workers.",
+      "tags": [
+        "White House",
+        "Giuliani",
+        "2020 election",
+        "Honors"
+      ],
+      "overview": "The Guardian reports that Giuliani was disbarred over his efforts to help overturn the 2020 results. He settled the Freeman–Moss defamation case and a Dominion lawsuit, and state charges against him in Georgia and Arizona were eventually dismissed. A White House video said he left an “undeniable mark on American history.” His son Andrew called his post-2020 legal work “one of the most important legal jobs” ever done. Democrats and watchdog groups condemned the award. Trump had announced it more than a year earlier.",
+      "knownFacts": [
+        {
+          "claim": "Trump presented the medal on Nov. 24 in a closed-press ceremony.",
+          "evidence": "The Guardian; AP.",
+          "sources": [
+            {
+              "name": "The Guardian — Trump honors Rudy Giuliani with Presidential Medal of Freedom",
+              "url": "https://www.theguardian.com/us-news/2026/nov/24/trump-giuliani-presidential-medal-of-freedom",
+              "date": "2026-11-24"
+            },
+            {
+              "name": "AP News — Trump gives the Medal of Freedom to Giuliani, a fierce political ally who led New York through 9/11",
+              "url": "https://apnews.com/article/trump-medal-freedom-giuliani-976fc5b276e6e590c2d28e82a81a6e63",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Giuliani was disbarred for promoting false election-fraud claims and settled the $148 million Freeman–Moss defamation judgment.",
+          "evidence": "The Guardian; AP.",
+          "sources": [
+            {
+              "name": "The Guardian — Trump honors Rudy Giuliani with Presidential Medal of Freedom",
+              "url": "https://www.theguardian.com/us-news/2026/nov/24/trump-giuliani-presidential-medal-of-freedom",
+              "date": "2026-11-24"
+            },
+            {
+              "name": "AP News — Trump gives the Medal of Freedom to Giuliani, a fierce political ally who led New York through 9/11",
+              "url": "https://apnews.com/article/trump-medal-freedom-giuliani-976fc5b276e6e590c2d28e82a81a6e63",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "claim": "Georgia and Arizona charges against Giuliani were dismissed.",
+          "evidence": "The Guardian.",
+          "sources": [
+            {
+              "name": "The Guardian — Trump honors Rudy Giuliani with Presidential Medal of Freedom",
+              "url": "https://www.theguardian.com/us-news/2026/nov/24/trump-giuliani-presidential-medal-of-freedom",
+              "date": "2026-11-24"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "selective_emphasis",
+          "description": "“America’s Mayor” vs. the post-2020 record.",
+          "example": "White House tribute video focused on 9/11.",
+          "howItMisleads": "The 9/11 record is real, but the tribute omits court findings that his 2020 election claims were false, findings that led to his disbarment and the defamation judgment."
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "clancy-stay-denied",
+      "title": "Massachusetts’ top court denies prosecutors’ request to pause Lindsay Clancy’s retrial; debate over retrying her grows",
+      "summary": "On Monday, Nov. 23, the Supreme Judicial Court denied the Plymouth DA’s request to stay Clancy’s retrial while the court considers her double-jeopardy appeal. The retrial remains set for March 29, with a final pretrial conference on Feb. 18. Briefs are due starting Dec. 3, and oral arguments are expected in January. Legal experts quoted by the Globe disagree on whether a second trial should go forward on first-degree charges.",
+      "tags": [
+        "Courts",
+        "Postpartum psychosis",
+        "Massachusetts",
+        "Culture"
+      ],
+      "overview": "The first trial ended in a mistrial in September with jurors deadlocked 11–1; the majority favored a verdict of not guilty by lack of criminal responsibility, based on postpartum psychosis. The defense argues the judge should have questioned the lone holdout before declaring a mistrial. The Boston Globe reports that DA Timothy Cruz hasn’t publicly announced charges for the retrial, though a prosecutor indicated they were ready for a jury trial. Former Suffolk DA Dan Conley called a retrial “principled and defensible.” Defense lawyer Keith Halpern predicted another mistrial or an acquittal.",
+      "knownFacts": [
+        {
+          "claim": "The SJC denied the prosecution’s stay request the same day it was filed, Nov. 23; the retrial remains set for March 29.",
+          "evidence": "The Boston Globe, Nov. 25.",
+          "sources": [
+            {
+              "name": "The Boston Globe — SJC denies prosecution request for stay in Lindsay Clancy retrial",
+              "url": "https://www.bostonglobe.com/2026/11/25/metro/lindsay-clancy-retrial-sjc-pause/",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "claim": "Clancy’s SJC brief is due Dec. 3, the Commonwealth’s Dec. 17; arguments are expected in January 2027.",
+          "evidence": "WCVB, Nov. 19.",
+          "sources": [
+            {
+              "name": "WCVB — Massachusetts' highest court to hear Lindsay Clancy's appeal to throw out murder case",
+              "url": "https://www.wcvb.com/article/massachusetts-highest-court-to-hear-lindsay-clancys-appeal-to-throw-out-murder-case/74477560",
+              "date": "2026-11-19"
+            }
+          ]
+        },
+        {
+          "claim": "Cruz has not publicly announced retrial charges; experts are divided on retrying her for first-degree murder.",
+          "evidence": "The Boston Globe, Nov. 21.",
+          "sources": [
+            {
+              "name": "The Boston Globe — Plymouth DA’s decision to retry Lindsay Clancy raises a big question: Will a second trial go any differently?",
+              "url": "https://www.bostonglobe.com/2026/11/21/metro/lindsay-clancy-retrial-decision-criticized/",
+              "date": "2026-11-21"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "Each ruling treated as a verdict on postpartum illness.",
+          "example": "Online camps reading the stay denial as vindication or a setback.",
+          "howItMisleads": "The stay denial only keeps the trial calendar in place. Whether Clancy was criminally responsible is still for a jury, and the double-jeopardy question is still pending before the SJC."
         }
       ]
     }
