@@ -1,0 +1,808 @@
+{
+  "editionDate": "2026-12-04",
+  "title": "Friday Truth Brief — Week of December 4, 2026",
+  "isDemo": false,
+  "methodology": "Coverage window Mon Nov 30–Sun Dec 6, 2026 (research through Fri Dec 4). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "huang-senate-banking-testimony",
+      "title": "Jensen Huang testifies under oath: admits Nvidia chips were smuggled into China and an affair with a suspected spy lasted into 2026",
+      "summary": "In a nearly 3½-hour Senate Banking hearing on Thursday, Dec. 3, Nvidia CEO Jensen Huang said he believes Nvidia never sold restricted chips to a customer it thought would divert them to China, but acknowledged “computers are being smuggled with our chips in it.” He said his affair with Megaspeed executive Alice Huang ran into “early 2026” and that he does not believe she is a Chinese intelligence asset. Senators of both parties were openly hostile, and the committee authorized a subpoena for Commerce Secretary Howard Lutnick if he skips a Dec. 17 hearing.",
+      "tags": [
+        "Nvidia",
+        "National security",
+        "China",
+        "Congress"
+      ],
+      "overview": "It was Huang’s first public testimony since Nvidia’s board reinstated him on Nov. 23 after pressure from President Trump. House committees had questioned him privately for nearly 12 hours on Dec. 1. Huang said Vice President JD Vance offered administration assurances to Nvidia’s board that his return posed no national-security risk, prompting Sen. Mark Warner (D-Va.) to note that an investigation is usually completed before a “clean bill of health.” Ranking member Elizabeth Warren said he “lied” about earlier no-diversion claims and is weighing a criminal referral; Huang said, “It was not a lie.” The same morning, CNBC reported that Nvidia A800 chips were used to train AI for the Chinese satellite company whose satellite Iran’s Revolutionary Guard later bought. Trump told the New York Times he wants “the total truth to come out,” while on Truth Social calling Huang the “Babe Ruth” of chips.",
+      "knownFacts": [
+        {
+          "claim": "Huang’s written testimony says it is his belief Nvidia has not sold restricted chips to any customer it believed was diverting them to China, that he did not believe Megaspeed was diverting chips, and that he never gave Alice Huang sensitive information.",
+          "evidence": "Statement submitted to the Senate Banking Committee for the Dec. 3 hearing.",
+          "sources": [
+            {
+              "name": "U.S. Senate Banking Committee — Statement of Jensen Huang (written testimony)",
+              "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+              "date": "2026-12-03"
+            },
+            {
+              "name": "U.S. Senate Banking Committee — Protecting America’s AI Advantage: Oversight of U.S. Export Controls (hearing page)",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Under questioning, Huang said he believes computers containing Nvidia chips are being smuggled and identified one instance involving a system maker’s employees diverting systems to China.",
+          "evidence": "CNBC live coverage of the hearing.",
+          "sources": [
+            {
+              "name": "CNBC — Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Huang testified that his affair with Alice Huang began in the second half of 2024 and continued into early 2026; he also admitted an affair with an Nvidia employee. He said Vance offered administration assurances to the board.",
+          "evidence": "CNBC live coverage; CBS live coverage.",
+          "sources": [
+            {
+              "name": "CNBC — Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+              "date": "2026-12-03"
+            },
+            {
+              "name": "CBS News — Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+              "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "The committee authorized, by voice vote, a subpoena for Commerce Secretary Howard Lutnick if he does not appear at a Dec. 17 public hearing. Lutnick posted that he will attend.",
+          "evidence": "CNBC and CBS live coverage.",
+          "sources": [
+            {
+              "name": "CNBC — Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+              "date": "2026-12-03"
+            },
+            {
+              "name": "CBS News — Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+              "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Documents reviewed by CNBC show 16 Nvidia A800 chips were used to train Chang Guang’s CGEarthEye imagery model; Iran’s IRGC bought a Jilin-1 satellite, TEE-01B, in 2024. Nvidia says the A800 was delivered to Chinese customers in compliance with export controls and hasn’t been sold since 2023.",
+          "evidence": "CNBC report; OSINT.org review notes the records link the training hardware and the satellite purchase separately.",
+          "sources": [
+            {
+              "name": "CNBC — Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+              "date": "2026-12-03"
+            },
+            {
+              "name": "OSINT.org — The Nvidia Chips in China’s Jilin-1 Research and the Satellite Iran Bought",
+              "url": "https://osint.org/nvidia-a800-jilin-1-research-and-the-satellite-iran-bought/",
+              "date": "2026-12-03"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Cleared by the government” framing.",
+          "example": "Statements that the administration found no evidence of wrongdoing, cited as settling the matter.",
+          "howItMisleads": "Huang himself testified that Vance offered assurances before investigations finished. Nvidia’s own internal probe and congressional inquiries remain open, and Chairman Scott ordered Nvidia to preserve records."
+        },
+        {
+          "type": "headline",
+          "description": "Direct line from Nvidia chips to attacks on U.S. troops.",
+          "example": "CNBC headline: “Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.”",
+          "howItMisleads": "The documents show A800s trained Chang Guang’s imagery model and, separately, that Iran bought a Jilin-1 satellite. They do not show that model ran on the satellite Iran used, and the chips were legal to sell for commercial use in parts of 2022–2023."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Hearing as spectacle over substance.",
+          "example": "Coverage centered on the affairs and senators’ one-liners.",
+          "howItMisleads": "The core open questions are documentary: how many chips reached Megaspeed and where they went, and whether Commerce impeded smuggling probes. Those questions move to Lutnick’s Dec. 17 hearing."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "iran-hormuz-escalation",
+      "title": "Hormuz fighting hits its highest pitch since summer as tankers strike mines and Iran threatens U.S. data centers in the region",
+      "summary": "Iran’s Revolutionary Guard said tankers struck mines in the Strait of Hormuz on several days this week, including three on Friday, Dec. 4. The New York Times, citing U.S. officials, reported that Iranian drones and missiles hit at least 15 commercial ships under U.S. protection in late November, and that U.S. warplanes have struck Iranian air-defense and missile sites almost every other day for 10 days. Iran’s top security official told CNN Iran would target U.S. companies’ data centers in the Middle East if the war resumes.",
+      "tags": [
+        "Iran",
+        "Middle East",
+        "Military",
+        "Oil"
+      ],
+      "overview": "The Times reported the U.S. lost three drones in 72 hours, eight in November and 69 since the war began Feb. 28. Officials said the military is running low on some air-to-air missiles; the White House said it has “more than enough munitions.” The Pentagon spokesman said “most of this information is inaccurate” but declined specifics. Brent crude rose more than $4 on Dec. 1 and settled at $95.43 on Dec. 2, Reuters reported, though Gulf oil exports stayed above 80% of pre-war levels in November. Trump has not decided whether to restart major combat, the Times reported, as Israeli officials lobby for escalation.",
+      "knownFacts": [
+        {
+          "claim": "The IRGC navy said two tankers caught fire after striking mines on Dec. 1–2, following three the previous day, and said three more struck mines on Dec. 4.",
+          "evidence": "Reuters; AP.",
+          "sources": [
+            {
+              "name": "Reuters (via Investing.com) — Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+              "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "AP News — Iran says 3 tankers struck mines in Strait of Hormuz, and other Mideast news",
+              "url": "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc",
+              "date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "claim": "U.S. officials say Iranian drones and missiles struck at least 15 commercial ships leaving under U.S. protection from mid- to late November, and the U.S. lost 69 drones since Feb. 28.",
+          "evidence": "New York Times, citing U.S. officials; Pentagon disputed accuracy without specifics.",
+          "sources": [
+            {
+              "name": "The New York Times — Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates",
+              "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, told CNN Iran would target U.S. companies’ data centers in the Middle East if Washington resumed the war.",
+          "evidence": "Iran International summary of the CNN interview; Democracy Now headline.",
+          "sources": [
+            {
+              "name": "Iran International — Iran security chief vows to target US data centers in region if war resumes (citing CNN)",
+              "url": "https://www.iranintl.com/en/202611302939",
+              "date": "2026-11-30"
+            },
+            {
+              "name": "Democracy Now! — Headlines for December 3, 2026",
+              "url": "https://www.democracynow.org/2026/12/3/headlines",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Brent crude settled at $95.43 on Dec. 2 after a more than $4 gain the day before; Gulf exports remained above 80% of pre-war levels in November.",
+          "evidence": "Reuters.",
+          "sources": [
+            {
+              "name": "Reuters (via Investing.com) — Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+              "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "headline",
+          "description": "“Iran threatens to attack AI data centers” without the conditions.",
+          "example": "Headlines such as “Iran Threatens to Attack AI Data Centers as Fighting Escalates.”",
+          "howItMisleads": "Rezaei’s threat, as reported, was aimed at U.S.-company data centers under construction in the Middle East and was conditioned on the U.S. resuming the war. It was not a threat against facilities in the United States."
+        },
+        {
+          "type": "framing",
+          "description": "“Under control” vs. officials’ accounts.",
+          "example": "White House statement that the blockade is among “the most successful” in history and munitions are ample.",
+          "howItMisleads": "U.S. officials quoted by the Times describe rising ship attacks, drone losses and thin interceptor stocks. Neither side’s account has been fully documented publicly, and the Pentagon declined to give numbers."
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "shutdown-iran-guardrails",
+      "title": "With a Dec. 11 shutdown deadline, Republicans warm to Democrats’ limits on Iran war funding in exchange for munitions money",
+      "summary": "Government funding runs out after Dec. 11. Senate Democrats led by Tammy Duckworth, Tim Kaine and Jeff Merkley want any stopgap to bar money for offensive operations against Iran without congressional authorization. Several GOP senators said this week they could accept some limits if Democrats agree to emergency funding to replenish munitions. Majority Leader John Thune began the procedural process Thursday, but there is no bill text yet, and House Republicans say they won’t send anything Trump won’t sign.",
+      "tags": [
+        "Congress",
+        "Shutdown",
+        "Iran",
+        "Budget"
+      ],
+      "overview": "Sen. John Kennedy (R-La.) said of the war-funding limit, “We can live with it.” Sen. John Hoeven (R-N.D.) said Republicans need Democratic votes. Options range from a “skinny” three-month continuing resolution to a larger package with the defense policy bill, farm bill, disaster aid and some of Trump’s nearly $70 billion supplemental request. Trump posted that Congress must approve “1.5 Trillion Dollars” for the military and that it “cannot be cut.” POLITICO reports neither that sum nor more than $1 trillion in regular defense spending has gained traction. Democrats take control of both chambers in January.",
+      "knownFacts": [
+        {
+          "claim": "The Duckworth–Kaine–Merkley proposal would block funding for offensive operations against Iran without congressional authorization; Republicans are seeking supplemental munitions money.",
+          "evidence": "POLITICO; The Hill.",
+          "sources": [
+            {
+              "name": "POLITICO — Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
+              "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "The Hill — Lawmakers weigh broad vs. narrow funding options ahead of Dec. 11",
+              "url": "https://thehill.com/homenews/senate/6258380-congress-december-11-funding-deadline/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "A similar Duckworth amendment failed on party lines in the Senate Armed Services Committee in June.",
+          "evidence": "POLITICO.",
+          "sources": [
+            {
+              "name": "POLITICO — Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
+              "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "Thune started the procedural process for a CR on Dec. 3 with no text yet; a narrow three-month CR is the fallback.",
+          "evidence": "The Hill.",
+          "sources": [
+            {
+              "name": "The Hill — Lawmakers weigh broad vs. narrow funding options ahead of Dec. 11",
+              "url": "https://thehill.com/homenews/senate/6258380-congress-december-11-funding-deadline/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "House Appropriations Chair Tom Cole said the House won’t send the president anything he won’t sign.",
+          "evidence": "POLITICO.",
+          "sources": [
+            {
+              "name": "POLITICO — Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
+              "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Defunding the troops.”",
+          "example": "Casting the Iran funding limit as cutting off forces in the field.",
+          "howItMisleads": "As drafted, the proposal targets offensive operations without authorization; Republicans themselves are negotiating it alongside added munitions money. Final wording is still being negotiated."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Shutdown drama vs. stated consensus.",
+          "example": "Countdown coverage implying a shutdown is likely.",
+          "howItMisleads": "Senators in both parties say no one wants a shutdown; the open questions are the size of the package and whether the House and White House accept the Senate’s terms."
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "hegseth-replacement-report",
+      "title": "Washington Post reports Trump asked allies who could replace Hegseth; Trump calls it “FALSE”",
+      "summary": "The Washington Post reported Dec. 2, citing four people familiar with the discussions, that Trump asked aides and allies over Thanksgiving at Mar-a-Lago who could replace Defense Secretary Pete Hegseth. Names discussed included CIA Director John Ratcliffe, Florida Gov. Ron DeSantis and outgoing Alaska Sen. Dan Sullivan. On Dec. 3, Trump posted that the report is “FALSE AND COMPLETELY WITHOUT MERIT” and that he is “VERY HAPPY” with Hegseth.",
+      "tags": [
+        "Pentagon",
+        "Hegseth",
+        "White House",
+        "Congress"
+      ],
+      "overview": "The Post said it is unclear whether Trump will make a change, and that lawmakers in both parties have told Pentagon leaders Hegseth’s departure could become a condition for the administration’s $1.5 trillion defense request. One administration official told the Post, “There’s real fear they won’t get any other nominations through, or a budget, unless Hegseth goes.” White House spokesperson Olivia Wales told the Post Hegseth is doing “an exceptional job,” and Pentagon spokesman Sean Parnell said Hegseth intends to serve the full term. A House bid to impeach Hegseth failed last month.",
+      "knownFacts": [
+        {
+          "claim": "The Post reported, citing four people familiar, that Trump polled advisers on Hegseth replacements; Ratcliffe reportedly has no interest.",
+          "evidence": "Washington Post; Fox News summary of the Post report.",
+          "sources": [
+            {
+              "name": "The Washington Post — Trump has asked allies about who could replace Hegseth at the Pentagon",
+              "url": "https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "Fox News — Trump doubles down on Hegseth support, denies searching for replacement",
+              "url": "https://www.foxnews.com/politics/trump-doubles-down-hegseth-support-denies-searching-replacement",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Trump denied the report on Truth Social on Dec. 3.",
+          "evidence": "Fox News quotes the post.",
+          "sources": [
+            {
+              "name": "Fox News — Trump doubles down on Hegseth support, denies searching for replacement",
+              "url": "https://www.foxnews.com/politics/trump-doubles-down-hegseth-support-denies-searching-replacement",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "The White House and Pentagon both gave on-record statements that appear in the Post’s story.",
+          "evidence": "Fox News account of the Post report quotes Olivia Wales, Sean Parnell and Steven Cheung.",
+          "sources": [
+            {
+              "name": "Fox News — Trump doubles down on Hegseth support, denies searching for replacement",
+              "url": "https://www.foxnews.com/politics/trump-doubles-down-hegseth-support-denies-searching-replacement",
+              "date": "2026-12-03"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "President Donald Trump (Truth Social, Dec. 3)",
+          "pieceTitle": "Fox News — Trump doubles down on Hegseth support, denies searching for replacement",
+          "pieceUrl": "https://www.foxnews.com/politics/trump-doubles-down-hegseth-support-denies-searching-replacement",
+          "claimMade": "“They never even asked me for a comment!”",
+          "whyInaccurate": "The Post’s story includes an on-record White House comment from spokesperson Olivia Wales and a Pentagon comment from Sean Parnell, as Fox News reported. The administration was given a chance to respond; whether Trump was personally asked is not public.",
+          "severity": "misleading"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Denial as proof the report is false.",
+          "example": "Treating Trump’s post as settling the matter.",
+          "howItMisleads": "Trump’s post denies he is “looking to replace” Hegseth. The Post reported he asked who could replace him and said it is unclear whether he will act. The two statements are not direct contradictions."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Anonymous-source dismissal.",
+          "example": "White House communications director Steven Cheung called the article “complete b-------.”",
+          "howItMisleads": "The report rests on four people familiar with the discussions, unnamed, plus reported pressure from lawmakers over the budget. Readers can weigh it against the on-record denials without either side being proven."
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "scotus-ar15-arguments",
+      "title": "Supreme Court appears divided over AR-15 bans, with Justice Barrett as a possible swing vote",
+      "summary": "On Wednesday, Dec. 2, the Supreme Court heard Khaya v. Cook County, a challenge to Cook County’s and Connecticut’s bans on AR-15-style rifles. Challengers argued the rifles are in “common use” and protected under Heller. Several justices questioned whether popularity alone should decide constitutional protection. Justice Amy Coney Barrett suggested that even if bans fall, governments might “regulate the heck out of” such guns.",
+      "tags": [
+        "Supreme Court",
+        "Second Amendment",
+        "Guns",
+        "Courts"
+      ],
+      "overview": "Solicitor General D. John Sauer argued for the Trump administration in support of the challengers. Former Solicitor General Elizabeth Prelogar defended the bans, arguing AR-15s are “unusually dangerous” and used in most of the deadliest mass shootings. Chief Justice Roberts and Justice Kagan pressed whether governments would lose the power to regulate any weapon that became popular before they acted. Justice Thomas questioned the historical analogues, and Justice Alito called lethality a “hotly disputed empirical point.” A decision is expected by the end of the term.",
+      "knownFacts": [
+        {
+          "claim": "The case covers Cook County’s 1993 ordinance and Connecticut’s post–Sandy Hook ban; appeals courts upheld both.",
+          "evidence": "SCOTUSblog.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+              "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "Sauer told Kagan there is no independent principle that a weapon can be too dangerous for protection if it is in common use for lawful purposes.",
+          "evidence": "SCOTUSblog; official transcript.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+              "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "Supreme Court of the United States — Oral argument transcript, No. 25-238",
+              "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "Barrett questioned both sides and asked the challengers’ lawyer about red-flag laws and sensitive places.",
+          "evidence": "SCOTUSblog analysis.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+              "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "SCOTUSblog — Key takeaways from a major argument on gun rights",
+              "url": "https://www.scotusblog.com/2026/12/key-takeaways-from-a-major-argument-on-gun-rights/",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“The Court is about to ban/legalize assault weapons nationwide.”",
+          "example": "Predictions treating oral argument as a ruling.",
+          "howItMisleads": "Oral argument signals uncertainty; SCOTUSblog describes a divided bench and possible middle paths, such as no outright ban but heavy regulation. No decision has been issued."
+        },
+        {
+          "type": "culture_war",
+          "description": "Popularity vs. danger as proxies for identity.",
+          "example": "Posts framing the case as gun owners vs. mass-shooting victims.",
+          "howItMisleads": "The justices’ questions focused on legal tests — “common use,” historical analogues and legislative deference — that could produce outcomes neither camp’s slogan anticipates."
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "trump-arch-blocked",
+      "title": "Second federal judge blocks Trump’s 250-foot triumphal arch, finding it likely needs approval from Congress",
+      "summary": "Late Thursday, Dec. 3, U.S. District Judge Tanya Chutkan issued a preliminary injunction blocking construction of the proposed 250-foot arch near Arlington Memorial Bridge. In a 69-page ruling, she found the project likely violates two federal laws requiring congressional authorization, writing that the government’s “showing on the merits is weak and the Arch is likely unlawful.” Judge Leonie Brinkema had separately put construction on hold last month.",
+      "tags": [
+        "White House",
+        "Courts",
+        "Monuments",
+        "Washington D.C."
+      ],
+      "overview": "The suit was filed in February by three Vietnam veterans and an architectural historian; a later suit by D.C. and Virginia was consolidated with it. Chutkan denied the administration’s request for a stay pending appeal, suspended Interior’s authorization, and let nine Kennedy family members join, finding at least two likely have standing over sight lines to family graves at Arlington. She noted Congress has specifically authorized memorials such as the Vietnam, Korean War and WWII memorials. Congress has neither authorized the arch nor been asked to. The ruling is not a permanent bar.",
+      "knownFacts": [
+        {
+          "claim": "Chutkan granted a preliminary injunction and denied a stay or 30-day pause.",
+          "evidence": "Fox News; Washington Post.",
+          "sources": [
+            {
+              "name": "Fox News — Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
+              "url": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+              "date": "2026-12-04"
+            },
+            {
+              "name": "The Washington Post — Trump’s arch blocked, as federal judge sides with D.C. and Virginia",
+              "url": "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/",
+              "date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "claim": "The proposed arch would be about 250 feet tall, roughly 85 feet taller than Paris’s Arc de Triomphe.",
+          "evidence": "AP interactive comparison.",
+          "sources": [
+            {
+              "name": "AP — Trump’s arch, compared (interactive)",
+              "url": "https://interactives.ap.org/graphics-2026/trump-arch/",
+              "date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "claim": "Chutkan wrote that no national-security plans for the project had been finalized, doubting administration claims that delay harms security.",
+          "evidence": "Fox News summary of the ruling.",
+          "sources": [
+            {
+              "name": "Fox News — Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
+              "url": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+              "date": "2026-12-04"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Judges kill the arch forever.”",
+          "example": "Coverage implying the project is dead.",
+          "howItMisleads": "The injunction pauses construction while lawsuits proceed. The ruling points to a clear legal path: authorization by Congress."
+        },
+        {
+          "type": "culture_war",
+          "description": "Patriotism vs. preservation.",
+          "example": "Supporters framing opposition as anti-American; opponents framing the arch as a personal monument.",
+          "howItMisleads": "The ruling turns on statutory authority, not on the design’s merits or symbolism."
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "washington-i638-injunction",
+      "title": "Judge blocks Washington’s voter-approved ban on transgender girls in girls’ sports on the day it took effect",
+      "summary": "Washington’s Initiative 638, approved by about 56% of voters on Nov. 3, was set to take effect Thursday, Dec. 3. It bars transgender girls from girls’ school teams and requires every girl to get a health care provider to verify her “biological sex.” That afternoon, King County Superior Court Judge Maureen McKee issued a preliminary injunction, finding the measure likely violates the state constitution. Pre-initiative rules, in place since 2007, stay in effect while the case proceeds, and supporters plan to appeal.",
+      "tags": [
+        "Transgender athletes",
+        "Washington state",
+        "Courts",
+        "Culture war"
+      ],
+      "overview": "Plaintiffs include the Washington Education Association, TransFamilies and Seattle parents. The state defended the law through outside counsel appointed by Attorney General Nick Brown, joined by Female Athletes United, which is represented by Alliance Defending Freedom. The fight centered on verification. Plaintiffs said some girls would need genital exams or blood tests; the state said doctors could rely on sex recorded in medical records. McKee found the requirement applies only to girls and is “cumbersome, physically invasive, costly” for some, noting that some girls lack a regular provider with records. Initiative sponsor Brian Heywood said the ruling “delays the protections Washingtonians voted to establish.”",
+      "knownFacts": [
+        {
+          "claim": "The initiative requires providers to verify sex using only reproductive anatomy, genetic makeup or endogenous testosterone levels; there is no matching requirement for boys.",
+          "evidence": "Court order findings of fact.",
+          "sources": [
+            {
+              "name": "King County Superior Court — Order Granting Plaintiffs’ Motion for Preliminary Injunction, No. 26-2-37399-0 SEA (Judge Maureen McKee)",
+              "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/superior-court/documents/judge-staff/doe-v-state--order-granting-preliminary-injunction.pdf",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "McKee preliminarily enjoined the entire initiative, stressing the order is not a ruling on the merits.",
+          "evidence": "Court order; Seattle Times.",
+          "sources": [
+            {
+              "name": "King County Superior Court — Order Granting Plaintiffs’ Motion for Preliminary Injunction, No. 26-2-37399-0 SEA (Judge Maureen McKee)",
+              "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/superior-court/documents/judge-staff/doe-v-state--order-granting-preliminary-injunction.pdf",
+              "date": "2026-12-03"
+            },
+            {
+              "name": "The Seattle Times — King County judge blocks WA Initiative 638 implementation",
+              "url": "https://www.seattletimes.com/seattle-news/politics/king-county-judge-blocks-wa-initiative-638-implementation/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "The state’s hired attorneys argued doctors could verify sex by transposing sex assigned at birth from medical records, without an exam.",
+          "evidence": "OutKick/Fox News, quoting the Nov. 25 state brief; Seattle Times.",
+          "sources": [
+            {
+              "name": "Fox News (OutKick) — Washington Dem AG’s office defends handling of girls sports law after top Democrats fought its passage",
+              "url": "https://www.foxnews.com/outkick-sports/washington-dem-ag-office-defends-handling-girls-sports-law-top-democrats-fought-passage",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "The Seattle Times — King County judge blocks WA Initiative 638 implementation",
+              "url": "https://www.seattletimes.com/seattle-news/politics/king-county-judge-blocks-wa-initiative-638-implementation/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Before the ruling, families faced a Dec. 3 deadline for signed forms, and some doctors raised ethical concerns.",
+          "evidence": "NPR/KUOW.",
+          "sources": [
+            {
+              "name": "NPR — Washington law requiring biological sex certification for girls' sports takes effect",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6060843/washington-law-requiring-biological-sex-certification-for-girls-sports-takes-effect",
+              "date": "2026-12-03"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "“Judge overturns the voters.”",
+          "example": "Supporters’ framing that the ruling nullifies the election.",
+          "howItMisleads": "A preliminary injunction pauses the law pending a constitutional challenge. Voter-approved initiatives are subject to the state constitution like any statute, and an appeal is planned."
+        },
+        {
+          "type": "framing",
+          "description": "“Mandatory genital exams for every girl.”",
+          "example": "Opponents’ campaign framing.",
+          "howItMisleads": "The text does not require exams of every girl. The state argues records suffice; the judge found that exams or tests could be needed where records are unavailable. What is required in practice is disputed and unresolved."
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "buffett-death-fake-trump-post",
+      "title": "Warren Buffett dies at 96; a fabricated Trump post calling him “overrated” spreads online",
+      "summary": "Berkshire Hathaway announced Tuesday, Dec. 1, that Warren Buffett, its chairman emeritus, died peacefully at 96. Within hours, a screenshot styled as a Trump Truth Social post calling Buffett a “very jealous man” and “OVERRATED” circulated on X and Facebook. No such post exists on Trump’s account, and as of Dec. 2 Trump had not publicly commented on Buffett’s death.",
+      "tags": [
+        "Business",
+        "Misinformation",
+        "Social media",
+        "Buffett"
+      ],
+      "overview": "Buffett stepped down as Berkshire chairman in September 2026; his son Howard is now chairman, and Greg Abel is CEO. The first administration tribute came from Treasury Secretary Scott Bessent, who quoted Buffett’s mantra “Never bet against America.” Buffett supported Barack Obama and Hillary Clinton, made no 2024 endorsement and criticized tariffs at Berkshire’s 2025 meeting, USA Today noted. That history made a fake insult believable to many users. Snopes says misattributed Buffett quotes, including an old line about barring re-election when the deficit exceeds 3%, routinely circulate.",
+      "knownFacts": [
+        {
+          "claim": "Buffett died Dec. 1 at 96, Berkshire Hathaway announced.",
+          "evidence": "Company press release.",
+          "sources": [
+            {
+              "name": "Berkshire Hathaway — Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
+              "url": "https://berkshirehathaway.com/news/dec0126.pdf",
+              "date": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "claim": "Trump had not publicly commented on Buffett’s death as of Dec. 2; Bessent posted a tribute.",
+          "evidence": "USA Today.",
+          "sources": [
+            {
+              "name": "USA Today — Was Warren Buffett a Trump supporter? He pressed Trump on these issues",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/02/donald-trump-warren-buffett/93048234007/",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "A search of Trump’s Truth Social account and archive accounts found no post calling Buffett “overrated” or “jealous.”",
+          "evidence": "MEAWW fact check.",
+          "sources": [
+            {
+              "name": "MEAWW — Fact Check: Did Trump call Warren Buffett ‘overrated’ and a ‘very jealous man’?",
+              "url": "https://news.meaww.com/fact-check-did-trump-call-warren-buffett-overrated-and-a-very-jealous-man",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "Quotes misattributed to Buffett have long circulated, including the deficit/re-election line.",
+          "evidence": "Snopes collection of Buffett fact checks.",
+          "sources": [
+            {
+              "name": "Snopes — Warren Buffett: 8 rumors we fact-checked before his death",
+              "url": "https://www.snopes.com/collections/warren-buffett-death-rumors-collection/",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "Viral screenshot attributed to Trump’s Truth Social account (X and Facebook)",
+          "pieceTitle": "MEAWW — Fact Check: Did Trump call Warren Buffett ‘overrated’ and a ‘very jealous man’?",
+          "pieceUrl": "https://news.meaww.com/fact-check-did-trump-call-warren-buffett-overrated-and-a-very-jealous-man",
+          "claimMade": "Trump posted: “Warren Buffett has died. A WASTED life… Very jealous man, a SAD way to go for an OVERRATED so-called ORACLE who HATED the country!”",
+          "whyInaccurate": "No such post appears on Trump’s Truth Social account or in archives of his posts, and USA Today reported he had made no public comment on Buffett’s death as of Dec. 2.",
+          "severity": "false"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "image",
+          "description": "Fabricated screenshots that confirm priors.",
+          "example": "A fake Truth Social image shared with outrage captions.",
+          "howItMisleads": "The fake mimics Trump’s style and plays on a real rivalry. A screenshot is not a source; checking the account or a post archive takes seconds."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Turning a death into a partisan scorecard.",
+          "example": "Posts debating whether Buffett was “on our side.”",
+          "howItMisleads": "Buffett’s documented record is mixed: a Democratic donor who also praised American capitalism and declined to endorse in 2024."
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "ultraprocessed-food-definition",
+      "title": "USDA and HHS propose the first federal research definition of “ultra-processed” food, plus stricter school-lunch rules",
+      "summary": "On Wednesday, Dec. 2, Agriculture Secretary Brooke Rollins and HHS Secretary Robert F. Kennedy Jr. released a draft research definition of ultra-processed foods based on ingredient labels. It covers foods with certified colors, nonnutritive sweeteners, chemical preservatives or ingredients that modify sweetness, flavor or texture, with exemptions. They also proposed a school-meals rule to prioritize protein, cut added sugars, limit highly processed foods and end deep-fat frying. Both are open for 30 days of public comment.",
+      "tags": [
+        "MAHA",
+        "Food",
+        "Schools",
+        "Health policy"
+      ],
+      "overview": "USDA says the definition “does not decide that foods meeting the proposed definition are harmful” and is meant to standardize research. Kennedy said a final definition could inform front-of-package labels and procurement policy. Food Dive reports the draft says it should not be used in state legislation or litigation against food companies. The Consumer Brands Association says the definition covers more than 70% of the food supply “without a credible scientific basis” and could raise grocery costs. The Environmental Working Group praised it and urged policy action. Infant formula, medical foods and foods meeting FDA’s “healthy” definition are exempt unless they contain dyes or nonnutritive sweeteners.",
+      "knownFacts": [
+        {
+          "claim": "The draft definition is ingredient-based, for research, and explicitly does not label foods harmful; it drew on 5,106 comments to a July 2025 RFI.",
+          "evidence": "USDA press release.",
+          "sources": [
+            {
+              "name": "USDA — USDA, HHS Advance President Trump's MAHA Agenda with Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods",
+              "url": "https://www.usda.gov/about-usda/news/press-releases/2026/12/02/usda-hhs-advance-president-trumps-maha-agenda-proposed-school-lunch-reforms-and-draft-definition",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "The proposed school rule would prioritize protein, reduce added sugars, limit highly processed foods and stop deep-fat frying.",
+          "evidence": "USDA press release; AP.",
+          "sources": [
+            {
+              "name": "USDA — USDA, HHS Advance President Trump's MAHA Agenda with Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods",
+              "url": "https://www.usda.gov/about-usda/news/press-releases/2026/12/02/usda-hhs-advance-president-trumps-maha-agenda-proposed-school-lunch-reforms-and-draft-definition",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "AP News — Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+              "url": "https://apnews.com/article/school-lunch-ultraprocessed-foods-hhs-usda-0b0839c04319d1d9557c7a187768ed56",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "claim": "Industry says the definition could capture over 70% of the food supply; a University of Chicago study estimated UPF front-of-pack labels would cover 72% of packaged foods.",
+          "evidence": "Food Dive.",
+          "sources": [
+            {
+              "name": "Food Dive — Trump admin releases first federal definition of ultraprocessed foods",
+              "url": "https://www.fooddive.com/news/ultraprocessed-foods-definition-proposal-rfk/876288/",
+              "date": "2026-12-03"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“The government is banning your snacks.”",
+          "example": "Posts claiming the definition outlaws common foods.",
+          "howItMisleads": "It is a draft research definition open for comment. It bans nothing; the school-meals changes are a separate proposed rule."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "“Ultra-processed = poison” vs. “no science at all.”",
+          "example": "Advocates and industry each citing only supportive findings.",
+          "howItMisleads": "NIH-cited research links high-UPF diets to higher disease risks, but results vary by definition — the gap this draft says it aims to close. The draft itself says classification alone doesn’t establish harm."
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "clancy-sjc-brief",
+      "title": "Lindsay Clancy’s lawyers file their brief asking Massachusetts’ top court to bar a retrial; arguments set for Jan. 8",
+      "summary": "On Thursday, Dec. 3, Lindsay Clancy’s attorneys asked the Supreme Judicial Court to dismiss the three murder charges on double-jeopardy grounds. They argue Judge William Sullivan wrongly declared a mistrial in September without adequately looking into a holdout juror. The SJC will hear arguments Jan. 8, and prosecutors’ response is due Dec. 17. The retrial remains set for March 29.",
+      "tags": [
+        "Courts",
+        "Postpartum psychosis",
+        "Massachusetts",
+        "Culture"
+      ],
+      "overview": "Jurors deliberated about 39 hours over seven days. The foreperson reported an 11-1 deadlock, with the majority favoring not guilty by lack of criminal responsibility, and wrote that the holdout acknowledged doubt but refused to apply it. The holdout later said through his lawyer that he “didn’t have any doubts” about her responsibility. The defense brief says the jury was “calling out for help” and accuses prosecutors of being “complicit.” Prosecutors argue the mistrial was a “manifest necessity” after two deadlock reports. Justice Elizabeth Dewar wrote that “enlargements of time should not be anticipated.”",
+      "knownFacts": [
+        {
+          "claim": "The defense brief was filed Dec. 3; the Commonwealth’s brief is due Dec. 17, the reply Dec. 28, and arguments are Jan. 8.",
+          "evidence": "Boston Globe; Western Mass News.",
+          "sources": [
+            {
+              "name": "The Boston Globe — Lindsay Clancy’s lawyers ask SJC to dismiss murder charges over juror",
+              "url": "https://www.bostonglobe.com/2026/12/03/metro/clancy-sjc-dismissal-brief/",
+              "date": "2026-12-03"
+            },
+            {
+              "name": "The Boston Globe — SJC to hear Clancy request to dismiss case",
+              "url": "https://www.bostonglobe.com/2026/12/02/metro/lindsay-clancy-sjc-double-jeopardy/",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "Western Mass News — Lindsay Clancy’s attorneys file motion to toss charges ahead of retrial",
+              "url": "https://www.westernmassnews.com/2026/12/04/clancys-attorneys-file-motion-toss-charges-ahead-retrial/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Sullivan declined to question the holdout, saying it would improperly intrude on deliberations, and declared a mistrial Sept. 4.",
+          "evidence": "Boston Globe.",
+          "sources": [
+            {
+              "name": "The Boston Globe — Lindsay Clancy’s lawyers ask SJC to dismiss murder charges over juror",
+              "url": "https://www.bostonglobe.com/2026/12/03/metro/clancy-sjc-dismissal-brief/",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "claim": "Prosecutors say double jeopardy does not bar a retrial after a mistrial for manifest necessity.",
+          "evidence": "Boston Globe.",
+          "sources": [
+            {
+              "name": "The Boston Globe — SJC to hear Clancy request to dismiss case",
+              "url": "https://www.bostonglobe.com/2026/12/02/metro/lindsay-clancy-sjc-double-jeopardy/",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Holdout juror sabotaged the trial.”",
+          "example": "Posts treating the foreperson’s notes as proven misconduct.",
+          "howItMisleads": "The holdout publicly disputes the foreperson’s account, and the SJC has not ruled on whether further inquiry was required."
+        },
+        {
+          "type": "culture_war",
+          "description": "Postpartum psychosis as a proxy war.",
+          "example": "Framing the case as women’s mental-health advocates vs. “excuse-making.”",
+          "howItMisleads": "The legal question before the SJC is narrow — whether the mistrial met the manifest-necessity standard — not whether postpartum psychosis is a valid defense."
+        }
+      ]
+    }
+  ]
+}
