@@ -1,0 +1,1012 @@
+{
+  "editionDate": "2026-12-18",
+  "title": "Friday Truth Brief — Week of December 18, 2026",
+  "isDemo": false,
+  "methodology": "Coverage window Mon Dec 14–Sun Dec 20, 2026 (research through Fri Dec 18 morning). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "epstein-files-veto-override",
+      "title": "Congress overrides Trump’s veto of the Epstein Files Transparency Act II, 415-5 in the House and 98-1 in the Senate, making it law",
+      "summary": "Late Wednesday night, Dec. 16, President Trump vetoed the Epstein Files Transparency Act II, less than 20 minutes before it would have become law without his signature. On Thursday, Dec. 17, the Republican-controlled House voted 415-5 and the Senate voted 98-1 to override the veto, well above the two-thirds needed, and the bill became law. It was the first veto override of Trump’s second term. The law lets Epstein survivors, members of Congress and states sue the Justice Department over failures to comply with the disclosure law passed in 2025.",
+      "tags": [
+        "Congress",
+        "Epstein files",
+        "Veto override",
+        "Justice Department"
+      ],
+      "overview": "Trump’s veto message said the bill would “harm Epstein’s victims and innocent witnesses,” called it “patently UNCONSTITUTIONAL” and said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims.” He also wrote that he had been “fully exonerated, and was never even a subject of the Epstein investigation.” After the override, Trump said, “I have nothing to hide. And what I do have to do is protect the constitution.” Attorney General Todd Blanche said the Justice Department could mount a legal challenge to the new law. Republican Rep. Thomas Massie, who led the push, said, “His iron grip on the GOP is over.” Sen. Tommy Tuberville of Alabama cast the only Senate vote against the override, saying he would give Trump “the benefit of the doubt,” and later called the bill “nothing but political theater.” Within hours of the law taking effect, Epstein survivors filed lawsuits seeking more disclosures. The bill had passed the House 419-4 on Dec. 1 and the Senate by unanimous consent on Dec. 2.",
+      "knownFacts": [
+        {
+          "claim": "Trump vetoed H.R. 185, the Epstein Files Transparency Act II, late Wednesday, Dec. 16, with less than 20 minutes before it would otherwise have become law.",
+          "evidence": "White House veto message dated Dec. 16; NBC News.",
+          "sources": [
+            {
+              "name": "The White House — Congressional Bill H.R. 185 Vetoed",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+              "date": "2026-12-16"
+            },
+            {
+              "name": "NBC News — Trump vetoes Epstein files bill, setting up override showdown with Congress",
+              "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "On Thursday, Dec. 17, the House voted 415-5 and the Senate voted 98-1 to override the veto, and the bill became law. It was the first veto override of Trump’s second term.",
+          "evidence": "AP; Reuters; BBC.",
+          "sources": [
+            {
+              "name": "AP — Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+              "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "Reuters — Defying Trump, Republican Congress quickly overrides his Epstein veto",
+              "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "BBC — Trump says he has ‘nothing to hide’ after Congress overrides Epstein files veto",
+              "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "The new law allows Epstein survivors, members of Congress and individual states to sue the Justice Department over failures to comply with the original Epstein Files Transparency Act, which Trump signed in 2025.",
+          "evidence": "BBC explainer; NPR.",
+          "sources": [
+            {
+              "name": "BBC — What to know about Epstein Files Transparency Act II and when files could be released",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "NPR Up First — Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "claim": "Trump’s veto message said the Justice Department had released more than 3.5 million pages of Epstein documents and argued the bill would expose victims’ private information and let state and local officials sue federal officers.",
+          "evidence": "White House veto message.",
+          "sources": [
+            {
+              "name": "The White House — Congressional Bill H.R. 185 Vetoed",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "Attorney General Todd Blanche said the Justice Department could mount a legal challenge to the new law.",
+          "evidence": "Reuters; BBC.",
+          "sources": [
+            {
+              "name": "Reuters — Defying Trump, Republican Congress quickly overrides his Epstein veto",
+              "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "BBC — Trump says he has ‘nothing to hide’ after Congress overrides Epstein files veto",
+              "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Sen. Tommy Tuberville cast the only Senate vote against the override. All five House members who voted against it were Republicans.",
+          "evidence": "Alabama Political Reporter; BBC.",
+          "sources": [
+            {
+              "name": "Alabama Political Reporter — Tuberville casts only Senate vote against overturning veto of Epstein transparency bill",
+              "url": "https://www.alreporter.com/2026/12/18/senator-tuberville-casts-only-vote-against-overturning-trumps-veto-of-epstein-transparency-bill",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "BBC — Trump says he has ‘nothing to hide’ after Congress overrides Epstein files veto",
+              "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "The bill had earlier passed the House 419-4 on Dec. 1 and the Senate by unanimous consent on Dec. 2.",
+          "evidence": "NBC News.",
+          "sources": [
+            {
+              "name": "NBC News — Trump vetoes Epstein files bill, setting up override showdown with Congress",
+              "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+              "date": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "The veto as protection for victims vs. the veto as a shield from disclosure.",
+          "example": "Trump’s message said the bill would “harm Epstein’s victims and innocent witnesses”; bill sponsor Massie and critics said the Justice Department had withheld and heavily redacted records under the first law.",
+          "howItMisleads": "Both claims are contested positions, not settled findings. The new law creates a way to sue over compliance; it does not itself decide which records must be released or whether victims’ information was adequately protected. Whether the Justice Department complied with the first law is now open to court challenges."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Treating the override as proof that Trump is hiding something.",
+          "example": "Commentary framing the near-unanimous override as evidence about Trump personally.",
+          "howItMisleads": "The votes show that lawmakers in both parties wanted an enforcement mechanism for disclosure. They do not establish what any individual did or did not do. As the BBC notes, simply appearing in released Epstein files does not indicate wrongdoing."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "pretti-border-patrol-murder-charge",
+      "title": "Minnesota prosecutors charge Border Patrol agent Jesus Ochoa with second-degree murder in the January killing of Alex Pretti",
+      "summary": "On Tuesday, Dec. 15, the Hennepin County Attorney’s Office charged Border Patrol agent Jesus Ochoa, 44, of Texas, with two counts of second-degree murder in the Jan. 24 shooting of Alex Pretti, an intensive care nurse, in Minneapolis during the federal immigration operation known as Operation Metro Surge. It is the first time a federal agent has faced murder charges for an on-duty killing during this year’s stepped-up immigration enforcement. A nationwide warrant was issued for Ochoa’s arrest. A second officer who fired, Raymundo Gutierrez, has not been charged.",
+      "tags": [
+        "Immigration",
+        "Minnesota",
+        "Law enforcement",
+        "Courts"
+      ],
+      "overview": "The criminal complaint says Pretti was shot 10 times in five seconds, eight of them from Ochoa’s gun, and that another agent had already disarmed Pretti, who was on his knees and restrained, before the first shot. Ochoa told investigators he viewed Pretti as a threat, according to the complaint. The Department of Homeland Security called the charges “politically motivated retaliation” and claimed federal officers can only be investigated and charged by federal agencies, which MPR News said is not true. Acting Deputy Attorney General Trent McCotter said the Justice Department would “fight politicized local DAs” and that such cases “get removed to federal court.” Former CBP commander Greg Bovino called Ochoa a “hero.” Prosecutors said the federal government has refused to turn over Gutierrez’s statement. Ochoa has not been convicted, and he is presumed innocent.",
+      "knownFacts": [
+        {
+          "claim": "Hennepin County prosecutors filed charges Tuesday, Dec. 15, against Border Patrol agent Jesus Ochoa: second-degree murder with intent and second-degree murder without intent while committing felony assault.",
+          "evidence": "MPR News; ABC News.",
+          "sources": [
+            {
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "It is the first time a federal agent involved in the killings of Renee Good and Alex Pretti has faced criminal charges for the shootings, and the first murder charges against an agent for an on-duty killing during this year’s stepped-up immigration enforcement.",
+          "evidence": "MPR News.",
+          "sources": [
+            {
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "According to the criminal complaint, Pretti was shot 10 times in five seconds, eight of them by Ochoa, and another agent had already disarmed Pretti, who was on his knees and restrained, before the first shot.",
+          "evidence": "ABC News, citing the complaint.",
+          "sources": [
+            {
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "On Jan. 24, DHS said Pretti was armed with a handgun, that a struggle ensued and that an agent “fired defensive shots.” Video and eyewitness testimony disputed that account.",
+          "evidence": "MPR News.",
+          "sources": [
+            {
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "DHS called the charges “politically motivated retaliation.” Acting Deputy Attorney General Trent McCotter said such cases get removed to federal court and that immunities can be asserted.",
+          "evidence": "MPR News; ABC News.",
+          "sources": [
+            {
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "Prosecutors did not charge Gutierrez and said the federal government has refused to provide his statement. A nationwide arrest warrant was issued for Ochoa.",
+          "evidence": "MPR News; ABC News.",
+          "sources": [
+            {
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "After the charges, rumors about Pretti’s background and actions recirculated online, and Snopes reposted 15 earlier fact checks on claims about him.",
+          "evidence": "Snopes collection.",
+          "sources": [
+            {
+              "name": "Snopes — Alex Pretti shooting: 15 claims we’ve investigated",
+              "url": "https://www.snopes.com/collections/alex-pretti-murder-charges-filed/",
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "Department of Homeland Security (statement)",
+          "pieceTitle": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+          "pieceUrl": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+          "claimMade": "Federal officers can only be investigated and charged by federal agencies.",
+          "whyInaccurate": "MPR News reported that this claim “is not true.” It also noted that federal agents are not immune from state criminal charges, though they typically seek to move such cases to federal court, where they are tried under state law.",
+          "severity": "false"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "“Politically motivated” charges vs. “execution.”",
+          "example": "DHS called the charges “politically motivated retaliation”; Pretti’s family said the evidence confirms “the execution of our son.”",
+          "howItMisleads": "Charges are allegations. Ochoa is presumed innocent and has not had a trial. The complaint’s account and Ochoa’s own statements to investigators will be tested in court, possibly in federal court if the case is removed."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Reviving January’s claims about Pretti.",
+          "example": "Recirculated posts about Pretti’s background and earlier confrontations after the charges were announced.",
+          "howItMisleads": "Snopes catalogued many of these claims earlier in the year, with varying findings. The legal question in the case is what happened in the seconds of the shooting, as described in the complaint and videos, not character claims about the victim."
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "lutnick-senate-banking-chip-smuggling",
+      "title": "Commerce Secretary Lutnick tells Senate Banking panel it was not his job to block Megaspeed’s Nvidia chip purchases",
+      "summary": "On Thursday, Dec. 17, Commerce Secretary Howard Lutnick testified for more than three hours before the Senate Banking Committee in the widening investigation into advanced Nvidia AI chips diverted to China. He said, “It’s not the secretary of Commerce’s job,” when questioned about blocking Singapore-based Megaspeed from buying the chips, and denied stalling a ban: “I was not the holdup.” He dismissed questions about his family’s finances as “fake news.” Senators from both parties pressed him, and Republican Chairman Tim Scott demanded that the administration turn over all documents on its handling of Nvidia.",
+      "tags": [
+        "Commerce",
+        "Nvidia",
+        "China",
+        "Congress",
+        "National security"
+      ],
+      "overview": "This continues the Nvidia export story covered in recent editions. Lutnick appeared under oath and under threat of subpoena. He said he expected former Megaspeed executive Alice Huang and an associate to be indicted “very soon”; Attorney General Todd Blanche later said he had no knowledge of any imminent indictment. Beijing has called the allegation that Alice Huang was a Chinese spy “unsubstantiated.” Sen. Elizabeth Warren asked whether Lutnick delayed a chip rule to protect his family’s ability to profit from Nvidia’s sales; he replied, “Stop quoting fake news,” and said he has discussed no Commerce business with his sons, who now run Cantor Fitzgerald. Trump said afterward that Lutnick “did very well today.” The committee requested public testimony from several Nvidia board members and said it wants to hear next from Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer.",
+      "knownFacts": [
+        {
+          "claim": "Lutnick testified Thursday, Dec. 17, before the Senate Banking Committee and said, “It’s not the secretary of Commerce’s job,” regarding blocking Megaspeed from buying Nvidia’s advanced AI chips.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Asked about Treasury Secretary Scott Bessent’s suggestion that Lutnick was stalling the Megaspeed ban, Lutnick said, “Completely wrong. I was not the holdup,” and pointed to a process involving multiple agencies.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Lutnick told senators he expected Alice Huang and an associate, Kang Wei, to be indicted “very soon”; Attorney General Todd Blanche later said he had no knowledge of any imminent indictment.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Republican Chairman Tim Scott demanded all documents on the department’s handling of Nvidia; the committee requested testimony from Nvidia board members and said it wants to hear from Bessent and Greer next.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "NPR reported Friday that Lutnick blamed other Trump administration officials for delays in cracking down on AI chip smuggling to China.",
+          "evidence": "NPR Up First.",
+          "sources": [
+            {
+              "name": "NPR Up First — Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Blame placed elsewhere inside the administration.",
+          "example": "Lutnick’s “I was not the holdup” and his account that the delay involved multiple agencies.",
+          "howItMisleads": "The committee has said it wants documents and testimony from Bessent and others before drawing conclusions. Lutnick’s account and Bessent’s reported suggestion conflict, and no public record reviewed here resolves which is accurate."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Treating family-finance questions as settled or as “fake news.”",
+          "example": "Lutnick’s dismissal of questions about whether he delayed a rule to protect his family’s finances.",
+          "howItMisleads": "No finding of wrongdoing by Lutnick or his family has been reported in the sources reviewed. Calling the questions “fake news” does not answer them, and the committee’s document requests are still pending."
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "census-slowest-population-growth",
+      "title": "Census: U.S. population grew 0.15%, the slowest yearly rate ever recorded, as net international migration turned negative",
+      "summary": "On Thursday, Dec. 17, the Census Bureau reported that the U.S. population grew by 507,881 people, or 0.15%, to 342.3 million between July 1, 2025, and July 1, 2026, down from 0.52% the year before. For the first time in decades, net international migration was negative, a net loss of 28,344, leaving births over deaths as the only source of growth. Seventeen states and D.C. lost population, the most since 1945. The White House called the shift “a massive win for American workers and families.”",
+      "tags": [
+        "Census",
+        "Immigration",
+        "Demographics",
+        "Economy"
+      ],
+      "overview": "The bureau said net international migration fell from a 2024 peak of 2.7 million to a net gain of 1.3 million in 2025 and then to a net loss in 2026. Natural increase rose slightly to 536,225. California, New York and Illinois were among the states that lost population. The White House said “deportations are contributing to lower rent costs and rising wages for American workers.” NPR reported that most demographers and economists disagree, citing a Brookings Institution analysis that warned of slower GDP growth and more strain on programs for older Americans if immigration does not rebound. Census researcher Eric Jensen said international migration is projected to be “even lower next year.” The estimates cover the year ending July 1, 2026.",
+      "knownFacts": [
+        {
+          "claim": "The U.S. population grew by 507,881 (0.15%) to 342.3 million in the year ending July 1, 2026, down from 0.52% growth the previous year.",
+          "evidence": "Census Bureau release.",
+          "sources": [
+            {
+              "name": "U.S. Census Bureau — Nation’s Net International Migration Hits Historic Low",
+              "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Net international migration turned negative for the first time in decades, a net loss of 28,344, after a 2024 peak of 2.7 million and a 2025 net gain of 1.3 million. Natural increase added 536,225.",
+          "evidence": "Census Bureau release.",
+          "sources": [
+            {
+              "name": "U.S. Census Bureau — Nation’s Net International Migration Hits Historic Low",
+              "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Seventeen states and D.C. lost population, up from five states the previous year and the largest number since 1945.",
+          "evidence": "Census Bureau release; NPR.",
+          "sources": [
+            {
+              "name": "U.S. Census Bureau — Nation’s Net International Migration Hits Historic Low",
+              "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "NPR — U.S. population growth stalls as many states and Washington, D.C. see declines",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "AP described the growth as the slowest yearly rate ever recorded and said that for the first time in decades more people moved out of the United States than into it.",
+          "evidence": "AP.",
+          "sources": [
+            {
+              "name": "AP — The US population grew at the slowest rate ever recorded amid Trump’s immigration crackdown",
+              "url": "https://apnews.com/article/census-immigration-migrant-population-trump-4d881d19441d48218e8a4be637051b55",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "White House spokeswoman Lauren Bis told NPR: “This is a massive win for American workers and families. Deportations are contributing to lower rent costs and rising wages for American workers.”",
+          "evidence": "NPR.",
+          "sources": [
+            {
+              "name": "NPR — U.S. population growth stalls as many states and Washington, D.C. see declines",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "NPR reported that most demographers and economists disagree with the White House view; Brookings economist Tara Watson said the trend threatens programs such as Social Security and Medicare.",
+          "evidence": "NPR.",
+          "sources": [
+            {
+              "name": "NPR — U.S. population growth stalls as many states and Washington, D.C. see declines",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+              "date": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "The slowdown as an economic “win” vs. a threat to growth.",
+          "example": "The White House statement on rents and wages; economists warning about GDP and programs for older Americans.",
+          "howItMisleads": "The Census release measures population change; it does not measure rents or wages. Both the White House claim and the economists’ warnings are interpretations that need separate economic data to test."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Attributing the slowdown entirely to immigration enforcement.",
+          "example": "Coverage tying the numbers directly to Trump’s immigration crackdown.",
+          "howItMisleads": "Census attributes the slowdown to a steep decline in net international migration, which reflects people leaving as well as fewer arrivals. Enforcement is one factor cited by officials and researchers; the release itself does not break out how much of the change came from deportations."
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "mangione-federal-sentencing",
+      "title": "Luigi Mangione faces federal sentencing Friday in the killing of UnitedHealthcare CEO Brian Thompson; prosecutors seek life, defense asks for 25 years",
+      "summary": "Luigi Mangione, 28, is set to be sentenced Friday, Dec. 18, in federal court in Manhattan after pleading guilty in August to two federal stalking charges and admitting he shot UnitedHealthcare CEO Brian Thompson on Dec. 4, 2024. Prosecutors are seeking life in prison; his lawyers asked for no more than 25 years. As of Friday morning, no sentence had been reported. He still faces a separate New York state murder trial set for Feb. 9, 2027.",
+      "tags": [
+        "Crime",
+        "Courts",
+        "Health insurance",
+        "New York"
+      ],
+      "overview": "Prosecutors wrote that Mangione “committed a heinous act of violence to make a political point” and that his crime “is more akin to a crime of terrorism.” His lawyers argued that years of back pain and frustration with the health care system provide context for what they called a “terrible and inexcusable crime.” In a letter to the judge, Mangione wrote, “I am certainly not a hero.” Thompson’s widow, Paulette, wrote that her sons “had to grieve their father while the world debated whether his life had value.” Prosecutors said the federal sentencing guidelines call for 24 to 30 years, though the judge is not bound by that range. In January, the judge dismissed federal murder charges that had carried a possible death penalty. The killing sparked a national debate about health insurance and vigilante violence, and some supporters cast Mangione as a folk hero.",
+      "knownFacts": [
+        {
+          "claim": "Mangione is set to be sentenced Friday, Dec. 18, by U.S. District Judge Garnett after pleading guilty in August to two federal stalking charges resulting in death.",
+          "evidence": "NBC News; ABC News.",
+          "sources": [
+            {
+              "name": "NBC News — Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+              "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "claim": "Prosecutors seek a life sentence; Mangione’s lawyers asked for 25 years. Prosecutors said the federal guidelines range is 24 to 30 years, and the judge is not bound by it.",
+          "evidence": "ABC News; BBC.",
+          "sources": [
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "BBC — Luigi Mangione faces up to life in prison at Friday sentencing",
+              "url": "https://www.bbc.com/news/articles/cm3eglnlvn8po",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Prosecutors wrote that Mangione “committed a heinous act of violence to make a political point” and that the crime “is more akin to a crime of terrorism.”",
+          "evidence": "ABC News, quoting the sentencing brief.",
+          "sources": [
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "claim": "In a letter to the judge, Mangione wrote, “I am certainly not a hero. Any admiration people have directed towards me is both unwarranted and misplaced.”",
+          "evidence": "NBC News.",
+          "sources": [
+            {
+              "name": "NBC News — Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+              "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "claim": "A New York judge rejected Mangione’s double-jeopardy argument, and his state murder trial is scheduled for Feb. 9, 2027.",
+          "evidence": "ABC News; BBC.",
+          "sources": [
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "BBC — Luigi Mangione faces up to life in prison at Friday sentencing",
+              "url": "https://www.bbc.com/news/articles/cm3eglnlvn8po",
+              "date": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "The killing as a statement about the health insurance industry.",
+          "example": "Supporters who cast Mangione as a folk hero; debate over whether Thompson’s life had value, as his widow described.",
+          "howItMisleads": "Mangione admitted in court that he shot Thompson, and he has disavowed the hero label. Grievances about health insurance do not change the legal facts of a deliberate killing, and the sentence had not been announced as of Friday morning."
+        },
+        {
+          "type": "framing",
+          "description": "“Terrorism” vs. a crime shaped by pain.",
+          "example": "Prosecutors’ comparison to terrorism; the defense’s focus on chronic pain.",
+          "howItMisleads": "NBC reported that a state judge tossed terrorism counts in the state case last year. The federal convictions are on stalking charges. Each side’s description is an argument for sentencing, not a finding."
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "comey-leak-case-dismissed",
+      "title": "Judge dismisses classified-leak case against former FBI Director James Comey, ruling the charge was time-barred",
+      "summary": "On Monday, Dec. 14, U.S. District Judge Trevor McFadden dismissed the criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a New York Times reporter. The Justice Department charged Comey by criminal information on Oct. 5, 2026, ten years to the day after the 2016 article. The judge held that the extended 10-year limit for national security crimes applies only to grand jury indictments, so the default five-year limit applied to the information. The ruling does not bar a grand jury from investigating or a timely indictment.",
+      "tags": [
+        "Justice Department",
+        "Courts",
+        "Comey",
+        "Rule of law"
+      ],
+      "overview": "The Washington Post described this as the third criminal case against Comey to be dismissed. Comey also faces a separate pending indictment over an Instagram photo of seashells arranged to spell “86 47,” which prosecutors say referred to the 47th president, according to Democracy Now. The judge wrote that to bring such a charge the government “must either institute an information within five years” or a grand jury must return “an indictment within ten years.” AP said the ruling “significantly complicates” any further attempt to charge Comey. The decision turned on the difference between an information filed by prosecutors and an indictment returned by a grand jury, not on whether a leak occurred.",
+      "knownFacts": [
+        {
+          "claim": "Judge McFadden dismissed the information against Comey on Dec. 14, 2026, holding that a waiverless information filed more than five years after the offense is time barred.",
+          "evidence": "Court opinion.",
+          "sources": [
+            {
+              "name": "U.S. District Court for D.C. — United States v. Comey, Memorandum Opinion (via Courthouse News)",
+              "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/united-states-v-comey-opinion.pdf",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The government filed the criminal information on Oct. 5, 2026, charging conduct “on or about October 5, 2016.”",
+          "evidence": "Court opinion.",
+          "sources": [
+            {
+              "name": "U.S. District Court for D.C. — United States v. Comey, Memorandum Opinion (via Courthouse News)",
+              "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/united-states-v-comey-opinion.pdf",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The judge wrote that the ruling does not bar a grand jury from investigating Comey or a timely indictment against him.",
+          "evidence": "Court opinion; AP.",
+          "sources": [
+            {
+              "name": "U.S. District Court for D.C. — United States v. Comey, Memorandum Opinion (via Courthouse News)",
+              "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/united-states-v-comey-opinion.pdf",
+              "date": "2026-12-14"
+            },
+            {
+              "name": "AP — Judge dismisses classified leak case against ex-FBI director James Comey",
+              "url": "https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The Washington Post described it as the third criminal case against Comey dismissed, marking the Justice Department’s latest failed attempt to prosecute a vocal critic of Trump.",
+          "evidence": "Washington Post.",
+          "sources": [
+            {
+              "name": "Washington Post — Federal charges accusing James Comey of leaking to media are dismissed",
+              "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Dismissal as vindication vs. dismissal as a technicality.",
+          "example": "Coverage casting the ruling as clearing Comey or as a procedural escape.",
+          "howItMisleads": "The court decided a statute-of-limitations question about how the charge was filed. It did not rule on whether Comey leaked classified information, and it left open the possibility of a grand jury indictment."
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "quinn-sf-off-duty-cbp-shooting",
+      "title": "San Francisco releases full dashcam video of road-rage encounter before off-duty CBP officer fatally shot educator Olivia Kim Quinn",
+      "summary": "On Tuesday, Dec. 15, San Francisco police released four-and-a-half minutes of dashcam video from the car of Olivia Kim Quinn, 50, a Lowell High School paraeducator who was fatally shot on Friday, Dec. 11, by an off-duty Customs and Border Protection officer. The video shows Quinn following the officer, shouting death threats, then getting out and striking his car with an umbrella. The officer told dispatchers a woman was following him and he feared for his life, and that his young daughter was in the car. No arrest has been made; police and the district attorney say self-defense will be key to their review.",
+      "tags": [
+        "Crime",
+        "San Francisco",
+        "Law enforcement",
+        "Self-defense"
+      ],
+      "overview": "Police Chief Derrick Lew said the department made the “unusual” decision to release the full video because of public interest. He said the officer told police he believed Quinn was leaving when she drove past, then she got out and struck his vehicle, and he thought the item she held was a “black pipe or stick.” District Attorney Brooke Jenkins said that to justify self-defense, a person has to have perceived an imminent threat of great bodily injury or death and used only the force necessary to neutralize it. Mayor Daniel Lurie asked Attorney General Rob Bonta’s office for an independent review after learning the officer is related to a retired SFPD officer. The educators’ union accused law enforcement of “protecting” the officer. Police said Quinn had been involved in a similar incident in 2023 that led to a temporary license suspension.",
+      "knownFacts": [
+        {
+          "claim": "SFPD released the dashcam video on Tuesday, Dec. 15. Quinn was fatally shot around 5:30 p.m. Friday, Dec. 11, in the Sunset District.",
+          "evidence": "KQED.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "The video shows Quinn yelling threats including that she would follow the driver home and kill him, then getting out and striking the officer’s car with a closed umbrella; a shot is heard within 15 seconds of her leaving her car.",
+          "evidence": "KQED.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "At 5:37 p.m., SFPD received a call from the shooter saying a woman had been following him and that he feared for his life; he said his young daughter was in the vehicle.",
+          "evidence": "KQED, citing Chief Lew.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "SFPD has not made an arrest but said that may change based on evidence still being gathered; Lew and DA Jenkins said self-defense would be key.",
+          "evidence": "KQED; KTVU.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "KTVU — What we know about off-duty CBP officer in fatal shooting of Olivia Quinn",
+              "url": "https://www.ktvu.com/news/off-duty-cbp-officer-olivia-quinn-shooting-san-francisco",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "Mayor Lurie asked the state attorney general’s office for an independent review; Lew confirmed the shooter is a CBP agent and a relative of a retired SFPD officer.",
+          "evidence": "KQED; KTVU.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "KTVU — What we know about off-duty CBP officer in fatal shooting of Olivia Quinn",
+              "url": "https://www.ktvu.com/news/off-duty-cbp-officer-olivia-quinn-shooting-san-francisco",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Settled self-defense vs. murder by a federal officer.",
+          "example": "Accounts treating the video as proof of justified force, and calls to arrest the officer.",
+          "howItMisleads": "No arrest or charging decision has been made. Self-defense turns on whether the officer reasonably perceived an imminent threat of serious harm and used only necessary force, which investigators and the DA are still evaluating."
+        },
+        {
+          "type": "culture_war",
+          "description": "The case as a referendum on federal immigration officers or on police ties.",
+          "example": "Concerns about the officer’s family link to SFPD and calls tied to a state law on shootings by federal immigration officers.",
+          "howItMisleads": "Police described the shooting as stemming from a dispute over right of way while the officer was off duty. Questions about the independence of the investigation are separate from whether the shooting was legally justified."
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "scotus-ten-commandments-schools",
+      "title": "Supreme Court declines to hear challenges to Texas and Louisiana laws requiring Ten Commandments displays in public schools, leaving them in place",
+      "summary": "On Monday, Dec. 14, the Supreme Court turned down requests to decide whether laws in Texas and Louisiana requiring public school classrooms to display the Ten Commandments are constitutional. The court declined to review rulings by the 5th U.S. Circuit Court of Appeals that had left the laws in place. A denial of review is not a ruling on the merits and sets no nationwide precedent. The same day, the court also declined to hear a Maryland substitute teacher’s case over pronouns and gender-identity disclosure.",
+      "tags": [
+        "Supreme Court",
+        "Religion",
+        "Public schools",
+        "Culture"
+      ],
+      "overview": "Families argued the laws violate the Establishment Clause and their right to freely exercise their religion; the states said the Ten Commandments have historical significance and teachers are not required to use them in lessons. The full 5th Circuit upheld the Texas law 9-8, reasoning that the Supreme Court’s 1980 decision in Stone v. Graham rested on the Lemon test, which it said the court had since abandoned. In the Louisiana case, the appeals court found the challenge had been filed too soon. Texas’s incoming Democratic attorney general, Nathan Johnson, has indicated he will not defend the law after taking office. Separately this week, a false claim spread that the Supreme Court had affirmed that oaths not taken on a Bible are invalid, around the time Michigan Sen.-elect Abdul El-Sayed reportedly said he planned to take his oath on a Quran.",
+      "knownFacts": [
+        {
+          "claim": "On Monday, Dec. 14, the Supreme Court declined to review 5th Circuit rulings that left in place Texas and Louisiana laws requiring Ten Commandments displays in public school classrooms.",
+          "evidence": "SCOTUSblog; AP.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Court declines to hear cases on Ten Commandments in public schools",
+              "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+              "date": "2026-12-14"
+            },
+            {
+              "name": "AP — Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+              "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "AP reported the decision does not set a new nationwide precedent.",
+          "evidence": "AP.",
+          "sources": [
+            {
+              "name": "AP — Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+              "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The full 5th Circuit upheld the Texas law 9-8, reasoning that Stone v. Graham rested on the Lemon test, which it said the Supreme Court had jettisoned.",
+          "evidence": "SCOTUSblog.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Court declines to hear cases on Ten Commandments in public schools",
+              "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The court also declined to hear a Maryland substitute teacher’s First Amendment case over preferred pronouns and gender-identity disclosure to parents.",
+          "evidence": "SCOTUSblog.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Court declines to hear cases on Ten Commandments in public schools",
+              "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "Snopes rated as not true a rumor that the Supreme Court had affirmed that oaths not taken on a Bible violate the “so help me God” clause; it traced the posts to a page in a network labeled as satire.",
+          "evidence": "Snopes.",
+          "sources": [
+            {
+              "name": "Snopes — Did US Supreme Court say oaths not taken on Bible violate ‘so help me God’ clause?",
+              "url": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
+              "date": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "Facebook page “America is a Christian Nation” and reposts on Facebook and Threads",
+          "pieceTitle": "Snopes — Did US Supreme Court say oaths not taken on Bible violate ‘so help me God’ clause?",
+          "pieceUrl": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
+          "claimMade": "“The Supreme Court has again affirmed: Oaths not taken on the Bible violate the ‘so help me God’ clause, nullifying them.”",
+          "whyInaccurate": "Snopes found no news reports of any such action by the court and said research found the rumor was not true. It noted the Constitution says no religious test shall be required for federal office.",
+          "severity": "false"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "Reading the denial as the Supreme Court endorsing the laws.",
+          "example": "Headlines saying the court “allows” the displays.",
+          "howItMisleads": "Declining to hear a case leaves the lower-court outcome in place but does not express the justices’ view on the merits or set a national precedent, as AP noted."
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "minnesota-fema-disaster-aid-halt",
+      "title": "FEMA halts disaster aid to Minnesota; Walz says about $125 million is frozen and calls it retribution, while FEMA officials tell the Post they know of no fraud",
+      "summary": "On Monday, Dec. 14, an email from acting FEMA Region 5 Administrator Fred Kaehler told senior staff to “cease any obligation to MN, effective immediately,” AP reported. Gov. Tim Walz said Thursday that an estimated $125 million in approved funding is affected across all 87 counties and that the administration has given no explanation. He called it a “campaign of retribution.” AP reported the move was the latest attempt to penalize the state for what Republican officials describe as ongoing fraud and waste. The Washington Post reported that FEMA and DHS officials said the agency has no reported cases or documentation of Minnesota misusing federal disaster aid.",
+      "tags": [
+        "FEMA",
+        "Minnesota",
+        "Disaster aid",
+        "Federal funding"
+      ],
+      "overview": "Walz’s office said the frozen money includes $50 million in disaster recovery grants, among them $39 million in public assistance with past-due reimbursements to hospitals for COVID-19 response, and $74 million in annual preparedness and emergency management grants. Bloomberg reported that state officials said requests to meet with top federal officials, including FEMA Administrator Cameron Hamilton, had been ignored. The Star Tribune reported that southern Minnesota towns still recovering from September flooding face uncertainty over federal aid. Walz said in a statement that the freeze “dismisses years of serious and intensive fraud-fighting work.”",
+      "knownFacts": [
+        {
+          "claim": "A Monday, Dec. 14, email from acting FEMA Region 5 Administrator Fred Kaehler instructed staff to “cease any obligation to MN, effective immediately.”",
+          "evidence": "AP, which saw the email.",
+          "sources": [
+            {
+              "name": "AP — Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+              "url": "https://apnews.com/article/minnesota-fema-disasters-omb-russ-vought-fraud-a238124da3e10fe781f1a36c1cfb32bc",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "AP reported the suspension was the latest attempt by the administration to penalize the Democratic-led state for what Republican officials describe as ongoing fraud and waste.",
+          "evidence": "AP.",
+          "sources": [
+            {
+              "name": "AP — Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+              "url": "https://apnews.com/article/minnesota-fema-disasters-omb-russ-vought-fraud-a238124da3e10fe781f1a36c1cfb32bc",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "Walz said Thursday, Dec. 17, that about $125 million in approved funding is withheld, including $50 million in disaster recovery grants and $74 million in preparedness and emergency management grants, and that no explanation was given.",
+          "evidence": "Valley News Live; Bloomberg.",
+          "sources": [
+            {
+              "name": "Valley News Live — Walz says FEMA has halted $125 million in disaster aid and grants to Minnesota",
+              "url": "https://www.valleynewslive.com/2026/12/17/walz-says-fema-has-halted-125-million-disaster-aid-grants-minnesota/",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "Bloomberg — Trump’s FEMA Freezes $125 Million in Disaster Aid to Minnesota",
+              "url": "https://news.bloomberglaw.com/environment-and-energy/trumps-fema-freezes-125-million-in-disaster-aid-to-minnesota",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "FEMA and DHS officials told the Washington Post that FEMA has no reported cases or documentation of Minnesota misusing federal disaster aid.",
+          "evidence": "Washington Post, citing officials who spoke on condition of anonymity.",
+          "sources": [
+            {
+              "name": "Washington Post — No known fraud in Minnesota, FEMA officials say after Trump halts aid",
+              "url": "https://www.washingtonpost.com/climate-environment/2026/12/17/no-known-fraud-minnesota-fema-officials-say-after-trump-halts-aid/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Walz called the freeze a “campaign of retribution built on the relentless politicization of fraud.”",
+          "evidence": "Valley News Live, quoting the governor’s release.",
+          "sources": [
+            {
+              "name": "Valley News Live — Walz says FEMA has halted $125 million in disaster aid and grants to Minnesota",
+              "url": "https://www.valleynewslive.com/2026/12/17/walz-says-fema-has-halted-125-million-disaster-aid-grants-minnesota/",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "Minnesota Star Tribune — Minnesota leaders demand answers after Trump administration halts FEMA aid",
+              "url": "https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Fraud enforcement vs. political punishment.",
+          "example": "The fraud rationale as described by AP; Walz’s “retribution” label.",
+          "howItMisleads": "The governor’s office said as of Thursday the administration had not explained the freeze. FEMA officials told the Post they knew of no documented misuse of disaster aid by Minnesota. Without a public finding, neither characterization is established by the record."
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "attar-northwestern-departure-gaza",
+      "title": "Surgeon Samer Attar leaves Northwestern after 15 years; the hospital says it was a contract dispute, while supporters say his Gaza work was the reason",
+      "summary": "Surgeon Samer Attar, who went on six humanitarian missions to Gaza between 2023 and 2025, announced in a Dec. 12 op-ed that his 15 years at Northwestern had ended. He wrote that he was handed a letter on Nov. 21, 2025, saying his employment would end in November 2026, with no reason stated, and linked the timing to his public profile on Gaza and Northwestern’s $75 million agreement to reinstate federal funding. Northwestern Memorial HealthCare said it was “an employment-agreement matter,” that the parties could not agree on terms, and that it was “not a decision based on where Dr. Attar conducted his personal humanitarian activities.” The dispute drew wider attention this week.",
+      "tags": [
+        "Health care",
+        "Gaza",
+        "Universities",
+        "Culture"
+      ],
+      "overview": "Attar wrote that more than 275 peers — 145 faculty and nurses and 131 medical students — signed petitions or wrote letters supporting his retention. New York Times columnist Nicholas Kristof posted that it “appears that his unspoken offense was his humanitarian work in Gaza,” a post viewed more than 500,000 times, JTA reported. A Northwestern Medicine spokesperson told Becker’s that Attar was not fired and that the decision was a health system matter separate from Northwestern University. Attar wrote that after his April 2025 “60 Minutes” interview about Gaza, and a federal freeze of $790 million in Northwestern funds two days later, he began receiving administrative messages about amendments to his contract. No public record reviewed here establishes the reason the agreement was not renewed.",
+      "knownFacts": [
+        {
+          "claim": "Attar wrote on Dec. 12 that he was called into an office on Nov. 21, 2025, and handed a letter saying his employment would end in November 2026, with no cause or reason stated.",
+          "evidence": "The Daily Northwestern op-ed; JTA.",
+          "sources": [
+            {
+              "name": "The Daily Northwestern — Attar: Open letter of gratitude to my Northwestern peers",
+              "url": "https://dailynorthwestern.com/2026/12/12/opinion/attar-open-letter-of-gratitude-to-my-northwestern-peers/",
+              "date": "2026-12-12"
+            },
+            {
+              "name": "Jewish Telegraphic Agency — Northwestern University-affiliated hospital denies doctor was dismissed for work in Gaza",
+              "url": "https://www.jta.org/2026/12/16/united-states/northwestern-university-samer-attar-gaza-letter",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "Northwestern Memorial HealthCare said the dispute was “an employment-agreement matter,” that the parties “were unable to agree to terms on a new employment agreement,” and that it was not based on where Attar conducted his personal humanitarian activities.",
+          "evidence": "JTA; Becker’s.",
+          "sources": [
+            {
+              "name": "Jewish Telegraphic Agency — Northwestern University-affiliated hospital denies doctor was dismissed for work in Gaza",
+              "url": "https://www.jta.org/2026/12/16/united-states/northwestern-university-samer-attar-gaza-letter",
+              "date": "2026-12-16"
+            },
+            {
+              "name": "Becker’s Spine Review — Northwestern orthopedic surgeon exits after contract talks fail",
+              "url": "https://www.beckersspine.com/orthopedic/northwestern-orthopedic-surgeon-exits-after-contract-talks-fail/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "A Northwestern Medicine spokesperson told Becker’s that Attar was not fired and that the decision was a health system matter separate from Northwestern University.",
+          "evidence": "Becker’s.",
+          "sources": [
+            {
+              "name": "Becker’s Spine Review — Northwestern orthopedic surgeon exits after contract talks fail",
+              "url": "https://www.beckersspine.com/orthopedic/northwestern-orthopedic-surgeon-exits-after-contract-talks-fail/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Attar said 145 faculty and nurses and 131 medical students signed petitions or wrote letters supporting his retention.",
+          "evidence": "Daily Northwestern; Becker’s.",
+          "sources": [
+            {
+              "name": "The Daily Northwestern — Attar: Open letter of gratitude to my Northwestern peers",
+              "url": "https://dailynorthwestern.com/2026/12/12/opinion/attar-open-letter-of-gratitude-to-my-northwestern-peers/",
+              "date": "2026-12-12"
+            },
+            {
+              "name": "Becker’s Spine Review — Northwestern orthopedic surgeon exits after contract talks fail",
+              "url": "https://www.beckersspine.com/orthopedic/northwestern-orthopedic-surgeon-exits-after-contract-talks-fail/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Attar went on six humanitarian missions to Gaza between 2023 and 2025 and filmed an Emmy-winning documentary short for the New York Times about his experiences.",
+          "evidence": "JTA; Daily Northwestern.",
+          "sources": [
+            {
+              "name": "Jewish Telegraphic Agency — Northwestern University-affiliated hospital denies doctor was dismissed for work in Gaza",
+              "url": "https://www.jta.org/2026/12/16/united-states/northwestern-university-samer-attar-gaza-letter",
+              "date": "2026-12-16"
+            },
+            {
+              "name": "The Daily Northwestern — Attar: Open letter of gratitude to my Northwestern peers",
+              "url": "https://dailynorthwestern.com/2026/12/12/opinion/attar-open-letter-of-gratitude-to-my-northwestern-peers/",
+              "date": "2026-12-12"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "Attar’s departure as retaliation for Gaza advocacy vs. an ordinary contract dispute.",
+          "example": "Kristof’s post suggesting his Gaza work was the “unspoken offense”; the hospital’s statement that it was a contract matter.",
+          "howItMisleads": "Attar points to timing, and the hospital denies a link to his humanitarian work without giving details of the contract dispute. Neither side’s account has been tested publicly, so the reason remains unresolved."
+        }
+      ]
+    }
+  ]
+}

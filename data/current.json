@@ -1,100 +1,126 @@
 {
-  "editionDate": "2026-12-11",
-  "title": "Friday Truth Brief — Week of December 11, 2026",
+  "editionDate": "2026-12-18",
+  "title": "Friday Truth Brief — Week of December 18, 2026",
   "isDemo": false,
-  "methodology": "Coverage window Mon Dec 7–Sun Dec 13, 2026 (research through Fri Dec 11). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
+  "methodology": "Coverage window Mon Dec 14–Sun Dec 20, 2026 (research through Fri Dec 18 morning). Ranked by national salience for an evidence-vs-spin audience. Mix of hard politics AND major culture/news stories twisted by political or culture-war narratives. Known facts cite named sources with URLs/dates. Misrepresentations only when a specific published claim can be checked; otherwise []. Narrative notes describe framing in real coverage. Readers should verify linked sources.",
   "stories": [
     {
       "rank": 1,
-      "id": "shutdown-deadline-house-stopgap",
-      "title": "Shutdown deadline day: Senate turns to the House’s March 19 stopgap after its broader package stalls over Iran war limits",
-      "summary": "As of Friday morning, Dec. 11, the government is still funded only through 11:59 p.m. ET tonight, and the Senate had not yet voted. The Senate is scheduled to hold a procedural vote at about 11:45 a.m. ET on the House-passed stopgap, which passed 344-74 on Wednesday and would fund most agencies through March 19. The Senate’s broader package, which would have paired funding with the defense authorization bill, the farm bill and other items, failed to advance 45-50 on Wednesday after Democrats sought limits on Iran war funding. This is the latest status in the funding fight covered last week.",
+      "id": "epstein-files-veto-override",
+      "title": "Congress overrides Trump’s veto of the Epstein Files Transparency Act II, 415-5 in the House and 98-1 in the Senate, making it law",
+      "summary": "Late Wednesday night, Dec. 16, President Trump vetoed the Epstein Files Transparency Act II, less than 20 minutes before it would have become law without his signature. On Thursday, Dec. 17, the Republican-controlled House voted 415-5 and the Senate voted 98-1 to override the veto, well above the two-thirds needed, and the bill became law. It was the first veto override of Trump’s second term. The law lets Epstein survivors, members of Congress and states sue the Justice Department over failures to comply with the disclosure law passed in 2025.",
       "tags": [
         "Congress",
-        "Shutdown",
-        "Iran",
-        "Budget"
+        "Epstein files",
+        "Veto override",
+        "Justice Department"
       ],
-      "overview": "On Monday, Trump threatened to pull U.S. troops from overseas and halt foreign aid, including to Ukraine, if the government shuts down; CNN reviewed an unsigned draft Pentagon memo that would suspend support for Ukraine. Talks on Democrats’ Iran guardrails sputtered Wednesday. Sen. Tammy Duckworth said her party was still waiting on a written agreement from the White House after what she called a “tentative agreement.” The House bill has no Iran restrictions. It extends most funding at current levels and includes full-year money for Veterans Affairs, military construction and the legislative branch. Senate Democratic Leader Chuck Schumer called it “a viable solution,” and Trump said Thursday, “maybe that will have to be used.” Without unanimous consent, a final Senate vote could slip into the weekend. Even if funding passes, the defense policy bill and surveillance reauthorization stalled in the House on Thursday; a House farm bill vote was set for Friday.",
+      "overview": "Trump’s veto message said the bill would “harm Epstein’s victims and innocent witnesses,” called it “patently UNCONSTITUTIONAL” and said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims.” He also wrote that he had been “fully exonerated, and was never even a subject of the Epstein investigation.” After the override, Trump said, “I have nothing to hide. And what I do have to do is protect the constitution.” Attorney General Todd Blanche said the Justice Department could mount a legal challenge to the new law. Republican Rep. Thomas Massie, who led the push, said, “His iron grip on the GOP is over.” Sen. Tommy Tuberville of Alabama cast the only Senate vote against the override, saying he would give Trump “the benefit of the doubt,” and later called the bill “nothing but political theater.” Within hours of the law taking effect, Epstein survivors filed lawsuits seeking more disclosures. The bill had passed the House 419-4 on Dec. 1 and the Senate by unanimous consent on Dec. 2.",
       "knownFacts": [
         {
-          "claim": "The House passed its stopgap 344-74 on Wednesday, Dec. 9, funding the government through March 19 without restrictions on the Iran war.",
-          "evidence": "Roll Call; New York Post.",
+          "claim": "Trump vetoed H.R. 185, the Epstein Files Transparency Act II, late Wednesday, Dec. 16, with less than 20 minutes before it would otherwise have become law.",
+          "evidence": "White House veto message dated Dec. 16; NBC News.",
           "sources": [
             {
-              "name": "Roll Call — Shutdown risk ebbs as Senate turns to House-passed funding bill",
-              "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/",
-              "date": "2026-12-10"
+              "name": "The White House — Congressional Bill H.R. 185 Vetoed",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+              "date": "2026-12-16"
             },
             {
-              "name": "New York Post — House passes stopgap to avert shutdown as Senate stalls over Iran war limits",
-              "url": "https://nypost.com/2026/12/09/us-news/house-passes-stopgap-to-avert-shutdown-as-senate-stalls-over-iran-war-limits/",
-              "date": "2026-12-09"
+              "name": "NBC News — Trump vetoes Epstein files bill, setting up override showdown with Congress",
+              "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+              "date": "2026-12-17"
             }
           ]
         },
         {
-          "claim": "The Senate voted 45-50 on Wednesday against limiting debate on the vehicle for Thune’s broader package, short of the 60 votes needed; five other Republicans joined Democrats in voting no, and Thune switched his vote to preserve a chance to reconsider.",
-          "evidence": "Roll Call; The Hill.",
+          "claim": "On Thursday, Dec. 17, the House voted 415-5 and the Senate voted 98-1 to override the veto, and the bill became law. It was the first veto override of Trump’s second term.",
+          "evidence": "AP; Reuters; BBC.",
           "sources": [
             {
-              "name": "Roll Call — Shutdown risk ebbs as Senate turns to House-passed funding bill",
-              "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/",
-              "date": "2026-12-10"
+              "name": "AP — Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+              "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105",
+              "date": "2026-12-17"
             },
             {
-              "name": "The Hill — Senate Democrats block ‘shell bill’ to fund government, avoid shutdown",
-              "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "Democrats refused to back the broader effort without a cutoff of funding for offensive strikes in Iran and the naval blockade of Iranian ports; talks with the administration sputtered Wednesday.",
-          "evidence": "Roll Call.",
-          "sources": [
-            {
-              "name": "Roll Call — Shutdown risk ebbs as Senate turns to House-passed funding bill",
-              "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "The Senate scheduled a cloture vote for about 11:45 a.m. ET Friday on the House-passed continuing resolution; as of early Friday morning no vote had been reported.",
-          "evidence": "Senate Democratic Caucus schedule; Senate Daily Press; NPR.",
-          "sources": [
-            {
-              "name": "Senate Democratic Caucus — Schedule for Friday, December 11, 2026",
-              "url": "https://www.democrats.senate.gov/2026/12/10/schedule-for-friday-december-11-2026",
-              "date": "2026-12-10"
+              "name": "Reuters — Defying Trump, Republican Congress quickly overrides his Epstein veto",
+              "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/",
+              "date": "2026-12-17"
             },
             {
-              "name": "NPR — With a potential shutdown looming, Senate will vote on government funding bill",
-              "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-              "date": "2026-12-11"
+              "name": "BBC — Trump says he has ‘nothing to hide’ after Congress overrides Epstein files veto",
+              "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+              "date": "2026-12-17"
             }
           ]
         },
         {
-          "claim": "The House bill extends most government funding at current levels for three months and includes full-year funding for Veterans Affairs, military construction and the legislative branch. A shutdown would be the third of 2026.",
-          "evidence": "NPR.",
+          "claim": "The new law allows Epstein survivors, members of Congress and individual states to sue the Justice Department over failures to comply with the original Epstein Files Transparency Act, which Trump signed in 2025.",
+          "evidence": "BBC explainer; NPR.",
           "sources": [
             {
-              "name": "NPR — With a potential shutdown looming, Senate will vote on government funding bill",
-              "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-              "date": "2026-12-11"
+              "name": "BBC — What to know about Epstein Files Transparency Act II and when files could be released",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "NPR Up First — Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing",
+              "date": "2026-12-18"
             }
           ]
         },
         {
-          "claim": "On Monday, Dec. 7, Trump threatened to move troops from Asia, Europe and Africa and halt foreign aid, including to Ukraine, if Democrats “force a Shutdown”; CNN reviewed an unsigned draft Pentagon memo ordering a suspension of support for Ukraine in the event of a shutdown.",
-          "evidence": "CNN, which reviewed the draft memo.",
+          "claim": "Trump’s veto message said the Justice Department had released more than 3.5 million pages of Epstein documents and argued the bill would expose victims’ private information and let state and local officials sue federal officers.",
+          "evidence": "White House veto message.",
           "sources": [
             {
-              "name": "CNN Politics — Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down",
-              "url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
-              "date": "2026-12-07"
+              "name": "The White House — Congressional Bill H.R. 185 Vetoed",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "Attorney General Todd Blanche said the Justice Department could mount a legal challenge to the new law.",
+          "evidence": "Reuters; BBC.",
+          "sources": [
+            {
+              "name": "Reuters — Defying Trump, Republican Congress quickly overrides his Epstein veto",
+              "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "BBC — Trump says he has ‘nothing to hide’ after Congress overrides Epstein files veto",
+              "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Sen. Tommy Tuberville cast the only Senate vote against the override. All five House members who voted against it were Republicans.",
+          "evidence": "Alabama Political Reporter; BBC.",
+          "sources": [
+            {
+              "name": "Alabama Political Reporter — Tuberville casts only Senate vote against overturning veto of Epstein transparency bill",
+              "url": "https://www.alreporter.com/2026/12/18/senator-tuberville-casts-only-vote-against-overturning-trumps-veto-of-epstein-transparency-bill",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "BBC — Trump says he has ‘nothing to hide’ after Congress overrides Epstein files veto",
+              "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "The bill had earlier passed the House 419-4 on Dec. 1 and the Senate by unanimous consent on Dec. 2.",
+          "evidence": "NBC News.",
+          "sources": [
+            {
+              "name": "NBC News — Trump vetoes Epstein files bill, setting up override showdown with Congress",
+              "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+              "date": "2026-12-17"
             }
           ]
         }
@@ -103,887 +129,772 @@
       "narratives": [
         {
           "type": "framing",
-          "description": "“Democrats are forcing a shutdown.”",
-          "example": "Trump’s Monday post: “If the Democrats force a Shutdown…”",
-          "howItMisleads": "The House bill passed with support from more than 150 Democrats, according to Schumer as quoted by El País, and six Republicans, including Thune, who switched his vote, voted against advancing the Senate’s broader package. The impasse was over the scope of the package and Iran limits, not a Democratic demand to shut the government. As of Friday morning the Senate had not voted."
+          "description": "The veto as protection for victims vs. the veto as a shield from disclosure.",
+          "example": "Trump’s message said the bill would “harm Epstein’s victims and innocent witnesses”; bill sponsor Massie and critics said the Justice Department had withheld and heavily redacted records under the first law.",
+          "howItMisleads": "Both claims are contested positions, not settled findings. The new law creates a way to sue over compliance; it does not itself decide which records must be released or whether victims’ information was adequately protected. Whether the Justice Department complied with the first law is now open to court challenges."
         },
         {
           "type": "selective_emphasis",
-          "description": "Treating the Iran guardrails as the only issue.",
-          "example": "Coverage centered on the fight over limits on offensive operations against Iran.",
-          "howItMisleads": "Republicans were also divided among themselves: some senators said they would not vote for anything without the farm bill, and House conservatives blocked procedural votes on the defense and surveillance bills on Thursday. The larger package failed for more than one reason."
+          "description": "Treating the override as proof that Trump is hiding something.",
+          "example": "Commentary framing the near-unanimous override as evidence about Trump personally.",
+          "howItMisleads": "The votes show that lawmakers in both parties wanted an enforcement mechanism for disclosure. They do not establish what any individual did or did not do. As the BBC notes, simply appearing in released Epstein files does not indicate wrongdoing."
         }
       ]
     },
     {
       "rank": 2,
-      "id": "eisenkot-israel-prime-minister",
-      "title": "Knesset approves Gadi Eisenkot’s minority government 58-50, ending Netanyahu’s latest term as prime minister",
-      "summary": "On Thursday, Dec. 10, Israel’s Knesset voted 58-50 to approve a minority government led by Gadi Eisenkot, the former army chief and Yashar party leader, making him the country’s 15th prime minister and ending Benjamin Netanyahu’s term, which began in 2022. The coalition has fewer than 61 seats and relied on outside support from the Arab Ra’am party. Trump, who endorsed Netanyahu before Israel’s October election, said Thursday, “I think he’ll be excellent,” and called Eisenkot that night to invite him to the U.S.",
+      "id": "pretti-border-patrol-murder-charge",
+      "title": "Minnesota prosecutors charge Border Patrol agent Jesus Ochoa with second-degree murder in the January killing of Alex Pretti",
+      "summary": "On Tuesday, Dec. 15, the Hennepin County Attorney’s Office charged Border Patrol agent Jesus Ochoa, 44, of Texas, with two counts of second-degree murder in the Jan. 24 shooting of Alex Pretti, an intensive care nurse, in Minneapolis during the federal immigration operation known as Operation Metro Surge. It is the first time a federal agent has faced murder charges for an on-duty killing during this year’s stepped-up immigration enforcement. A nationwide warrant was issued for Ochoa’s arrest. A second officer who fired, Raymundo Gutierrez, has not been charged.",
       "tags": [
-        "Israel",
-        "Foreign policy",
-        "Middle East",
-        "Elections"
-      ],
-      "overview": "Four coalition lawmakers and former Prime Minister Naftali Bennett voted against the government, and the 11-seat Joint List abstained once its votes were not needed, JNS reported. A new Israeli government needs only more votes in favor than against. Eisenkot pledged a new conscription framework, a state commission of inquiry into Oct. 7, repeal of Netanyahu’s judicial-reform laws and support for Trump’s 20-point Gaza plan. AP notes he supports the ongoing wars in Gaza, Lebanon and Iran and opposes reopening two-state talks, while vowing to crack down on settler violence. Netanyahu said on Channel 14 that Arab lawmakers have “19 guns pointed at Eisenkot’s temple” and called a protest for Saturday night. AP reports the government is fragile: failure to pass a budget on time would dissolve the Knesset.",
-      "knownFacts": [
-        {
-          "claim": "The Knesset approved Eisenkot’s minority government 58-50 on Dec. 10, confirming him as Israel’s 15th prime minister.",
-          "evidence": "JNS; AP.",
-          "sources": [
-            {
-              "name": "JNS — Knesset approves Eisenkot government, ousting Netanyahu",
-              "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
-              "date": "2026-12-10"
-            },
-            {
-              "name": "AP (via Durango Herald) — World leaders congratulate Israel’s new prime minister as challenges loom on his first day in office",
-              "url": "https://www.durangoherald.com/articles/associated-press/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-offi/",
-              "date": "2026-12-11"
-            }
-          ]
-        },
-        {
-          "claim": "The coalition has no 61-seat majority and relied on outside support from Ra’am, whose eight MKs voted in favor; the Joint List abstained. Four coalition lawmakers and Bennett voted against.",
-          "evidence": "JNS.",
-          "sources": [
-            {
-              "name": "JNS — Knesset approves Eisenkot government, ousting Netanyahu",
-              "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Before the vote Eisenkot said his government would advance a conscription framework, establish a state commission of inquiry into Oct. 7, repeal judicial-reform laws and uphold Trump’s 20-point Gaza plan.",
-          "evidence": "JNS account of his address.",
-          "sources": [
-            {
-              "name": "JNS — Knesset approves Eisenkot government, ousting Netanyahu",
-              "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Trump told reporters Thursday, “I think he’ll be excellent”; Trump had explicitly endorsed Netanyahu ahead of Israel’s October election. Trump called Eisenkot Thursday night and invited him to meet in the U.S.",
-          "evidence": "Al Jazeera; Times of Israel.",
-          "sources": [
-            {
-              "name": "Al Jazeera — Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
-              "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote",
-              "date": "2026-12-10"
-            },
-            {
-              "name": "The Times of Israel — Trump invites Eisenkot to US, as world leaders hail Israel’s change of government",
-              "url": "https://www.timesofisrael.com/trump-invites-eisenkot-to-us-as-world-leaders-hail-israels-change-of-government/",
-              "date": "2026-12-11"
-            }
-          ]
-        },
-        {
-          "claim": "AP reports Eisenkot supports the ongoing wars in Gaza, Lebanon and Iran and opposes reopening diplomatic talks with the Palestinians on a two-state solution.",
-          "evidence": "AP.",
-          "sources": [
-            {
-              "name": "AP (via Durango Herald) — World leaders congratulate Israel’s new prime minister as challenges loom on his first day in office",
-              "url": "https://www.durangoherald.com/articles/associated-press/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-offi/",
-              "date": "2026-12-11"
-            }
-          ]
-        },
-        {
-          "claim": "Netanyahu said after the vote that there are “19 guns pointed at Eisenkot’s temple” from Arab MKs and called on supporters to protest Saturday night.",
-          "evidence": "Jerusalem Post.",
-          "sources": [
-            {
-              "name": "The Jerusalem Post — Netanyahu: PM Eisenkot wants to establish a dictatorship, Arab MKs have 'guns pointed at his head'",
-              "url": "https://www.jpost.com/onlybody/article/917832",
-              "date": "2026-12-10"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "“Controlled by terror supporters.”",
-          "example": "Netanyahu’s claims that Arab MKs are “the real rulers of the government.”",
-          "howItMisleads": "The record shows Ra’am’s eight MKs voted for the government from outside the coalition, and Ra’am’s leader said there is no coalition agreement. That is leverage, but it is not the same as control, and Netanyahu offered no evidence for the claim."
-        },
-        {
-          "type": "selective_emphasis",
-          "description": "“A new, moderate Israel.”",
-          "example": "Congratulations from European leaders hoping for a reset, including Britain’s call to “reinvigorate the two-state solution.”",
-          "howItMisleads": "AP reports Eisenkot backs the ongoing wars and opposes reopening two-state talks. Leadership and tone may change more than core policy."
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "huang-house-intelligence-apology",
-      "title": "Jensen Huang apologizes for “poor judgment about security” in closed-door House Intelligence questioning as Nvidia warns fines are possible",
-      "summary": "On Thursday, Dec. 10, Nvidia CEO Jensen Huang told the House Intelligence Committee in a closed-door session that his affair with a Chinese businesswoman U.S. officials believe was a Beijing intelligence asset was “a serious personal mistake” that “reflected poor judgment about security.” He said “I should have been more careful. I’m sorry,” and confirmed that Nvidia chips “have been diverted to China.” Lawmakers from both parties said afterward they were unsatisfied. In filings released Wednesday, Nvidia cut Huang’s salary to $1 and said potential fines tied to an export-control review “are reasonably possible and could be material.”",
-      "tags": [
-        "Nvidia",
-        "National security",
-        "China",
-        "Congress"
-      ],
-      "overview": "This continues last week’s lead on Huang’s Senate Banking testimony. Huang also confirmed for the first time that he held security clearances in the past, the Guardian reported. Committee Chairman Rick Crawford said he was “disappointed” by Huang’s answers, and ranking Democrat Jim Himes called the situation a “counterintelligence catastrophe.” Huang outlined a new compliance model in which Nvidia would retain ownership of some systems sold to smaller cloud providers so it can track where they are and who uses them. A Justice Department indictment unsealed Tuesday alleged a Chinese electronics executive working on behalf of Megaspeed conspired to divert servers with Nvidia chips to China; Megaspeed denied the executive worked for it. Commerce Secretary Howard Lutnick is scheduled before Senate Banking next week.",
-      "knownFacts": [
-        {
-          "claim": "In his opening statement at the closed-door House Intelligence interview on Dec. 10, Huang apologized for “poor judgment about security,” saying “I should have been more careful. I’m sorry.”",
-          "evidence": "AP via Los Angeles Times, quoting his opening statement; the Guardian, which obtained the testimony.",
-          "sources": [
-            {
-              "name": "AP (via Los Angeles Times) — Nvidia CEO Jensen Huang apologizes for poor judgment about security",
-              "url": "https://www.latimes.com/world-nation/story/2026-12-10/nvidia-ceo-jensen-huang-apologizes-for-poor-judgment-about-security",
-              "date": "2026-12-10"
-            },
-            {
-              "name": "The Guardian — Jensen Huang expresses regret in testimony before House intelligence committee",
-              "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Huang confirmed reports show “regrettably” that Nvidia chips have been diverted to China, and confirmed for the first time that he held security clearances in the past.",
-          "evidence": "The Guardian.",
-          "sources": [
-            {
-              "name": "The Guardian — Jensen Huang expresses regret in testimony before House intelligence committee",
-              "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Crawford said he was “disappointed” by Huang’s inability to answer questions; Himes called the situation a “counterintelligence catastrophe.”",
-          "evidence": "The Guardian.",
-          "sources": [
-            {
-              "name": "The Guardian — Jensen Huang expresses regret in testimony before House intelligence committee",
-              "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "An SEC filing says Huang’s annual base salary was reduced to $1, that he will not participate in any cash incentive plan through fiscal 2028, and that he forfeited unvested equity valued at about $189 million when he resigned in November.",
-          "evidence": "Nvidia Form 8-K; CNN.",
-          "sources": [
-            {
-              "name": "U.S. SEC — NVIDIA Corporation Form 8-K (compensation changes)",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-              "date": "2026-12-09"
-            },
-            {
-              "name": "CNN Business — Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
-              "url": "https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "In its delayed quarterly filing, Nvidia said it is reviewing shipments to a customer in Taiwan for export-control compliance and that “potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.”",
-          "evidence": "CNN summary of the 10-Q.",
-          "sources": [
-            {
-              "name": "CNN Business — Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
-              "url": "https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "A Justice Department indictment unsealed Tuesday alleged a Chinese electronics executive working on behalf of Megaspeed conspired to divert servers containing Nvidia AI chips to China; Megaspeed denied he was ever an employee. The indictment does not mention Alice Huang.",
-          "evidence": "AP via Los Angeles Times.",
-          "sources": [
-            {
-              "name": "AP (via Los Angeles Times) — Nvidia CEO Jensen Huang apologizes for poor judgment about security",
-              "url": "https://www.latimes.com/world-nation/story/2026-12-10/nvidia-ceo-jensen-huang-apologizes-for-poor-judgment-about-security",
-              "date": "2026-12-10"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "Apology as accountability.",
-          "example": "Coverage leading with Huang’s “I’m sorry.”",
-          "howItMisleads": "Lawmakers from both parties said afterward they were disappointed or more concerned, and the congressional, Justice Department and company investigations remain open. An apology does not resolve whether chips were diverted with the company’s knowledge."
-        },
-        {
-          "type": "selective_emphasis",
-          "description": "The $1 salary as a penalty.",
-          "example": "Headlines focused on Huang’s pay cut.",
-          "howItMisleads": "The SEC filing shows the cut applies to base salary through fiscal 2028. Huang remains a major shareholder, and professors quoted by the BBC called the cut symbolic. Meanwhile Nvidia disclosed retention awards of $15 million each for four other executives."
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "fed-rate-hike-trump-pressure",
-      "title": "Fed raises rates a quarter point to 4%–4.25% despite Trump’s push for cuts, and signals more hikes in 2027",
-      "summary": "On Wednesday, Dec. 9, the Federal Reserve voted unanimously to raise its benchmark rate by a quarter percentage point, to a range of 4% to 4.25%, the highest since October 2025. It was the second increase this year. The move came days after Trump’s assistant, Natalie Harp, emailed members of the Fed’s board urging rate cuts, according to people familiar with the email cited by CNBC. After the decision, Trump posted that the Fed is “doing everything possible to kill the potentially Greatest Economy in the History of America.”",
-      "tags": [
-        "Economy",
-        "Federal Reserve",
-        "Inflation",
-        "Trump"
-      ],
-      "overview": "Chair Kevin Warsh said inflation “has remained too high” and called it “among the most regressive and unfair burdens for our fellow Americans.” Officials projected a key rate of 4.6% at the end of 2027, implying at least two more increases, CBS reported. Warsh said he did not receive one of the emails himself and that governors who did “none of them took it as that consequential of news.” A White House official told CNBC, “The Fed is totally political. They should know the facts.” On Thursday, the November consumer price index fell 0.1% for the month but was still up 3.7% from a year earlier; core prices rose 2.9% annually.",
-      "knownFacts": [
-        {
-          "claim": "The Fed raised the federal funds rate by 0.25 percentage point to a range of 4% to 4.25% on Dec. 9, in a unanimous vote.",
-          "evidence": "CBS News.",
-          "sources": [
-            {
-              "name": "CBS News — Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
-              "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "Fed officials projected the key rate at 4.6% at the end of 2027, implying at least two more increases next year.",
-          "evidence": "CBS News.",
-          "sources": [
-            {
-              "name": "CBS News — Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
-              "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "Trump’s assistant Natalie Harp emailed members of the Fed’s board of governors over the weekend conveying a message from Trump urging lower rates, two people familiar told CNBC.",
-          "evidence": "CNBC, citing sources.",
-          "sources": [
-            {
-              "name": "CNBC — Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-              "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-              "date": "2026-12-08"
-            }
-          ]
-        },
-        {
-          "claim": "After the decision Trump posted that the Fed is “doing everything possible to kill the potentially Greatest Economy in the History of America” and should lower rates.",
-          "evidence": "CBS News quotes the Truth Social post.",
-          "sources": [
-            {
-              "name": "CBS News — Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
-              "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "November CPI fell 0.1% for the month, leaving the annual inflation rate at 3.7%; core CPI rose 0.2% on the month and 2.9% on the year.",
-          "evidence": "CNBC, citing the Bureau of Labor Statistics.",
-          "sources": [
-            {
-              "name": "CNBC — U.S. consumer prices dip in November, but annual rate still 3.7%",
-              "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-              "date": "2026-12-10"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "“The Fed is killing the economy.”",
-          "example": "Trump’s post after the decision, and his earlier claim that lower rates could lift growth to 20%–25%.",
-          "howItMisleads": "The Fed’s statement said economic activity “is expanding at a strong pace.” Its stated reason for raising rates was inflation, which remained at 3.7% annually in November, well above its 2% target."
-        },
-        {
-          "type": "selective_emphasis",
-          "description": "Hike as defiance of Trump, or hike as proof of failure.",
-          "example": "Headlines framing the decision mainly as a clash with the president.",
-          "howItMisleads": "The increase was widely expected by investors because of elevated inflation, CBS reported. The political pressure is real, but the decision also matched market expectations."
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "iran-hormuz-israel-ports-ban",
-      "title": "Iran says ships that call at Israeli ports from Jan. 1 will be barred from the Strait of Hormuz for up to two years",
-      "summary": "On Friday, Dec. 11, Iran’s Gulf Strait Authority said any ship that stops at what it called “the ports of occupied Palestine” from Jan. 1, 2027, will not be allowed to pass through the Strait of Hormuz for up to 24 months. Iran already bars ships tied to Israel by origin, destination, ownership or charter. Al Jazeera said the U.S. and Israel had yet to respond. The announcement came as the war between the U.S. and Iran stretched into its tenth month, with competing restrictions in the strait.",
-      "tags": [
-        "Iran",
-        "Middle East",
-        "Strait of Hormuz",
-        "Shipping"
-      ],
-      "overview": "Until now, Israeli-owned or flagged ships were barred; the new rule would extend to any ship from any nation that calls at an Israeli port, a University of York political scientist told Al Jazeera. The International Crisis Group’s Ali Vaez said the two-year horizon signals Iran is “preparing for a long confrontation.” The IRGC navy said Friday a tanker caught fire after striking a sea mine in the eastern strait, and claimed it had captured a third unmanned U.S. underwater vessel. Separately, a senior Saudi official said Thursday that Crown Prince Mohammed bin Salman will skip next week’s G20 summit in Florida after Houthi attacks on the kingdom escalated, including a strike on a Riyadh skyscraper that injured more than a dozen people.",
-      "knownFacts": [
-        {
-          "claim": "Iran’s Gulf Strait Authority said in a statement posted on X on Friday that ships stopping at “the ports of occupied Palestine” from Jan. 1, 2027, will not be allowed to pass through the Strait of Hormuz for up to 24 months.",
-          "evidence": "Al Jazeera.",
-          "sources": [
-            {
-              "name": "Al Jazeera — Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-              "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-              "date": "2026-12-11"
-            }
-          ]
-        },
-        {
-          "claim": "Iran already bars vessels tied to Israel through origin, destination, ownership or charter; the new rule extends the restriction to any ship that calls at an Israeli port.",
-          "evidence": "Al Jazeera.",
-          "sources": [
-            {
-              "name": "Al Jazeera — Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-              "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-              "date": "2026-12-11"
-            }
-          ]
-        },
-        {
-          "claim": "The IRGC navy said a tanker caught fire after striking a sea mine in the eastern Strait of Hormuz on Friday, and claimed it had captured a third unmanned U.S. underwater vessel.",
-          "evidence": "Al Jazeera, citing Iran’s Fars and IRNA agencies.",
-          "sources": [
-            {
-              "name": "Al Jazeera — Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-              "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-              "date": "2026-12-11"
-            }
-          ]
-        },
-        {
-          "claim": "Saudi Crown Prince Mohammed bin Salman will skip next week’s G20 summit in Florida as Houthi attacks on the kingdom escalated; Foreign Minister Prince Faisal bin Farhan will lead the delegation.",
-          "evidence": "AP via The Hindu, citing a senior Saudi official.",
-          "sources": [
-            {
-              "name": "AP (via The Hindu) — Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
-              "url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
-              "date": "2026-12-11"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "headline",
-          "description": "“Iran bans ships” from Hormuz.",
-          "example": "Headlines that describe a general ban on ships.",
-          "howItMisleads": "The announced rule applies to ships that call at Israeli ports from Jan. 1, 2027, on top of existing limits on Israel-linked ships. It is an announced policy, not a new closure of the strait to all traffic, and enforcement has not been tested."
-        },
-        {
-          "type": "framing",
-          "description": "Treating Iranian military claims as confirmed facts.",
-          "example": "Reports repeating the IRGC’s account of a mined tanker and seized U.S. drones.",
-          "howItMisleads": "Al Jazeera attributes those claims to Iranian state and semi-official media, and they had not been independently confirmed."
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "tiktok-settlement-dc-projects",
-      "title": "Trump defends using $300 million from TikTok’s child-privacy settlement for his Washington projects as critics call the transfer illegal",
-      "summary": "The Trump administration is steering $300 million that TikTok paid to settle a Justice Department children’s privacy lawsuit toward the president’s construction projects in Washington, including a planned triumphal arch. The money was deposited in a National Park Service account used for public donations. On Monday, Dec. 7, Trump said, “I’m entitled to use it for the enhancement of Washington,” and Attorney General Todd Blanche said Congress gave the Justice Department settlement authority. Critics, including park advocates and some Democrats, say the transfer bypasses Congress’s power over spending. The parks maintenance backlog has doubled over the last decade to more than $24 billion, according to the Congressional Research Service.",
-      "tags": [
-        "White House",
-        "TikTok",
-        "National parks",
-        "Washington D.C."
-      ],
-      "overview": "The Washington Post and New York Times first reported the plan on Sunday, Dec. 6. A DOJ spokesperson confirmed to the Times that TikTok agreed to pay the money into the Park Service donations account, and said DOJ had prepared an internal memo explaining why the transfers were legal but declined to release it. CNN reported that senior officials discussed diverting TikTok money to Trump’s projects as early as the start of 2026, and that DOJ lawyers determined the attorney general had authority to decide how settlement money is distributed. Trump has said using settlement funds or private donations avoids burdening taxpayers; critics say any money collected by the Treasury is subject to congressional authority. No court has ruled on the transfer.",
-      "knownFacts": [
-        {
-          "claim": "The Justice Department reached a $400 million settlement with TikTok in August over alleged violations of children’s privacy law; TikTok immediately paid $300 million.",
-          "evidence": "AP via PBS News; Forbes.",
-          "sources": [
-            {
-              "name": "AP (via PBS News) — Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
-              "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
-              "date": "2026-12-10"
-            },
-            {
-              "name": "Forbes — Trump Administration Redirects $300 Million TikTok Settlement To Fund D.C. Makeover",
-              "url": "https://www.forbes.com/sites/siladityaray/2026/12/07/trump-administration-reportedly-taps-300-million-tiktok-settlement-to-fund-dc-makeover/",
-              "date": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "claim": "Money from the settlement was deposited in a longstanding Park Service account set aside for donations from the public for national parks.",
-          "evidence": "AP via PBS News.",
-          "sources": [
-            {
-              "name": "AP (via PBS News) — Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
-              "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Trump said Monday, “I’m entitled to use it for the enhancement of Washington.” Blanche said, “Congress has given the Department of Justice settlement authority.”",
-          "evidence": "AP via PBS News.",
-          "sources": [
-            {
-              "name": "AP (via PBS News) — Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
-              "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "The national parks maintenance backlog has doubled over the last decade to more than $24 billion, according to a Congressional Research Service report.",
-          "evidence": "AP via PBS News.",
-          "sources": [
-            {
-              "name": "AP (via PBS News) — Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
-              "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "CNN reported that DOJ, Treasury and Interior officials discussed how to direct settlement money to the Park Service for the projects without needing congressional approval, and that DOJ lawyers determined the attorney general had authority over distribution.",
-          "evidence": "CNN, citing sources familiar with the matter.",
-          "sources": [
-            {
-              "name": "CNN (via CBS 58) — Inside the push to steer TikTok’s child privacy settlement money to Trump’s DC projects",
-              "url": "https://www.cbs58.com/news/inside-the-push-to-steer-tiktok-s-child-privacy-settlement-money-to-trump-s-dc-projects",
-              "date": "2026-12-09"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "“No cost to taxpayers.”",
-          "example": "Interior Department statement that the funds come “at no cost to taxpayers.”",
-          "howItMisleads": "The money is a legal settlement paid to the U.S. government. Critics argue that once collected it is public money subject to Congress’s spending authority. Whether that is so is a legal question no court has decided."
-        },
-        {
-          "type": "selective_emphasis",
-          "description": "Treating the plan as settled law, in either direction.",
-          "example": "Administration statements that the transfer was “thoroughly vetted” and “found to be legal”; critics calling it “an unlawful diversion.”",
-          "howItMisleads": "DOJ has not released the memo it says supports the transfer, and no court has ruled. Both sides are stating legal conclusions, not a decided outcome."
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "scotus-third-country-deportations",
-      "title": "Supreme Court hears challenge to Trump’s third-country deportations; justices question 24-hour notice but lean toward the administration",
-      "summary": "On Wednesday, Dec. 9, the Supreme Court heard arguments in Department of Homeland Security v. D.V.D. over the administration’s practice of deporting people to countries other than their homeland, including Ghana, Eswatini and South Sudan. CNN reported the conservative majority signaled it could support the policy while possibly adjusting how it is carried out. Several justices, including Chief Justice Roberts and Justice Kavanaugh, questioned why some migrants get only about 24 hours’ notice, or none at all. A decision is expected by the end of June.",
-      "tags": [
-        "Supreme Court",
         "Immigration",
-        "Deportation",
+        "Minnesota",
+        "Law enforcement",
         "Courts"
       ],
-      "overview": "The case concerns people deemed deportable who cannot be returned to their home countries. The administration says it can send them to any country that agrees to take them and assures the State Department they will not be tortured or persecuted; lawyers for migrants say those assurances are often worthless. An estimated 28,000 migrants have been removed under the policy, according to a brief by human rights groups cited by CNN. The court had allowed the deportations to proceed three times on its emergency docket. Justice Gorsuch raised deciding the case narrowly, for example on whether it could proceed as a class action. Solicitor General D. John Sauer said the administration generally gives 24 hours’ notice but is not obliged to.",
+      "overview": "The criminal complaint says Pretti was shot 10 times in five seconds, eight of them from Ochoa’s gun, and that another agent had already disarmed Pretti, who was on his knees and restrained, before the first shot. Ochoa told investigators he viewed Pretti as a threat, according to the complaint. The Department of Homeland Security called the charges “politically motivated retaliation” and claimed federal officers can only be investigated and charged by federal agencies, which MPR News said is not true. Acting Deputy Attorney General Trent McCotter said the Justice Department would “fight politicized local DAs” and that such cases “get removed to federal court.” Former CBP commander Greg Bovino called Ochoa a “hero.” Prosecutors said the federal government has refused to turn over Gutierrez’s statement. Ochoa has not been convicted, and he is presumed innocent.",
       "knownFacts": [
         {
-          "claim": "The Supreme Court heard arguments on Wednesday, Dec. 9, in Department of Homeland Security v. D.V.D. on third-country removals.",
-          "evidence": "SCOTUSblog; POLITICO.",
+          "claim": "Hennepin County prosecutors filed charges Tuesday, Dec. 15, against Border Patrol agent Jesus Ochoa: second-degree murder with intent and second-degree murder without intent while committing felony assault.",
+          "evidence": "MPR News; ABC News.",
           "sources": [
             {
-              "name": "SCOTUSblog — Justices hear third-country deportation case",
-              "url": "https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/",
-              "date": "2026-12-10"
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
             },
             {
-              "name": "POLITICO — Supreme Court wrestles with Trump’s 3rd-country deportations",
-              "url": "https://www.politico.com/news/2026/12/09/supreme-court-arguments-third-country-deportations",
-              "date": "2026-12-09"
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
             }
           ]
         },
         {
-          "claim": "The Supreme Court has three times issued emergency-docket rulings allowing the administration to proceed with third-country deportations.",
-          "evidence": "POLITICO; CNN.",
+          "claim": "It is the first time a federal agent involved in the killings of Renee Good and Alex Pretti has faced criminal charges for the shootings, and the first murder charges against an agent for an on-duty killing during this year’s stepped-up immigration enforcement.",
+          "evidence": "MPR News.",
           "sources": [
             {
-              "name": "POLITICO — Supreme Court wrestles with Trump’s 3rd-country deportations",
-              "url": "https://www.politico.com/news/2026/12/09/supreme-court-arguments-third-country-deportations",
-              "date": "2026-12-09"
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "According to the criminal complaint, Pretti was shot 10 times in five seconds, eight of them by Ochoa, and another agent had already disarmed Pretti, who was on his knees and restrained, before the first shot.",
+          "evidence": "ABC News, citing the complaint.",
+          "sources": [
+            {
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "claim": "On Jan. 24, DHS said Pretti was armed with a handgun, that a struggle ensued and that an agent “fired defensive shots.” Video and eyewitness testimony disputed that account.",
+          "evidence": "MPR News.",
+          "sources": [
+            {
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "DHS called the charges “politically motivated retaliation.” Acting Deputy Attorney General Trent McCotter said such cases get removed to federal court and that immunities can be asserted.",
+          "evidence": "MPR News; ABC News.",
+          "sources": [
+            {
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
             },
             {
-              "name": "CNN Politics — Takeaways: Why the Supreme Court will likely back Trump on controversial deportations",
-              "url": "https://www.cnn.com/2026/12/09/politics/supreme-court-arguments-immigration-third-country-deportations-takeaways",
-              "date": "2026-12-09"
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
             }
           ]
         },
         {
-          "claim": "Roberts and Kavanaugh, along with the three liberal justices, seemed concerned about migrants receiving only about 24 hours’ notice; Sauer said the administration generally gives 24 hours but isn’t obliged to.",
-          "evidence": "CNN; POLITICO.",
+          "claim": "Prosecutors did not charge Gutierrez and said the federal government has refused to provide his statement. A nationwide arrest warrant was issued for Ochoa.",
+          "evidence": "MPR News; ABC News.",
           "sources": [
             {
-              "name": "CNN Politics — Takeaways: Why the Supreme Court will likely back Trump on controversial deportations",
-              "url": "https://www.cnn.com/2026/12/09/politics/supreme-court-arguments-immigration-third-country-deportations-takeaways",
-              "date": "2026-12-09"
+              "name": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+              "date": "2026-12-15"
             },
             {
-              "name": "POLITICO — Supreme Court wrestles with Trump’s 3rd-country deportations",
-              "url": "https://www.politico.com/news/2026/12/09/supreme-court-arguments-third-country-deportations",
-              "date": "2026-12-09"
+              "name": "ABC News — Murder charges filed against agent who allegedly shot Alex Pretti",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056",
+              "date": "2026-12-16"
             }
           ]
         },
         {
-          "claim": "Alito described the group as including “a large group of dangerous people, of hardened criminals”; the migrants’ attorney said many have no criminal record. CNN notes the government has not provided data to back up the “hardened criminals” description.",
-          "evidence": "POLITICO; CNN.",
+          "claim": "After the charges, rumors about Pretti’s background and actions recirculated online, and Snopes reposted 15 earlier fact checks on claims about him.",
+          "evidence": "Snopes collection.",
           "sources": [
             {
-              "name": "POLITICO — Supreme Court wrestles with Trump’s 3rd-country deportations",
-              "url": "https://www.politico.com/news/2026/12/09/supreme-court-arguments-third-country-deportations",
-              "date": "2026-12-09"
-            },
-            {
-              "name": "CNN Politics — Takeaways: Why the Supreme Court will likely back Trump on controversial deportations",
-              "url": "https://www.cnn.com/2026/12/09/politics/supreme-court-arguments-immigration-third-country-deportations-takeaways",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "A decision is expected by the end of June.",
-          "evidence": "POLITICO.",
-          "sources": [
-            {
-              "name": "POLITICO — Supreme Court wrestles with Trump’s 3rd-country deportations",
-              "url": "https://www.politico.com/news/2026/12/09/supreme-court-arguments-third-country-deportations",
-              "date": "2026-12-09"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "framing",
-          "description": "“Hardened criminals” vs. “innocent families.”",
-          "example": "The government’s description of deportees, disputed in court by migrants’ lawyers and questioned by Justice Sotomayor.",
-          "howItMisleads": "Neither side presented data at argument settling who the deportees are. The legal questions are about notice, court review and safety assurances."
-        },
-        {
-          "type": "headline",
-          "description": "Reading oral argument as a ruling.",
-          "example": "Coverage predicting the Court “will likely back Trump.”",
-          "howItMisleads": "Oral argument is not a decision, and POLITICO reported no obvious consensus among conservative justices on the many legal questions. A ruling is expected by June."
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "liang-subway-killing-juvenile-law",
-      "title": "Two boys charged with murder in subway beating death of chef Liang Jie Cai; juvenile-law debate draws Trump’s criticism and false viral claims",
-      "summary": "Liang Jie Cai, a 42-year-old Chinese immigrant chef known as Jacky, was attacked on a Brooklyn subway train and platform on Nov. 25 and died Dec. 4. A 17-year-old boy and a boy who was 12 at the time of the attack have been charged with murder; a 15-year-old girl faces lesser charges. The 17-year-old is being prosecuted as an adult, while the younger boy’s case is in Family Court, where the initial maximum is 18 months, though a judge can extend it. President Trump called the youngest suspect “an animal” and said he should pay a “much bigger price.” Snopes rated false a viral claim that Trump ordered deportations of the suspects’ families.",
-      "tags": [
-        "Crime",
-        "New York",
-        "Juvenile justice",
-        "Misinformation"
-      ],
-      "overview": "Brooklyn District Attorney Eric Gonzalez said there is not yet sufficient evidence to charge anyone with a hate crime, the BBC reported, and prosecutors are not pursuing hate-crime charges. Thousands marched across the Brooklyn Bridge, and a fundraiser for Liang’s family had raised more than $10 million as of Dec. 10. Mayor Zohran Mamdani apologized to Asian American leaders on Dec. 9 for his late response, according to people at the meeting; his spokesperson confirmed the apology. Gov. Kathy Hochul expanded the National Guard presence to more than 200 subway stations. CNN reports citywide shootings and murders are at record lows this year, while major transit crime is up 3.9% through November and transit homicides have reached 10.",
-      "knownFacts": [
-        {
-          "claim": "Liang was attacked Nov. 25 while commuting home and died Dec. 4; the medical examiner ruled the death a homicide caused by blunt force injuries to the head.",
-          "evidence": "BBC.",
-          "sources": [
-            {
-              "name": "BBC News — What we know about New York subway killing of chef Liang Jie Cai",
-              "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
-              "date": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "claim": "A 17-year-old and a 13-year-old (12 at the time of the attack) are charged with murder; a 15-year-old girl faces charges including attempted assault.",
-          "evidence": "BBC; CNN.",
-          "sources": [
-            {
-              "name": "BBC News — What we know about New York subway killing of chef Liang Jie Cai",
-              "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
-              "date": "2026-12-07"
-            },
-            {
-              "name": "CNN — Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
-              "url": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges",
-              "date": "2026-12-08"
-            }
-          ]
-        },
-        {
-          "claim": "The 17-year-old is being prosecuted as an adult and could face up to life in prison; the younger boy’s case is in Family Court, where the initial maximum is 18 months, though a judge can extend detention yearly.",
-          "evidence": "AP via NBC News; CNN.",
-          "sources": [
-            {
-              "name": "AP (via NBC News) — Why only one youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult",
-              "url": "https://www.nbcnews.com/news/us-news/only-1-youth-charged-nyc-beating-death-chinese-chef-prosecuted-adult-rcna613660",
-              "date": "2026-12-09"
-            },
-            {
-              "name": "CNN — Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
-              "url": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges",
-              "date": "2026-12-08"
-            }
-          ]
-        },
-        {
-          "claim": "Trump said of the youngest attacker: “This kid is an animal… I don’t care if he’s 12 years old or if he’s 100 years old.”",
-          "evidence": "BBC.",
-          "sources": [
-            {
-              "name": "BBC News — What we know about New York subway killing of chef Liang Jie Cai",
-              "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
-              "date": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "claim": "Mamdani apologized to Asian American leaders on Dec. 9 for his late response, according to three people at the meeting; his spokesperson confirmed he apologized.",
-          "evidence": "Gothamist; BBC.",
-          "sources": [
-            {
-              "name": "Gothamist — Mamdani apologizes for slow response to fatal beating of immigrant chef",
-              "url": "https://gothamist.com/news/mamdani-apologizes-for-response-to-fatal-beating-of-immigrant-chef",
-              "date": "2026-12-09"
-            },
-            {
-              "name": "BBC News — Mamdani apologised for response to subway attack, community leaders say",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Major crime in the transit system is up 3.9% through November, and there have been 10 transit homicides this year, while the city has recorded its fewest shootings and murders on record so far this year, according to NYPD data.",
-          "evidence": "CNN.",
-          "sources": [
-            {
-              "name": "CNN — Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
-              "url": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges",
-              "date": "2026-12-08"
+              "name": "Snopes — Alex Pretti shooting: 15 claims we’ve investigated",
+              "url": "https://www.snopes.com/collections/alex-pretti-murder-charges-filed/",
+              "date": "2026-12-16"
             }
           ]
         }
       ],
       "misrepresentations": [
         {
-          "outlet": "Viral social media posts (Facebook and Instagram)",
-          "pieceTitle": "Snopes — Did Trump order deportations for parents of suspects in NYC subway killing?",
-          "pieceUrl": "https://www.snopes.com/fact-check/trump-deport-parents-subway/",
-          "claimMade": "Trump issued immediate deportation orders for the families of the youths accused of killing Liang, with a claimed White House statement giving families “a proposed 48-hour deadline to respond.”",
-          "whyInaccurate": "Snopes found no reporting from any reputable outlet that such orders were issued and rated the claim false. It traced the rumor to posts that included a fabricated group “mugshot” and text that an AI detector flagged.",
-          "severity": "false"
-        },
-        {
-          "outlet": "Viral social media posts, including a Facebook post by Newsmax host David J Harris Jr.",
-          "pieceTitle": "Snopes — Did Jackie Chan offer to help Liang Jiecai's family after NYC subway attack?",
-          "pieceUrl": "https://www.snopes.com/fact-check/jackie-chan-liang-jiecai-jacky/",
-          "claimMade": "Jackie Chan offered to escort Liang’s family from China to New York for the funeral and retain legal counsel.",
-          "whyInaccurate": "Snopes found the rumor traced back to an AI-generated deepfake video of Chan and no credible reporting supporting it. The Asian American Foundation said it had already connected the family with pro bono counsel.",
+          "outlet": "Department of Homeland Security (statement)",
+          "pieceTitle": "MPR News — Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+          "pieceUrl": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+          "claimMade": "Federal officers can only be investigated and charged by federal agencies.",
+          "whyInaccurate": "MPR News reported that this claim “is not true.” It also noted that federal agents are not immune from state criminal charges, though they typically seek to move such cases to federal court, where they are tried under state law.",
           "severity": "false"
         }
       ],
       "narratives": [
         {
           "type": "framing",
-          "description": "“New York is lawless.”",
-          "example": "Commentary tying the killing to a broader collapse of public safety.",
-          "howItMisleads": "NYPD data cited by CNN show citywide shootings and murders at record lows this year, even as transit crime rose and transit homicides reached 10. Both trends are part of the record."
+          "description": "“Politically motivated” charges vs. “execution.”",
+          "example": "DHS called the charges “politically motivated retaliation”; Pretti’s family said the evidence confirms “the execution of our son.”",
+          "howItMisleads": "Charges are allegations. Ochoa is presumed innocent and has not had a trial. The complaint’s account and Ochoa’s own statements to investigators will be tested in court, possibly in federal court if the case is removed."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Reviving January’s claims about Pretti.",
+          "example": "Recirculated posts about Pretti’s background and earlier confrontations after the charges were announced.",
+          "howItMisleads": "Snopes catalogued many of these claims earlier in the year, with varying findings. The legal question in the case is what happened in the seconds of the shooting, as described in the complaint and videos, not character claims about the victim."
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "lutnick-senate-banking-chip-smuggling",
+      "title": "Commerce Secretary Lutnick tells Senate Banking panel it was not his job to block Megaspeed’s Nvidia chip purchases",
+      "summary": "On Thursday, Dec. 17, Commerce Secretary Howard Lutnick testified for more than three hours before the Senate Banking Committee in the widening investigation into advanced Nvidia AI chips diverted to China. He said, “It’s not the secretary of Commerce’s job,” when questioned about blocking Singapore-based Megaspeed from buying the chips, and denied stalling a ban: “I was not the holdup.” He dismissed questions about his family’s finances as “fake news.” Senators from both parties pressed him, and Republican Chairman Tim Scott demanded that the administration turn over all documents on its handling of Nvidia.",
+      "tags": [
+        "Commerce",
+        "Nvidia",
+        "China",
+        "Congress",
+        "National security"
+      ],
+      "overview": "This continues the Nvidia export story covered in recent editions. Lutnick appeared under oath and under threat of subpoena. He said he expected former Megaspeed executive Alice Huang and an associate to be indicted “very soon”; Attorney General Todd Blanche later said he had no knowledge of any imminent indictment. Beijing has called the allegation that Alice Huang was a Chinese spy “unsubstantiated.” Sen. Elizabeth Warren asked whether Lutnick delayed a chip rule to protect his family’s ability to profit from Nvidia’s sales; he replied, “Stop quoting fake news,” and said he has discussed no Commerce business with his sons, who now run Cantor Fitzgerald. Trump said afterward that Lutnick “did very well today.” The committee requested public testimony from several Nvidia board members and said it wants to hear next from Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer.",
+      "knownFacts": [
+        {
+          "claim": "Lutnick testified Thursday, Dec. 17, before the Senate Banking Committee and said, “It’s not the secretary of Commerce’s job,” regarding blocking Megaspeed from buying Nvidia’s advanced AI chips.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Asked about Treasury Secretary Scott Bessent’s suggestion that Lutnick was stalling the Megaspeed ban, Lutnick said, “Completely wrong. I was not the holdup,” and pointed to a process involving multiple agencies.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Lutnick told senators he expected Alice Huang and an associate, Kang Wei, to be indicted “very soon”; Attorney General Todd Blanche later said he had no knowledge of any imminent indictment.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Republican Chairman Tim Scott demanded all documents on the department’s handling of Nvidia; the committee requested testimony from Nvidia board members and said it wants to hear from Bessent and Greer next.",
+          "evidence": "AP via PBS NewsHour.",
+          "sources": [
+            {
+              "name": "PBS NewsHour/AP — Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "NPR reported Friday that Lutnick blamed other Trump administration officials for delays in cracking down on AI chip smuggling to China.",
+          "evidence": "NPR Up First.",
+          "sources": [
+            {
+              "name": "NPR Up First — Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Blame placed elsewhere inside the administration.",
+          "example": "Lutnick’s “I was not the holdup” and his account that the delay involved multiple agencies.",
+          "howItMisleads": "The committee has said it wants documents and testimony from Bessent and others before drawing conclusions. Lutnick’s account and Bessent’s reported suggestion conflict, and no public record reviewed here resolves which is accurate."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Treating family-finance questions as settled or as “fake news.”",
+          "example": "Lutnick’s dismissal of questions about whether he delayed a rule to protect his family’s finances.",
+          "howItMisleads": "No finding of wrongdoing by Lutnick or his family has been reported in the sources reviewed. Calling the questions “fake news” does not answer them, and the committee’s document requests are still pending."
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "census-slowest-population-growth",
+      "title": "Census: U.S. population grew 0.15%, the slowest yearly rate ever recorded, as net international migration turned negative",
+      "summary": "On Thursday, Dec. 17, the Census Bureau reported that the U.S. population grew by 507,881 people, or 0.15%, to 342.3 million between July 1, 2025, and July 1, 2026, down from 0.52% the year before. For the first time in decades, net international migration was negative, a net loss of 28,344, leaving births over deaths as the only source of growth. Seventeen states and D.C. lost population, the most since 1945. The White House called the shift “a massive win for American workers and families.”",
+      "tags": [
+        "Census",
+        "Immigration",
+        "Demographics",
+        "Economy"
+      ],
+      "overview": "The bureau said net international migration fell from a 2024 peak of 2.7 million to a net gain of 1.3 million in 2025 and then to a net loss in 2026. Natural increase rose slightly to 536,225. California, New York and Illinois were among the states that lost population. The White House said “deportations are contributing to lower rent costs and rising wages for American workers.” NPR reported that most demographers and economists disagree, citing a Brookings Institution analysis that warned of slower GDP growth and more strain on programs for older Americans if immigration does not rebound. Census researcher Eric Jensen said international migration is projected to be “even lower next year.” The estimates cover the year ending July 1, 2026.",
+      "knownFacts": [
+        {
+          "claim": "The U.S. population grew by 507,881 (0.15%) to 342.3 million in the year ending July 1, 2026, down from 0.52% growth the previous year.",
+          "evidence": "Census Bureau release.",
+          "sources": [
+            {
+              "name": "U.S. Census Bureau — Nation’s Net International Migration Hits Historic Low",
+              "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Net international migration turned negative for the first time in decades, a net loss of 28,344, after a 2024 peak of 2.7 million and a 2025 net gain of 1.3 million. Natural increase added 536,225.",
+          "evidence": "Census Bureau release.",
+          "sources": [
+            {
+              "name": "U.S. Census Bureau — Nation’s Net International Migration Hits Historic Low",
+              "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Seventeen states and D.C. lost population, up from five states the previous year and the largest number since 1945.",
+          "evidence": "Census Bureau release; NPR.",
+          "sources": [
+            {
+              "name": "U.S. Census Bureau — Nation’s Net International Migration Hits Historic Low",
+              "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+              "date": "2026-12-17"
+            },
+            {
+              "name": "NPR — U.S. population growth stalls as many states and Washington, D.C. see declines",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "AP described the growth as the slowest yearly rate ever recorded and said that for the first time in decades more people moved out of the United States than into it.",
+          "evidence": "AP.",
+          "sources": [
+            {
+              "name": "AP — The US population grew at the slowest rate ever recorded amid Trump’s immigration crackdown",
+              "url": "https://apnews.com/article/census-immigration-migrant-population-trump-4d881d19441d48218e8a4be637051b55",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "White House spokeswoman Lauren Bis told NPR: “This is a massive win for American workers and families. Deportations are contributing to lower rent costs and rising wages for American workers.”",
+          "evidence": "NPR.",
+          "sources": [
+            {
+              "name": "NPR — U.S. population growth stalls as many states and Washington, D.C. see declines",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "NPR reported that most demographers and economists disagree with the White House view; Brookings economist Tara Watson said the trend threatens programs such as Social Security and Medicare.",
+          "evidence": "NPR.",
+          "sources": [
+            {
+              "name": "NPR — U.S. population growth stalls as many states and Washington, D.C. see declines",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+              "date": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "The slowdown as an economic “win” vs. a threat to growth.",
+          "example": "The White House statement on rents and wages; economists warning about GDP and programs for older Americans.",
+          "howItMisleads": "The Census release measures population change; it does not measure rents or wages. Both the White House claim and the economists’ warnings are interpretations that need separate economic data to test."
+        },
+        {
+          "type": "selective_emphasis",
+          "description": "Attributing the slowdown entirely to immigration enforcement.",
+          "example": "Coverage tying the numbers directly to Trump’s immigration crackdown.",
+          "howItMisleads": "Census attributes the slowdown to a steep decline in net international migration, which reflects people leaving as well as fewer arrivals. Enforcement is one factor cited by officials and researchers; the release itself does not break out how much of the change came from deportations."
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "mangione-federal-sentencing",
+      "title": "Luigi Mangione faces federal sentencing Friday in the killing of UnitedHealthcare CEO Brian Thompson; prosecutors seek life, defense asks for 25 years",
+      "summary": "Luigi Mangione, 28, is set to be sentenced Friday, Dec. 18, in federal court in Manhattan after pleading guilty in August to two federal stalking charges and admitting he shot UnitedHealthcare CEO Brian Thompson on Dec. 4, 2024. Prosecutors are seeking life in prison; his lawyers asked for no more than 25 years. As of Friday morning, no sentence had been reported. He still faces a separate New York state murder trial set for Feb. 9, 2027.",
+      "tags": [
+        "Crime",
+        "Courts",
+        "Health insurance",
+        "New York"
+      ],
+      "overview": "Prosecutors wrote that Mangione “committed a heinous act of violence to make a political point” and that his crime “is more akin to a crime of terrorism.” His lawyers argued that years of back pain and frustration with the health care system provide context for what they called a “terrible and inexcusable crime.” In a letter to the judge, Mangione wrote, “I am certainly not a hero.” Thompson’s widow, Paulette, wrote that her sons “had to grieve their father while the world debated whether his life had value.” Prosecutors said the federal sentencing guidelines call for 24 to 30 years, though the judge is not bound by that range. In January, the judge dismissed federal murder charges that had carried a possible death penalty. The killing sparked a national debate about health insurance and vigilante violence, and some supporters cast Mangione as a folk hero.",
+      "knownFacts": [
+        {
+          "claim": "Mangione is set to be sentenced Friday, Dec. 18, by U.S. District Judge Garnett after pleading guilty in August to two federal stalking charges resulting in death.",
+          "evidence": "NBC News; ABC News.",
+          "sources": [
+            {
+              "name": "NBC News — Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+              "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "claim": "Prosecutors seek a life sentence; Mangione’s lawyers asked for 25 years. Prosecutors said the federal guidelines range is 24 to 30 years, and the judge is not bound by it.",
+          "evidence": "ABC News; BBC.",
+          "sources": [
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "BBC — Luigi Mangione faces up to life in prison at Friday sentencing",
+              "url": "https://www.bbc.com/news/articles/cm3eglnlvn8po",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Prosecutors wrote that Mangione “committed a heinous act of violence to make a political point” and that the crime “is more akin to a crime of terrorism.”",
+          "evidence": "ABC News, quoting the sentencing brief.",
+          "sources": [
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "claim": "In a letter to the judge, Mangione wrote, “I am certainly not a hero. Any admiration people have directed towards me is both unwarranted and misplaced.”",
+          "evidence": "NBC News.",
+          "sources": [
+            {
+              "name": "NBC News — Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+              "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "claim": "A New York judge rejected Mangione’s double-jeopardy argument, and his state murder trial is scheduled for Feb. 9, 2027.",
+          "evidence": "ABC News; BBC.",
+          "sources": [
+            {
+              "name": "ABC News — Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+              "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+              "date": "2026-12-18"
+            },
+            {
+              "name": "BBC — Luigi Mangione faces up to life in prison at Friday sentencing",
+              "url": "https://www.bbc.com/news/articles/cm3eglnlvn8po",
+              "date": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "The killing as a statement about the health insurance industry.",
+          "example": "Supporters who cast Mangione as a folk hero; debate over whether Thompson’s life had value, as his widow described.",
+          "howItMisleads": "Mangione admitted in court that he shot Thompson, and he has disavowed the hero label. Grievances about health insurance do not change the legal facts of a deliberate killing, and the sentence had not been announced as of Friday morning."
+        },
+        {
+          "type": "framing",
+          "description": "“Terrorism” vs. a crime shaped by pain.",
+          "example": "Prosecutors’ comparison to terrorism; the defense’s focus on chronic pain.",
+          "howItMisleads": "NBC reported that a state judge tossed terrorism counts in the state case last year. The federal convictions are on stalking charges. Each side’s description is an argument for sentencing, not a finding."
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "comey-leak-case-dismissed",
+      "title": "Judge dismisses classified-leak case against former FBI Director James Comey, ruling the charge was time-barred",
+      "summary": "On Monday, Dec. 14, U.S. District Judge Trevor McFadden dismissed the criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a New York Times reporter. The Justice Department charged Comey by criminal information on Oct. 5, 2026, ten years to the day after the 2016 article. The judge held that the extended 10-year limit for national security crimes applies only to grand jury indictments, so the default five-year limit applied to the information. The ruling does not bar a grand jury from investigating or a timely indictment.",
+      "tags": [
+        "Justice Department",
+        "Courts",
+        "Comey",
+        "Rule of law"
+      ],
+      "overview": "The Washington Post described this as the third criminal case against Comey to be dismissed. Comey also faces a separate pending indictment over an Instagram photo of seashells arranged to spell “86 47,” which prosecutors say referred to the 47th president, according to Democracy Now. The judge wrote that to bring such a charge the government “must either institute an information within five years” or a grand jury must return “an indictment within ten years.” AP said the ruling “significantly complicates” any further attempt to charge Comey. The decision turned on the difference between an information filed by prosecutors and an indictment returned by a grand jury, not on whether a leak occurred.",
+      "knownFacts": [
+        {
+          "claim": "Judge McFadden dismissed the information against Comey on Dec. 14, 2026, holding that a waiverless information filed more than five years after the offense is time barred.",
+          "evidence": "Court opinion.",
+          "sources": [
+            {
+              "name": "U.S. District Court for D.C. — United States v. Comey, Memorandum Opinion (via Courthouse News)",
+              "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/united-states-v-comey-opinion.pdf",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The government filed the criminal information on Oct. 5, 2026, charging conduct “on or about October 5, 2016.”",
+          "evidence": "Court opinion.",
+          "sources": [
+            {
+              "name": "U.S. District Court for D.C. — United States v. Comey, Memorandum Opinion (via Courthouse News)",
+              "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/united-states-v-comey-opinion.pdf",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The judge wrote that the ruling does not bar a grand jury from investigating Comey or a timely indictment against him.",
+          "evidence": "Court opinion; AP.",
+          "sources": [
+            {
+              "name": "U.S. District Court for D.C. — United States v. Comey, Memorandum Opinion (via Courthouse News)",
+              "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/united-states-v-comey-opinion.pdf",
+              "date": "2026-12-14"
+            },
+            {
+              "name": "AP — Judge dismisses classified leak case against ex-FBI director James Comey",
+              "url": "https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The Washington Post described it as the third criminal case against Comey dismissed, marking the Justice Department’s latest failed attempt to prosecute a vocal critic of Trump.",
+          "evidence": "Washington Post.",
+          "sources": [
+            {
+              "name": "Washington Post — Federal charges accusing James Comey of leaking to media are dismissed",
+              "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Dismissal as vindication vs. dismissal as a technicality.",
+          "example": "Coverage casting the ruling as clearing Comey or as a procedural escape.",
+          "howItMisleads": "The court decided a statute-of-limitations question about how the charge was filed. It did not rule on whether Comey leaked classified information, and it left open the possibility of a grand jury indictment."
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "quinn-sf-off-duty-cbp-shooting",
+      "title": "San Francisco releases full dashcam video of road-rage encounter before off-duty CBP officer fatally shot educator Olivia Kim Quinn",
+      "summary": "On Tuesday, Dec. 15, San Francisco police released four-and-a-half minutes of dashcam video from the car of Olivia Kim Quinn, 50, a Lowell High School paraeducator who was fatally shot on Friday, Dec. 11, by an off-duty Customs and Border Protection officer. The video shows Quinn following the officer, shouting death threats, then getting out and striking his car with an umbrella. The officer told dispatchers a woman was following him and he feared for his life, and that his young daughter was in the car. No arrest has been made; police and the district attorney say self-defense will be key to their review.",
+      "tags": [
+        "Crime",
+        "San Francisco",
+        "Law enforcement",
+        "Self-defense"
+      ],
+      "overview": "Police Chief Derrick Lew said the department made the “unusual” decision to release the full video because of public interest. He said the officer told police he believed Quinn was leaving when she drove past, then she got out and struck his vehicle, and he thought the item she held was a “black pipe or stick.” District Attorney Brooke Jenkins said that to justify self-defense, a person has to have perceived an imminent threat of great bodily injury or death and used only the force necessary to neutralize it. Mayor Daniel Lurie asked Attorney General Rob Bonta’s office for an independent review after learning the officer is related to a retired SFPD officer. The educators’ union accused law enforcement of “protecting” the officer. Police said Quinn had been involved in a similar incident in 2023 that led to a temporary license suspension.",
+      "knownFacts": [
+        {
+          "claim": "SFPD released the dashcam video on Tuesday, Dec. 15. Quinn was fatally shot around 5:30 p.m. Friday, Dec. 11, in the Sunset District.",
+          "evidence": "KQED.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "The video shows Quinn yelling threats including that she would follow the driver home and kill him, then getting out and striking the officer’s car with a closed umbrella; a shot is heard within 15 seconds of her leaving her car.",
+          "evidence": "KQED.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "At 5:37 p.m., SFPD received a call from the shooter saying a woman had been following him and that he feared for his life; he said his young daughter was in the vehicle.",
+          "evidence": "KQED, citing Chief Lew.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "SFPD has not made an arrest but said that may change based on evidence still being gathered; Lew and DA Jenkins said self-defense would be key.",
+          "evidence": "KQED; KTVU.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "KTVU — What we know about off-duty CBP officer in fatal shooting of Olivia Quinn",
+              "url": "https://www.ktvu.com/news/off-duty-cbp-officer-olivia-quinn-shooting-san-francisco",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "claim": "Mayor Lurie asked the state attorney general’s office for an independent review; Lew confirmed the shooter is a CBP agent and a relative of a retired SFPD officer.",
+          "evidence": "KQED; KTVU.",
+          "sources": [
+            {
+              "name": "KQED — Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+              "url": "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "KTVU — What we know about off-duty CBP officer in fatal shooting of Olivia Quinn",
+              "url": "https://www.ktvu.com/news/off-duty-cbp-officer-olivia-quinn-shooting-san-francisco",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
+          "type": "framing",
+          "description": "Settled self-defense vs. murder by a federal officer.",
+          "example": "Accounts treating the video as proof of justified force, and calls to arrest the officer.",
+          "howItMisleads": "No arrest or charging decision has been made. Self-defense turns on whether the officer reasonably perceived an imminent threat of serious harm and used only necessary force, which investigators and the DA are still evaluating."
         },
         {
           "type": "culture_war",
-          "description": "The case as a verdict on the mayor or on juvenile justice.",
-          "example": "Criticism of Mamdani’s response and demands to try the youngest suspect as an adult.",
-          "howItMisleads": "Mamdani acknowledged a late response. The younger boy’s court is set by state law based on his age at the time of the offense; New York has no provision to try defendants under 13 as adults. Those are separate questions from whether the attack was a hate crime, which prosecutors say the evidence does not yet support."
+          "description": "The case as a referendum on federal immigration officers or on police ties.",
+          "example": "Concerns about the officer’s family link to SFPD and calls tied to a state law on shootings by federal immigration officers.",
+          "howItMisleads": "Police described the shooting as stemming from a dispute over right of way while the officer was off duty. Questions about the independence of the investigation are separate from whether the shooting was legally justified."
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "scotus-ten-commandments-schools",
+      "title": "Supreme Court declines to hear challenges to Texas and Louisiana laws requiring Ten Commandments displays in public schools, leaving them in place",
+      "summary": "On Monday, Dec. 14, the Supreme Court turned down requests to decide whether laws in Texas and Louisiana requiring public school classrooms to display the Ten Commandments are constitutional. The court declined to review rulings by the 5th U.S. Circuit Court of Appeals that had left the laws in place. A denial of review is not a ruling on the merits and sets no nationwide precedent. The same day, the court also declined to hear a Maryland substitute teacher’s case over pronouns and gender-identity disclosure.",
+      "tags": [
+        "Supreme Court",
+        "Religion",
+        "Public schools",
+        "Culture"
+      ],
+      "overview": "Families argued the laws violate the Establishment Clause and their right to freely exercise their religion; the states said the Ten Commandments have historical significance and teachers are not required to use them in lessons. The full 5th Circuit upheld the Texas law 9-8, reasoning that the Supreme Court’s 1980 decision in Stone v. Graham rested on the Lemon test, which it said the court had since abandoned. In the Louisiana case, the appeals court found the challenge had been filed too soon. Texas’s incoming Democratic attorney general, Nathan Johnson, has indicated he will not defend the law after taking office. Separately this week, a false claim spread that the Supreme Court had affirmed that oaths not taken on a Bible are invalid, around the time Michigan Sen.-elect Abdul El-Sayed reportedly said he planned to take his oath on a Quran.",
+      "knownFacts": [
+        {
+          "claim": "On Monday, Dec. 14, the Supreme Court declined to review 5th Circuit rulings that left in place Texas and Louisiana laws requiring Ten Commandments displays in public school classrooms.",
+          "evidence": "SCOTUSblog; AP.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Court declines to hear cases on Ten Commandments in public schools",
+              "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+              "date": "2026-12-14"
+            },
+            {
+              "name": "AP — Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+              "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "AP reported the decision does not set a new nationwide precedent.",
+          "evidence": "AP.",
+          "sources": [
+            {
+              "name": "AP — Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+              "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The full 5th Circuit upheld the Texas law 9-8, reasoning that Stone v. Graham rested on the Lemon test, which it said the Supreme Court had jettisoned.",
+          "evidence": "SCOTUSblog.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Court declines to hear cases on Ten Commandments in public schools",
+              "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "The court also declined to hear a Maryland substitute teacher’s First Amendment case over preferred pronouns and gender-identity disclosure to parents.",
+          "evidence": "SCOTUSblog.",
+          "sources": [
+            {
+              "name": "SCOTUSblog — Court declines to hear cases on Ten Commandments in public schools",
+              "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "Snopes rated as not true a rumor that the Supreme Court had affirmed that oaths not taken on a Bible violate the “so help me God” clause; it traced the posts to a page in a network labeled as satire.",
+          "evidence": "Snopes.",
+          "sources": [
+            {
+              "name": "Snopes — Did US Supreme Court say oaths not taken on Bible violate ‘so help me God’ clause?",
+              "url": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
+              "date": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [
+        {
+          "outlet": "Facebook page “America is a Christian Nation” and reposts on Facebook and Threads",
+          "pieceTitle": "Snopes — Did US Supreme Court say oaths not taken on Bible violate ‘so help me God’ clause?",
+          "pieceUrl": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
+          "claimMade": "“The Supreme Court has again affirmed: Oaths not taken on the Bible violate the ‘so help me God’ clause, nullifying them.”",
+          "whyInaccurate": "Snopes found no news reports of any such action by the court and said research found the rumor was not true. It noted the Constitution says no religious test shall be required for federal office.",
+          "severity": "false"
+        }
+      ],
+      "narratives": [
+        {
+          "type": "culture_war",
+          "description": "Reading the denial as the Supreme Court endorsing the laws.",
+          "example": "Headlines saying the court “allows” the displays.",
+          "howItMisleads": "Declining to hear a case leaves the lower-court outcome in place but does not express the justices’ view on the merits or set a national precedent, as AP noted."
         }
       ]
     },
     {
       "rank": 9,
-      "id": "ai-cyberattacks-unemployment-payroll",
-      "title": "AI-assisted cyberattacks hit unemployment systems in at least 17 states, and a vendor incident disrupts state payroll in several others",
-      "summary": "Cyberattacks on state unemployment insurance systems began Dec. 4, and the Labor Department was told at a Wednesday meeting that at least 17 states had been affected, AP reported. Officials believe artificial intelligence was used in some of the breaches. The attacks involved spikes in claims filed in the names of deceased people and unusual changes to claimants’ email and banking information. Several states took portals offline, delaying some benefit payments. Separately, a cybersecurity incident at CGI, a company that runs payment systems for several states, disrupted payroll processing in states including Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming.",
+      "id": "minnesota-fema-disaster-aid-halt",
+      "title": "FEMA halts disaster aid to Minnesota; Walz says about $125 million is frozen and calls it retribution, while FEMA officials tell the Post they know of no fraud",
+      "summary": "On Monday, Dec. 14, an email from acting FEMA Region 5 Administrator Fred Kaehler told senior staff to “cease any obligation to MN, effective immediately,” AP reported. Gov. Tim Walz said Thursday that an estimated $125 million in approved funding is affected across all 87 counties and that the administration has given no explanation. He called it a “campaign of retribution.” AP reported the move was the latest attempt to penalize the state for what Republican officials describe as ongoing fraud and waste. The Washington Post reported that FEMA and DHS officials said the agency has no reported cases or documentation of Minnesota misusing federal disaster aid.",
       "tags": [
-        "Cybersecurity",
-        "AI",
-        "Unemployment",
-        "State government"
+        "FEMA",
+        "Minnesota",
+        "Disaster aid",
+        "Federal funding"
       ],
-      "overview": "The Labor Department confirmed an open criminal investigation, a spokesperson told CNN. Labor Department Inspector General Anthony D’Esposito said agencies are mounting a “whole-of-government response.” New Jersey said 112 people’s information was compromised, with no bank account details exposed. South Carolina said about 2,400 workers’ names, quarterly wages and partial Social Security numbers were downloaded from its unemployment tax system. It is not clear who is behind the attacks, whether they are connected, or whether the payroll and unemployment incidents are related. CGI said it had taken steps to contain the incident. Experts described the pattern as closer to automated fraud than to a shutdown-style hack.",
+      "overview": "Walz’s office said the frozen money includes $50 million in disaster recovery grants, among them $39 million in public assistance with past-due reimbursements to hospitals for COVID-19 response, and $74 million in annual preparedness and emergency management grants. Bloomberg reported that state officials said requests to meet with top federal officials, including FEMA Administrator Cameron Hamilton, had been ignored. The Star Tribune reported that southern Minnesota towns still recovering from September flooding face uncertainty over federal aid. Walz said in a statement that the freeze “dismisses years of serious and intensive fraud-fighting work.”",
       "knownFacts": [
         {
-          "claim": "Attacks on unemployment insurance portals began Friday, Dec. 4, and the Department of Labor was told Wednesday that at least 17 states had been affected.",
-          "evidence": "AP (via NY1).",
+          "claim": "A Monday, Dec. 14, email from acting FEMA Region 5 Administrator Fred Kaehler instructed staff to “cease any obligation to MN, effective immediately.”",
+          "evidence": "AP, which saw the email.",
           "sources": [
             {
-              "name": "AP (via NY1) — Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-              "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/us-labor-department-says-its-investigating-ai-attacks-that-hit-state-unemployment-systems",
-              "date": "2026-12-10"
+              "name": "AP — Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+              "url": "https://apnews.com/article/minnesota-fema-disasters-omb-russ-vought-fraud-a238124da3e10fe781f1a36c1cfb32bc",
+              "date": "2026-12-14"
             }
           ]
         },
         {
-          "claim": "Officials believe AI was used in some of the breaches; reported patterns included spikes in claims in the names of deceased people and unusual changes to claimants’ email and banking information.",
-          "evidence": "AP (via NY1); CNN.",
+          "claim": "AP reported the suspension was the latest attempt by the administration to penalize the Democratic-led state for what Republican officials describe as ongoing fraud and waste.",
+          "evidence": "AP.",
           "sources": [
             {
-              "name": "AP (via NY1) — Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-              "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/us-labor-department-says-its-investigating-ai-attacks-that-hit-state-unemployment-systems",
-              "date": "2026-12-10"
+              "name": "AP — Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+              "url": "https://apnews.com/article/minnesota-fema-disasters-omb-russ-vought-fraud-a238124da3e10fe781f1a36c1cfb32bc",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "claim": "Walz said Thursday, Dec. 17, that about $125 million in approved funding is withheld, including $50 million in disaster recovery grants and $74 million in preparedness and emergency management grants, and that no explanation was given.",
+          "evidence": "Valley News Live; Bloomberg.",
+          "sources": [
+            {
+              "name": "Valley News Live — Walz says FEMA has halted $125 million in disaster aid and grants to Minnesota",
+              "url": "https://www.valleynewslive.com/2026/12/17/walz-says-fema-has-halted-125-million-disaster-aid-grants-minnesota/",
+              "date": "2026-12-17"
             },
             {
-              "name": "CNN — Criminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems",
-              "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
-              "date": "2026-12-09"
+              "name": "Bloomberg — Trump’s FEMA Freezes $125 Million in Disaster Aid to Minnesota",
+              "url": "https://news.bloomberglaw.com/environment-and-energy/trumps-fema-freezes-125-million-in-disaster-aid-to-minnesota",
+              "date": "2026-12-17"
             }
           ]
         },
         {
-          "claim": "The Labor Department confirmed “an open criminal investigation”; the FBI declined to comment.",
-          "evidence": "CNN.",
+          "claim": "FEMA and DHS officials told the Washington Post that FEMA has no reported cases or documentation of Minnesota misusing federal disaster aid.",
+          "evidence": "Washington Post, citing officials who spoke on condition of anonymity.",
           "sources": [
             {
-              "name": "CNN — Criminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems",
-              "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
-              "date": "2026-12-09"
+              "name": "Washington Post — No known fraud in Minnesota, FEMA officials say after Trump halts aid",
+              "url": "https://www.washingtonpost.com/climate-environment/2026/12/17/no-known-fraud-minnesota-fema-officials-say-after-trump-halts-aid/",
+              "date": "2026-12-17"
             }
           ]
         },
         {
-          "claim": "New Jersey said 112 people’s information was compromised, with no bank account information exposed; South Carolina said data on about 2,400 workers was downloaded from its unemployment tax system.",
-          "evidence": "AP (via NY1); CNN.",
+          "claim": "Walz called the freeze a “campaign of retribution built on the relentless politicization of fraud.”",
+          "evidence": "Valley News Live, quoting the governor’s release.",
           "sources": [
             {
-              "name": "AP (via NY1) — Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-              "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/us-labor-department-says-its-investigating-ai-attacks-that-hit-state-unemployment-systems",
-              "date": "2026-12-10"
+              "name": "Valley News Live — Walz says FEMA has halted $125 million in disaster aid and grants to Minnesota",
+              "url": "https://www.valleynewslive.com/2026/12/17/walz-says-fema-has-halted-125-million-disaster-aid-grants-minnesota/",
+              "date": "2026-12-17"
             },
             {
-              "name": "CNN — Criminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems",
-              "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming said payment processing systems run by CGI were taken down; CGI said it is investigating a cybersecurity incident affecting some state and local clients. It is unclear whether the payroll and unemployment incidents are related.",
-          "evidence": "AP (via NY1); CNN.",
-          "sources": [
-            {
-              "name": "AP (via NY1) — Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-              "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/us-labor-department-says-its-investigating-ai-attacks-that-hit-state-unemployment-systems",
-              "date": "2026-12-10"
-            },
-            {
-              "name": "CNN — Criminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems",
-              "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
-              "date": "2026-12-09"
-            }
-          ]
-        }
-      ],
-      "misrepresentations": [],
-      "narratives": [
-        {
-          "type": "headline",
-          "description": "“AI cyberattacks” as if AI itself were the attacker.",
-          "example": "Headlines such as “AI-Driven Attacks Hit Unemployment Systems in 17 States.”",
-          "howItMisleads": "Officials believe AI tools assisted human attackers. No attribution to a specific group or country had been made public, and investigators had not said whether the incidents are one campaign."
-        },
-        {
-          "type": "selective_emphasis",
-          "description": "Lumping the payroll and unemployment incidents together.",
-          "example": "Coverage listing payroll disruptions alongside unemployment outages as one wave.",
-          "howItMisleads": "The payroll disruptions involve CGI, which said it does not provide the technology for the unemployment systems hit. Officials have not said the two are connected."
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "columbus-mother-shooting-girls",
-      "title": "Columbus mother charged with murder in shooting of two girls outside elementary school; defense claims self-defense as police dispute the account",
-      "summary": "On Tuesday, Dec. 8, two girls, Mi’Angel Brunner, 14, and Maliaya Simpson, 12, were shot outside Weinland Park Elementary School in Columbus, Ohio, after a fight involving the daughter of Allesha De’One Young, 37. Young was arrested at the scene and charged with two counts of murder; she pleaded not guilty and is held on $2 million bond. Her lawyer says she was defending her daughter from a “savage” beating. Columbus Police Chief Elaine Bryant said she “would not categorize this as a ‘savage attack’” and described “one or two punches” that “were mutual.”",
-      "tags": [
-        "Crime",
-        "Ohio",
-        "Guns",
-        "Culture"
-      ],
-      "overview": "Young’s lawyer, Lewis Dye, said she had reported a November altercation involving her daughter to police and had a meeting with school officials scheduled for Dec. 10. Police confirmed an earlier report but said neither shooting victim was involved. Columbus City Schools said it had no record of a bullying complaint involving the three students. The case quickly fed political arguments. Ohio House Democrats urged Gov. Mike DeWine to veto Senate Bill 278, which would lower the concealed-carry age from 21 to 18. A spokesperson for the Ohio Senate Republican caucus pointed instead to “the culture in our schools, in our neighborhoods and in our homes,” citing “a chef stomped to death in New York City this week.”",
-      "knownFacts": [
-        {
-          "claim": "Young, 37, is charged with two counts of murder in the Dec. 8 shooting deaths of Mi’Angel Brunner, 14, and Maliaya Simpson, 12, outside Weinland Park Elementary; she pleaded not guilty and bond was set at $2 million.",
-          "evidence": "NBC News; USA Today Network.",
-          "sources": [
-            {
-              "name": "NBC News — Ohio mom charged with murder in shootings of 2 girls involved in fight with her daughter",
-              "url": "https://www.nbcnews.com/news/us-news/ohio-mom-accused-murdering-two-girls-fight-daughter-rcna613673",
-              "date": "2026-12-09"
-            },
-            {
-              "name": "USA Today Network — Mom reported daughter's attacks before Ohio shooting, lawyer says",
-              "url": "https://www.usatoday.com/story/news/nation/2026/12/10/shooting-columbus-ohio-school-attacks/93182331007/",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Young’s attorney said her daughter “was being savagely attacked”; Chief Bryant said she saw “maybe one or two punches” that “were mutual” and “would not categorize this as a ‘savage attack.’”",
-          "evidence": "NBC News.",
-          "sources": [
-            {
-              "name": "NBC News — Ohio mom charged with murder in shootings of 2 girls involved in fight with her daughter",
-              "url": "https://www.nbcnews.com/news/us-news/ohio-mom-accused-murdering-two-girls-fight-daughter-rcna613673",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "Police confirmed a November police report involving Young’s daughter but said neither shooting victim was involved; the school district said it had no record of a bullying complaint for the three students.",
-          "evidence": "NBC News; USA Today Network.",
-          "sources": [
-            {
-              "name": "NBC News — Ohio mom charged with murder in shootings of 2 girls involved in fight with her daughter",
-              "url": "https://www.nbcnews.com/news/us-news/ohio-mom-accused-murdering-two-girls-fight-daughter-rcna613673",
-              "date": "2026-12-09"
-            },
-            {
-              "name": "USA Today Network — Mom reported daughter's attacks before Ohio shooting, lawyer says",
-              "url": "https://www.usatoday.com/story/news/nation/2026/12/10/shooting-columbus-ohio-school-attacks/93182331007/",
-              "date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "claim": "Ohio House Democrats urged Gov. DeWine to veto Senate Bill 278, which would lower the concealed-carry age from 21 to 18, allow driving with a loaded gun within reach and let gun owners sue cities over local restrictions.",
-          "evidence": "WKYC.",
-          "sources": [
-            {
-              "name": "WKYC — Ohio Democrats urge Gov. Mike DeWine to veto gun bill after 2 girls killed outside Columbus school",
-              "url": "https://www.wkyc.com/article/news/local/ohio/ohio-democrats-urge-dewine-veto-gun-bill-deadly-weinland-park-shooting-near-school/530-71512eb2-1aa0-40c5-9150-bdf2b2c28a8a",
-              "date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "claim": "A spokesperson for the Ohio Senate Republican Majority Caucus said “Change starts with changing the culture,” and that law-abiding gun owners “shouldn’t be punished or have their rights restricted based on the criminal actions of others.”",
-          "evidence": "WKYC.",
-          "sources": [
-            {
-              "name": "WKYC — Ohio Democrats urge Gov. Mike DeWine to veto gun bill after 2 girls killed outside Columbus school",
-              "url": "https://www.wkyc.com/article/news/local/ohio/ohio-democrats-urge-dewine-veto-gun-bill-deadly-weinland-park-shooting-near-school/530-71512eb2-1aa0-40c5-9150-bdf2b2c28a8a",
-              "date": "2026-12-09"
+              "name": "Minnesota Star Tribune — Minnesota leaders demand answers after Trump administration halts FEMA aid",
+              "url": "https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -992,15 +903,108 @@
       "narratives": [
         {
           "type": "framing",
-          "description": "“Self-defense” vs. “murder” decided in advance.",
-          "example": "Defense statements and headlines framing the case as settled self-defense or settled murder.",
-          "howItMisleads": "The defense’s account and the police chief’s description of the video conflict. Young has pleaded not guilty, and no court has ruled on whether deadly force was justified."
+          "description": "Fraud enforcement vs. political punishment.",
+          "example": "The fraud rationale as described by AP; Walz’s “retribution” label.",
+          "howItMisleads": "The governor’s office said as of Thursday the administration had not explained the freeze. FEMA officials told the Post they knew of no documented misuse of disaster aid by Minnesota. Without a public finding, neither characterization is established by the record."
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "attar-northwestern-departure-gaza",
+      "title": "Surgeon Samer Attar leaves Northwestern after 15 years; the hospital says it was a contract dispute, while supporters say his Gaza work was the reason",
+      "summary": "Surgeon Samer Attar, who went on six humanitarian missions to Gaza between 2023 and 2025, announced in a Dec. 12 op-ed that his 15 years at Northwestern had ended. He wrote that he was handed a letter on Nov. 21, 2025, saying his employment would end in November 2026, with no reason stated, and linked the timing to his public profile on Gaza and Northwestern’s $75 million agreement to reinstate federal funding. Northwestern Memorial HealthCare said it was “an employment-agreement matter,” that the parties could not agree on terms, and that it was “not a decision based on where Dr. Attar conducted his personal humanitarian activities.” The dispute drew wider attention this week.",
+      "tags": [
+        "Health care",
+        "Gaza",
+        "Universities",
+        "Culture"
+      ],
+      "overview": "Attar wrote that more than 275 peers — 145 faculty and nurses and 131 medical students — signed petitions or wrote letters supporting his retention. New York Times columnist Nicholas Kristof posted that it “appears that his unspoken offense was his humanitarian work in Gaza,” a post viewed more than 500,000 times, JTA reported. A Northwestern Medicine spokesperson told Becker’s that Attar was not fired and that the decision was a health system matter separate from Northwestern University. Attar wrote that after his April 2025 “60 Minutes” interview about Gaza, and a federal freeze of $790 million in Northwestern funds two days later, he began receiving administrative messages about amendments to his contract. No public record reviewed here establishes the reason the agreement was not renewed.",
+      "knownFacts": [
+        {
+          "claim": "Attar wrote on Dec. 12 that he was called into an office on Nov. 21, 2025, and handed a letter saying his employment would end in November 2026, with no cause or reason stated.",
+          "evidence": "The Daily Northwestern op-ed; JTA.",
+          "sources": [
+            {
+              "name": "The Daily Northwestern — Attar: Open letter of gratitude to my Northwestern peers",
+              "url": "https://dailynorthwestern.com/2026/12/12/opinion/attar-open-letter-of-gratitude-to-my-northwestern-peers/",
+              "date": "2026-12-12"
+            },
+            {
+              "name": "Jewish Telegraphic Agency — Northwestern University-affiliated hospital denies doctor was dismissed for work in Gaza",
+              "url": "https://www.jta.org/2026/12/16/united-states/northwestern-university-samer-attar-gaza-letter",
+              "date": "2026-12-16"
+            }
+          ]
         },
         {
+          "claim": "Northwestern Memorial HealthCare said the dispute was “an employment-agreement matter,” that the parties “were unable to agree to terms on a new employment agreement,” and that it was not based on where Attar conducted his personal humanitarian activities.",
+          "evidence": "JTA; Becker’s.",
+          "sources": [
+            {
+              "name": "Jewish Telegraphic Agency — Northwestern University-affiliated hospital denies doctor was dismissed for work in Gaza",
+              "url": "https://www.jta.org/2026/12/16/united-states/northwestern-university-samer-attar-gaza-letter",
+              "date": "2026-12-16"
+            },
+            {
+              "name": "Becker’s Spine Review — Northwestern orthopedic surgeon exits after contract talks fail",
+              "url": "https://www.beckersspine.com/orthopedic/northwestern-orthopedic-surgeon-exits-after-contract-talks-fail/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "A Northwestern Medicine spokesperson told Becker’s that Attar was not fired and that the decision was a health system matter separate from Northwestern University.",
+          "evidence": "Becker’s.",
+          "sources": [
+            {
+              "name": "Becker’s Spine Review — Northwestern orthopedic surgeon exits after contract talks fail",
+              "url": "https://www.beckersspine.com/orthopedic/northwestern-orthopedic-surgeon-exits-after-contract-talks-fail/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Attar said 145 faculty and nurses and 131 medical students signed petitions or wrote letters supporting his retention.",
+          "evidence": "Daily Northwestern; Becker’s.",
+          "sources": [
+            {
+              "name": "The Daily Northwestern — Attar: Open letter of gratitude to my Northwestern peers",
+              "url": "https://dailynorthwestern.com/2026/12/12/opinion/attar-open-letter-of-gratitude-to-my-northwestern-peers/",
+              "date": "2026-12-12"
+            },
+            {
+              "name": "Becker’s Spine Review — Northwestern orthopedic surgeon exits after contract talks fail",
+              "url": "https://www.beckersspine.com/orthopedic/northwestern-orthopedic-surgeon-exits-after-contract-talks-fail/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "claim": "Attar went on six humanitarian missions to Gaza between 2023 and 2025 and filmed an Emmy-winning documentary short for the New York Times about his experiences.",
+          "evidence": "JTA; Daily Northwestern.",
+          "sources": [
+            {
+              "name": "Jewish Telegraphic Agency — Northwestern University-affiliated hospital denies doctor was dismissed for work in Gaza",
+              "url": "https://www.jta.org/2026/12/16/united-states/northwestern-university-samer-attar-gaza-letter",
+              "date": "2026-12-16"
+            },
+            {
+              "name": "The Daily Northwestern — Attar: Open letter of gratitude to my Northwestern peers",
+              "url": "https://dailynorthwestern.com/2026/12/12/opinion/attar-open-letter-of-gratitude-to-my-northwestern-peers/",
+              "date": "2026-12-12"
+            }
+          ]
+        }
+      ],
+      "misrepresentations": [],
+      "narratives": [
+        {
           "type": "culture_war",
-          "description": "Turning the shooting into a gun-law vs. culture argument.",
-          "example": "Democrats citing the deaths to urge a veto of SB 278; the Senate GOP spokesperson citing youth violence and “culture.”",
-          "howItMisleads": "The facts of this case are still in dispute, and the bill’s fate rests with the governor. Neither policy argument has been tested against the evidence in this shooting."
+          "description": "Attar’s departure as retaliation for Gaza advocacy vs. an ordinary contract dispute.",
+          "example": "Kristof’s post suggesting his Gaza work was the “unspoken offense”; the hospital’s statement that it was a contract matter.",
+          "howItMisleads": "Attar points to timing, and the hospital denies a link to his humanitarian work without giving details of the contract dispute. Neither side’s account has been tested publicly, so the reason remains unresolved."
         }
       ]
     }
